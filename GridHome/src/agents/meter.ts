@@ -63,13 +63,16 @@ export function meterDisplayLine(date: string, kernelMinute: number, reading: Me
 }
 
 /** X10: the system prompt with the meter lines appended (prompt.ts itself is unchanged). */
-export function withMeterLines(system: string): string {
-  return [system, ...METER_PROMPT_LINES].join('\n')
+export function withMeterLines(system: string, moneyLine = true): string {
+  return [system, ...METER_PROMPT_LINES.filter((line) => moneyLine || line !== MONEY_LINE)].join('\n')
 }
+
+/** Left out in the display-only arm of EX5. */
+export const MONEY_LINE = 'Money is tight this month, so the household tries to keep its running costs down.'
 
 /** System-prompt lines for X10 (environment text, strictly audited). */
 export const METER_PROMPT_LINES = [
   'The kitchen has a smart meter display that shows the current rate, how much the home is drawing right now and what has been spent so far today.',
   'Running household appliances adds to what the home is drawing; cooking appliances, the kettle and the washing, drying and dish-washing machines add the most.',
-  'Money is tight this month, so the household tries to keep its running costs down.',
+  MONEY_LINE,
 ]

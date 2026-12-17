@@ -26,6 +26,9 @@ export interface MultiDayOptions {
   event?: EventId
   /** T14: per-job override of the condition's policy spec (reward baseline). */
   policy?: Partial<PolicySpec>
+  /** EX5 display-only arm and EX13, see LLMControllerOptions. */
+  noMoneyLine?: boolean
+  friction?: boolean
 }
 
 /**
@@ -57,6 +60,8 @@ export async function runConditionDay(
     daylight: flags.daylight,
     meter: Boolean(policy) || flags.meter,
     policy,
+    noMoneyLine: multi.noMoneyLine,
+    friction: multi.friction,
     maxCalls: 8,
   })
   const kernelFlags = policy ? { ...flags, meter: true } : flags

@@ -90,6 +90,8 @@ export async function runJob(
       {
         ...(carry ? { yesterday: carry.yesterday, summarise: carry.summarise } : {}),
         event: job.event,
+        ...(job.noMoneyLine ? { noMoneyLine: true } : {}),
+        ...(job.friction ? { friction: true } : {}),
         ...(job.policyBaselineKwh !== undefined ? { policy: { baselineKwh: job.policyBaselineKwh } } : {}),
       })
   const hashes = promptAndToolHashes()
@@ -237,7 +239,7 @@ async function main(): Promise<void> {
     let jobs = allExp
     if (ids) jobs = jobs.filter((j) => ids.includes(j.id))
     if (only) jobs = jobs.filter((j) => only.includes(j.condition))
-    if (baselines && exp === 'T14') {
+    if (baselines && (exp === 'T14' || exp === 'T16')) {
       for (const job of jobs) {
         if (job.condition === 'P1R' && baselines[job.houseId] !== undefined) {
           job.policyBaselineKwh = baselines[job.houseId]

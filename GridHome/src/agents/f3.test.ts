@@ -19,9 +19,10 @@ describe('F3 conditions', () => {
   })
 
   it('I1-I3 use the real LCL event times', () => {
+    // Local clock times as in the file, whatever the computer's time zone; 01:30 is the last half-hour.
     const e = nextPriceEvent('2012-12-31')!
-    const d = new Date(e.start)
-    const hh = `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`
+    expect([e.start, e.end]).toEqual(['2013-01-07T23:00:00', '2013-01-08T01:30:00'])
+    const hh = '23:00-02:00 (ends next day)'
     const i1 = priceDisplayLine('high_low', '2012-12-31')
     const i2 = priceDisplayLine('placebo', '2012-12-31')
     const i3 = priceDisplayLine('very_high', '2012-12-31')
@@ -35,7 +36,7 @@ describe('F3 conditions', () => {
 
   it('D-87: on an event day the display says Today; the day before says Tomorrow', () => {
     const e = priceEvents()[0]!
-    expect(priceDisplayLine('high_low', e.date)).toMatch(/^Today \d\d:\d\d-\d\d:\d\d: HIGH price$/)
+    expect(priceDisplayLine('high_low', e.date)).toBe('Today 23:00-02:00 (ends next day): HIGH price')
     const before = new Date(`${e.date}T00:00:00Z`)
     before.setUTCDate(before.getUTCDate() - 1)
     expect(priceDisplayLine('very_high', before.toISOString().slice(0, 10))).toMatch(/^Tomorrow /)

@@ -34,7 +34,7 @@ npx tsx src/runs/reproduce.ts --skip-run                       # analyses and fi
 npx tsx src/runs/reproduce.ts --out ../experiments/repro1      # run again (calls the model)
 ```
 
-Runs use the keys in `GRIDHOME_API_KEYS` (comma-separated). Keys are never written to files or logs. Runs need a clean git working tree, or `--allow-dirty`. An interrupted run resumes with the same command. Some paper experiments were launched by scripts in their own folders; `../experiments/exp/REPRODUCE.md` lists them.
+Runs use the keys in `GRIDHOME_API_KEYS` (comma-separated). Keys are never written to files or logs. Runs need a clean git working tree, or `--allow-dirty`. An interrupted run resumes with the same command. `../experiments/exp/REPRODUCE.md` lists the command of every paper experiment. To add an experiment, see [Adding an experiment](#adding-an-experiment).
 
 Results are read from and written to `../experiments/exp`; set `GRIDHOME_EXPERIMENTS` for the runs and `GRIDHOME_EXP_DIR` for the analyses to use another folder.
 
@@ -43,6 +43,14 @@ Two parts need the raw data sets: the comparison with smart meters (Low Carbon L
 The CREST baseline of EX1 uses the official Excel workbook; its scripts and results are in `../experiments/exp/T1/crest-baseline-record-2026-11-30/`.
 
 `data/traces/trace_library.json` (166 MB) is stored with Git LFS; `python run_all.py` in `analysis/` builds it from the raw data.
+
+## Adding an experiment
+
+1. Write the plan first, with the criteria for judging the result, and commit it (`../experiments/<name>/PLAN.md`).
+2. New event sentence: add its name to `EventId` and its text to `eventLines` in `src/agents/events.ts`. New display or notice: `src/agents/conditions.ts`, `src/agents/policy.ts`.
+3. Add an id to `ExperimentId` and a job list to `experimentJobs` in `src/runs/experiments.ts`. A job is one household, one date and one condition. Keep the existing lists as they are.
+4. Run `npm run typecheck` and `npm test`, and check that the paper's prompts have not changed: `npx tsx src/runs/check_prompts.ts --per 3`.
+5. Commit, then run: `npx tsx src/runs/exp.ts --exp <id> --out ../experiments/<name>`. The stored days go to `../experiments/<name>/<id>/jobs/`.
 
 ## Folders
 

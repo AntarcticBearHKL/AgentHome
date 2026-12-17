@@ -16,18 +16,21 @@ npx tsx src/runs/reproduce.ts --out ../experiments/repro1 --labels <key labels>
 The last command calls the model and costs money. A new `--out` folder gives a
 clean reproduction; an existing one resumes.
 
-The command does not cover every paper experiment. These were launched and
-analysed by scripts in their own folders:
+The command does not cover every paper experiment. Run the others by name:
 
-| Paper | Folder |
-|---|---|
-| EX1, 15 at-home households | `../magnitude_calib/n1` |
-| EX3, temperature runs | `../temperature_sens` |
-| EX5, display-only arm | `T7/display_only` |
-| EX6, 48 households | `T10/run` |
-| EX7, 24 households | `T14/run` |
-| EX12 | `../EX15-holiday-prompt` |
-| EX13 | `../friction_F` |
+| Paper | Run | Stored days and analysis |
+|---|---|---|
+| EX1, 15 at-home households | `npx tsx src/runs/exp.ts --exp T1N` | `../magnitude_calib/n1` |
+| EX5, display-only arm | `npx tsx src/runs/exp.ts --exp T7D` | `T7/display_only` |
+| EX7 | `npx tsx src/runs/run_t14.ts --labels <key labels>` | `T14` |
+| EX12 | `npx tsx src/runs/exp.ts --exp T15` | `../EX15-holiday-prompt` |
+| EX13 | `npx tsx src/runs/run_t14.ts --exp T16 --labels <key labels>` | `../friction_F` |
+
+EX3's temperature runs are stored in `../temperature_sens`, EX6's analysis is in `T10/run`.
+The stored EX5 display-only, EX6, EX12 and EX13 days came from patched copies of the
+simulator. The present code sends the same prompts: fed with the stored model answers, it
+reproduces every prompt of all 1,443 household-days, character for character
+(`npx tsx src/runs/check_prompts.ts`).
 
 Because of this, `--skip-run` rewrites `RESULTS.md` and `RESULTS.json` with the
 old T10 estimator. Use `T10/RESULTS.md` for EX6.

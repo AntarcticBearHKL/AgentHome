@@ -1,3 +1,4 @@
+import { seesDisplay } from './friction'
 import fs from 'node:fs'
 import { dataFile } from '../paths'
 import type { ObjectState, PersonState, WorldView } from '../kernel/types'
@@ -160,6 +161,8 @@ export interface PerceptionOptions {
   monitorText?: string
   /** X9: light from computed indoor daylight. */
   daylight?: boolean
+  /** EX13: the display is seen only from the room it hangs in. */
+  displayInRoomOnly?: boolean
 }
 
 /**
@@ -297,7 +300,7 @@ export function perceptionText(world: WorldView, personId: string, options: Perc
       }
     }
   }
-  if (options.monitorText) lines.push(`On the kitchen display: ${options.monitorText}`)
+  if (options.monitorText && (!options.displayInRoomOnly || seesDisplay(world, person.roomId))) lines.push(`On the kitchen display: ${options.monitorText}`)
   lines.push(`You feel: hunger ${Math.round(person.hunger)}/10, tiredness ${Math.round(person.tiredness)}/10.`)
   return lines.join('\n')
 }

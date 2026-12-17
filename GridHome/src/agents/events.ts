@@ -4,7 +4,7 @@
  * changes.  The agent decides what the event means for its day.  The text is
  * energy-blind (checked against the audit list in events.test.ts).
  */
-export type EventId = 'holiday' | 'holiday_alt' | 'stayhome' | 'outing' | 'outing_ash' | 'outing_stayhome'
+export type EventId = 'holiday' | 'holiday_alt' | 'holiday_name_only' | 'holiday_public_only' | 'stayhome' | 'outing' | 'outing_ash' | 'outing_stayhome'
 
 /** X12: every member had outings planned for the day, so an event has something to cancel. */
 export const PLANNED_OUTINGS = 'Before today, you had planned to go to the gym and to do the weekly shop at the market at some point today.'
@@ -32,6 +32,12 @@ export function eventLines(event: EventId | undefined, date: string): string[] {
   if (event === 'holiday_alt') {
     // X8 wording control: same fact, different words.
     return ['It is a bank holiday today, so there is no work or school.']
+  }
+  if (event === 'holiday_name_only' || event === 'holiday_public_only') {
+    // EX12: the holiday sentence with less information.
+    const name = UK_BANK_HOLIDAYS_2013[date]
+    if (!name) throw new Error(`No EX1 holiday name for ${date}`)
+    return [`Today is ${name}${event === 'holiday_public_only' ? ', a public holiday' : ''}.`]
   }
   if (event === 'outing') return [PLANNED_OUTINGS]
   if (event === 'outing_ash') return [PLANNED_OUTINGS, ASH_DAY]

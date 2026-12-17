@@ -5,13 +5,14 @@ import { assertNoBanned, BannedWordError, findBanned } from './audit'
 import { lookAtText, perceptionText, displayNames } from './perception'
 import { systemPrompt, userPrompt } from './prompt'
 import type { EventId } from './events'
-import { MemoryStore } from './memory'
+import { clock, MemoryStore } from './memory'
 import { compressionMessages, yesterdayMessages } from './memory_prompt'
 import { TOOL_DEFS, toolsFor, toAction } from './tools'
 import type { ChatMessage, ModelClient } from './model'
 import { monitorText } from './conditions'
 import { meterDisplayLine, withMeterLines } from './meter'
 import { policyDisplayLine, policyNotice, type PolicySpec } from './policy'
+import { frictionLines } from './friction'
 
 export interface LLMControllerOptions {
   hawthorne?: boolean
@@ -28,6 +29,10 @@ export interface LLMControllerOptions {
   daylight?: boolean
   /** X10: in-home meter display and its system-prompt lines. */
   meter?: boolean
+  /** EX5, display-only arm: leave out the sentence that money is tight. */
+  noMoneyLine?: boolean
+  /** EX13: the notice arrives once, the display is seen only in its room, and attention differs between homes. */
+  friction?: boolean
 }
 
 function parseArgs(raw: string): Record<string, unknown> {
@@ -48,6 +53,7 @@ export class LLMController implements AgentController {
   name = 'llm'
   readonly memories = new Map<string, MemoryStore>()
   private callIndex = 0
+  private readonly noticeSent = new Set<string>()
 
   constructor(
     private readonly config: HouseConfig,
@@ -77,6 +83,7 @@ export class LLMController implements AgentController {
       monitor: this.options.monitor,
       monitorText: meterText ?? (this.options.monitor ? monitorText(this.options.monitor, this.options.monitorDate ?? world.date) : undefined),
       daylight: this.options.daylight,
+      displayInRoomOnly: this.options.friction,
     }
     if (this.options.monitor || meterText) {
       const monitor = world.objects.find((o) => o.type === 'monitor')
@@ -92,15 +99,25 @@ export class LLMController implements AgentController {
     }
     await this.compressMemory(memory, person.id, world.minute, ctx.audit)
     const base = systemPrompt(this.config, person, this.options.hawthorne, this.config.seed, this.options.event)
-    const system = this.options.policy
-      ? [base, policyNotice(this.options.policy)].join('\n')
-      : this.options.meter ? withMeterLines(base) : base
+    const friction = this.options.friction ? frictionLines(this.config.houseId, person.age) : []
+    const notice = this.options.policy ? policyNotice(this.options.policy) : ''
+    const own = this.options.policy
+      ? (this.options.friction ? base : [base, notice].join('\n'))
+      : this.options.meter ? withMeterLines(base, !this.options.noMoneyLine) : base
+    const system = [own, ...friction].join('\n')
+    let textMessage = ''
+    if (this.options.friction && notice && person.age >= 18 && !this.noticeSent.has(person.id)) {
+      this.noticeSent.add(person.id)
+      textMessage = `You just received a text message: "${notice}"`
+      memory.addSpeech(`${clock(world.minute)} Text message received: "${notice}"`)
+    }
     const auditSystem = this.options.hawthorne
       ? system.replace('This research is about household electricity use.', '')
       : system
     const now = [
       ctx.arrival ? `You just: ${ctx.arrival}` : '',
       ctx.interrupted ?? '',
+      textMessage,
       perception,
     ].filter(Boolean).join('\n')
     const prompt = userPrompt(memory.prompt(world.date, world.minute), now)

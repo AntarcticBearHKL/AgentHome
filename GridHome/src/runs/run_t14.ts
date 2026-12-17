@@ -6,13 +6,13 @@ import { appRoot } from '../paths'
 import { keysForLabels } from './withKeys'
 
 /**
- * T14 formal 32-household-day run:
- *   1. eight control arms (also the reward baseline),
- *   2. twenty-four treatment arms with the household baselines,
+ * T14 (EX7) and T16 (EX13), 96 household-days each:
+ *   1. the 24 control arms (also the reward baseline),
+ *   2. the 72 treatment arms with the household baselines,
  *   3. package validation and retries,
- *   4. policy_eval.py, which writes T14/POLICY.json and T14/POLICY.md.
+ *   4. T14 only: policy_eval.py, which writes T14/POLICY.json and T14/POLICY.md.
  *
- *   npx tsx src/runs/run_t14.ts --labels <key labels> --concurrency 4
+ *   npx tsx src/runs/run_t14.ts [--exp T16] --labels <key labels> --concurrency 4
  */
 
 function arg(name: string, fallback?: string): string | undefined {
@@ -40,10 +40,10 @@ function windowKwh(dir: string): number {
   return wh / 60 / 1000
 }
 
-function badPackages(out: string, jobs: ExpJob[]): Array<{ id: string; reason: string }> {
+function badPackages(out: string, exp: string, jobs: ExpJob[]): Array<{ id: string; reason: string }> {
   const bad: Array<{ id: string; reason: string }> = []
   for (const job of jobs) {
-    const dir = path.join(out, 'T14', 'jobs', job.id)
+    const dir = path.join(out, exp, 'jobs', job.id)
     const sf = path.join(dir, 'summary.json')
     if (!fs.existsSync(sf)) {
       bad.push({ id: job.id, reason: 'no summary.json' })
@@ -68,13 +68,14 @@ async function main(): Promise<void> {
   const labels = (arg('labels') ?? '').split(',').map((s) => s.trim()).filter(Boolean)
   const env = { ...process.env, GRIDHOME_API_KEYS: keysForLabels(labels).join(',') }
   const tsx = path.join(gridhome, 'node_modules', 'tsx', 'dist', 'cli.mjs')
-  const jobs = experimentJobs('T14')
+  const exp = arg('exp', 'T14') === 'T16' ? 'T16' : 'T14'
+  const jobs = experimentJobs(exp)
   const control = jobs.filter((j) => j.condition === 'P1C')
   const treatment = jobs.filter((j) => j.condition !== 'P1C')
   console.log(`[t14] ${jobs.length} household-days: ${control.length} control + ${treatment.length} treatment`)
 
   const base = (extra: string[]) => [
-    tsx, 'src/runs/exp.ts', '--exp', 'T14', '--out', out,
+    tsx, 'src/runs/exp.ts', '--exp', exp, '--out', out,
     '--concurrency', String(concurrency), '--guard', '100', '--timeout-min', '60', ...extra,
   ]
   const runStep = async (name: string, selected: ExpJob[], extra: string[]) => {
@@ -83,7 +84,7 @@ async function main(): Promise<void> {
       const args = base(attempt === 0 ? extra : [...extra, '--ids', toRun.map((j) => j.id).join(',')])
       console.log(`[t14] >>> ${name}${attempt ? ` retry ${attempt}/2` : ''}: ${toRun.length} jobs`)
       await run(process.execPath, args, gridhome, env)
-      const bad = badPackages(out, selected)
+      const bad = badPackages(out, exp, selected)
       if (!bad.length) {
         console.log(`[t14] <<< ${name} OK`)
         return
@@ -94,7 +95,7 @@ async function main(): Promise<void> {
       }
       const ids = [...new Set(bad.map((b) => b.id))]
       console.log(`[t14] ${name}: ${ids.length} bad package(s); fresh retry`)
-      for (const id of ids) fs.rmSync(path.join(out, 'T14', 'jobs', id), { recursive: true, force: true })
+      for (const id of ids) fs.rmSync(path.join(out, exp, 'jobs', id), { recursive: true, force: true })
       toRun = selected.filter((j) => ids.includes(j.id))
     }
   }
@@ -102,14 +103,15 @@ async function main(): Promise<void> {
   await runStep('control', control, ['--only', 'P1C'])
 
   const baselines: Record<string, number> = {}
-  for (const job of control) baselines[job.houseId] = windowKwh(path.join(out, 'T14', 'jobs', job.id))
-  const baselineFile = path.join(out, 'T14', 'baselines.json')
+  for (const job of control) baselines[job.houseId] = windowKwh(path.join(out, exp, 'jobs', job.id))
+  const baselineFile = path.join(out, exp, 'baselines.json')
   fs.mkdirSync(path.dirname(baselineFile), { recursive: true })
   fs.writeFileSync(baselineFile, JSON.stringify(baselines, null, 2) + '\n', 'utf8')
   console.log('[t14] baselines', baselines)
 
   await runStep('treatment', treatment, ['--only', 'P1A,P1P,P1R', '--baselines', baselineFile])
 
+  if (exp !== 'T14') return
   const python = path.join(root, 'analysis', '.venv', process.platform === 'win32' ? 'Scripts/python.exe' : 'bin/python')
   const pipeline = path.join(root, 'analysis')
   console.log('[t14] >>> policy_eval')

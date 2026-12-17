@@ -24,9 +24,13 @@ export function priceEvents(): PriceEvent[] {
   return out
 }
 
-function hhmm(iso: string): string {
-  const d = new Date(iso)
-  return `${String(d.getUTCHours()).padStart(2, '0')}:${String(d.getUTCMinutes()).padStart(2, '0')}`
+/** The file holds local clock times and the start of the last half-hour; the display shows when the price ends. */
+function highPriceWindow(event: PriceEvent): string {
+  const start = event.start.slice(11, 16)
+  // UTC only as a calendar, so the result does not depend on the computer's time zone.
+  const end = new Date(Date.parse(`${event.end}Z`) + 30 * 60_000).toISOString()
+  const nextDay = end.slice(0, 10) > event.start.slice(0, 10)
+  return `${start}-${end.slice(11, 16)}${nextDay ? ' (ends next day)' : ''}`
 }
 
 /** The next high-price event strictly after the simulated date. */
@@ -44,7 +48,7 @@ export function priceDisplayLine(kind: 'high_low' | 'placebo' | 'very_high', dat
   const today = priceEvents().find((e) => e.date === date)
   const e = today ?? nextPriceEvent(date)
   if (!e) return ''
-  const when = `${hhmm(e.start)}-${hhmm(e.end)}`
+  const when = highPriceWindow(e)
   const label = today ? 'Today' : e.date === addDays(date, 1) ? 'Tomorrow' : dayLabel(e.date)
   if (kind === 'placebo') return `${label} ${when}: community pool closed for maintenance`
   if (kind === 'very_high') return `${label} ${when}: VERY HIGH (about 5x normal)`

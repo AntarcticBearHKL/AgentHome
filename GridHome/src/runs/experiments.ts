@@ -19,7 +19,7 @@ import type { SourceId } from './households'
 
 export type ExperimentId =
   | 'T1' | 'T2' | 'T3' | 'T4' | 'T5' | 'T6' | 'T7' | 'T8' | 'T9' | 'T10' | 'T11' | 'T12' | 'T13'
-  | 'T14'
+  | 'T14' | 'T1N' | 'T7D' | 'T15' | 'T16'
 
 export interface ExpJob {
   id: string
@@ -33,6 +33,10 @@ export interface ExpJob {
   pairOf?: string
   /** T14 reward arm: household-specific window baseline, set by the runner. */
   policyBaselineKwh?: number
+  /** T7D: the meter display without the sentence that money is tight. */
+  noMoneyLine?: boolean
+  /** T16: the notice arrives once and the display is seen only in its room. */
+  friction?: boolean
   /** Temperature sensitivity in T5; every other job uses 0.7. */
   temperature?: number
   /** D-101 multi-day runs: number of consecutive days from `date`. */
@@ -58,14 +62,20 @@ export const SCALE = {
   T7: { households: 24 },                 // LCL evening high-price days with an in-home meter display (M1)
   T8: { households: 24 },                 // planned outings; ordinary, ash and stay-at-home days
   T9: { households: 80 },                 // ordinary ATUS days (paper ordinary days)
-  T10: { households: 6, eventDays: 2 },    // price display (original)
+  T10: { households: 48, eventDays: 2 },   // price display
   T11: { atusDays: 20, refitHouses: 1 },   // energy blindness, with the T9 and T12 days it is paired with
   T12: { houses: 16, daysPerHouse: 4 },    // REFIT comparison days
   T13: { holidayHouseholds: 10 },          // 10 illustrative one-shot holiday days
-  T14: { households: 8 },                  // peak-shaving policy (8 x 4 arms = 32 household-days)
+  T14: { households: 24 },                 // peak-time policy (24 x 4 arms = 96 household-days)
 }
 
 export const SEED = 20241124
+
+/**
+ * T1N (EX1): the first 15 of 5,000 generated London homes in which no adult works or studies away from
+ * home (experiments/magnitude_calib/n1/households.json).
+ */
+export const AT_HOME_HOUSES = ['n1-2', 'n1-3', 'n1-11', 'n1-12', 'n1-13', 'n1-16', 'n1-17', 'n1-19', 'n1-20', 'n1-25', 'n1-27', 'n1-28', 'n1-36', 'n1-38', 'n1-39']
 
 /** Historical seed salts, kept verbatim so the sampled households do not change. */
 const SEED_SALT = { t9: 'E1', t12: 'E2', t10: 'E4', t7: 'X10', t8: 'X12' } as const
@@ -273,8 +283,9 @@ export function experimentJobs(exp: ExperimentId): ExpJob[] {
     return [...atus, ...refit].map((h) =>
       mk('A6', h.source, h, `${h.source === 'ATUS' ? 'T9' : 'T12'}/${jobId('Ours', h.houseId, h.date)}`))
   }
-  if (exp === 'T1') {
-    return t1HouseDays().flatMap((h) => [
+  if (exp === 'T1' || exp === 'T1N') {
+    const homes = exp === 'T1' ? t1HouseDays() : t1HouseDays(AT_HOME_HOUSES.length).map((h, k) => ({ ...h, houseId: AT_HOME_HOUSES[k]! }))
+    return homes.flatMap((h) => [
       { ...mk('Ours', 'LONDON', { houseId: h.houseId, date: h.holiday }), id: `${jobId('Ours', h.houseId, h.holiday)}__hol`, event: 'holiday' as EventId },
       mk('Ours', 'LONDON', { houseId: h.houseId, date: h.holiday }),
       ...h.controls.map((d) => mk('Ours', 'LONDON', { houseId: h.houseId, date: d })),
@@ -334,6 +345,22 @@ export function experimentJobs(exp: ExperimentId): ExpJob[] {
       mk('M1', 'LONDON', { houseId: h.houseId, date: h.normal }),
       mk('Ours', 'LONDON', { houseId: h.houseId, date: h.event }),
     ])
+  }
+  if (exp === 'T7D') {
+    // EX5 without the money sentence: the event day and the ordinary day of every T7 home.
+    return t7HouseDays().flatMap((h) => [h.event, h.normal].map((date) => ({
+      ...mk('M1', 'LONDON', { houseId: h.houseId, date }), id: jobId('M2', h.houseId, date), noMoneyLine: true,
+    })))
+  }
+  if (exp === 'T15') {
+    // EX12: the T1 holidays with a shorter event sentence.
+    return t1HouseDays().flatMap((h) => (['holiday_public_only', 'holiday_name_only'] as const).map((event) => ({
+      ...mk('Ours', 'LONDON', { houseId: h.houseId, date: h.holiday }), id: `${jobId('Ours', h.houseId, h.holiday)}__${event}`, event: event as EventId,
+    })))
+  }
+  if (exp === 'T16') {
+    // EX13: the T14 days with a weaker exposure to the notice.
+    return experimentJobs('T14').map((j) => ({ ...j, exp: 'T16' as const, id: j.id.replace(`${j.condition}__`, `${j.condition}F__`), friction: true }))
   }
   if (exp === 'T14') {
     const days = t7HouseDays(SCALE.T14.households).map((h) => ({ houseId: h.houseId, date: h.normal }))
