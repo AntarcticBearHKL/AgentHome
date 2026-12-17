@@ -1,6 +1,6 @@
 ## 实验编号映射
 
-EX 编号与论文表 `tab:design`（Experimental designs）一致，以 `paper/main.tex` 2026-12-10 版（c4d6d15）为准。运行目录、任务清单和分析脚本仍沿用 T 编号；`GridHome/src/runs/` 与 `GridHome/analysis/eval/` 中的 T 编号不变。
+EX 编号与论文表 `tab:design`（Experimental designs）一致，以论文 2026-12-10 版为准。运行目录、任务清单和分析脚本仍沿用 T 编号；`GridHome/src/runs/` 与 `GridHome/analysis/eval/` 中的 T 编号不变。
 
 ### 论文中的实验
 

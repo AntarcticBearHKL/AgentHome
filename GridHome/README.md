@@ -74,7 +74,7 @@ cd analysis && .venv/Scripts/python -m pytest
 
 ## Data sources and licences
 
-The code is under the MIT licence, except `analysis/eval/crest_full.py` and `data/crest/`, which derive from the CREST Demand Model (GPL-3.0). The app's font is Resource Han Rounded (SIL Open Font License 1.1).
+The code is under the [MIT licence](../LICENSE), except `analysis/eval/crest_full.py`, `data/crest/` and `data/crest_*.csv`, which derive from the CREST Demand Model ([GPL-3.0](../LICENSES/GPL-3.0.txt)). The app's font is Resource Han Rounded ([SIL Open Font License 1.1](../LICENSES/OFL-1.1.txt)).
 
 | Data | Used for | Licence |
 |---|---|---|
