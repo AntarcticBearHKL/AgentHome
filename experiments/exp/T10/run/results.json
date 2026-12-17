@@ -1,0 +1,334 @@
+{
+  "provenance": {
+    "source_commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+    "original_job_list_sha256": "41b41bc40d08f164d4849f6ae72b414d3926c7eb9b1224013cdbd43bde81a784",
+    "tariff_events_sha256": "3a71d38f6ccece32301ee64eeb049223bd0bd6b2848f688af7b08408a9840d90",
+    "patched_prices_source_sha256": "f631229663056ba62c1eb5d21a20b30d65834e7432fe30b958e7be32578c0ea0",
+    "original_normal_day_pairings_preserved": true
+  },
+  "verified_simulator_runs": 576,
+  "reference_only": false,
+  "validation_issues": {},
+  "primary": {
+    "simulator_event_normal_pairs_planned": 80,
+    "simulator": {
+      "I1": {
+        "n": 47,
+        "mean_kwh": -0.32636179964539025,
+        "ci95_kwh": [
+          -1.1098271533244684,
+          0.317579428900708
+        ]
+      },
+      "I2": {
+        "n": 47,
+        "mean_kwh": 0.22190372340425535,
+        "ci95_kwh": [
+          -0.30561650726950346,
+          0.8256258182180849
+        ]
+      },
+      "I3": {
+        "n": 47,
+        "mean_kwh": -0.8283867411347517,
+        "ci95_kwh": [
+          -1.293902169991135,
+          -0.34250399392730646
+        ]
+      }
+    },
+    "same_household_prompt_contrasts": {
+      "I1_minus_I2": {
+        "n": 47,
+        "mean_kwh": -0.5482655230496454,
+        "ci95_kwh": [
+          -1.4903259119680854,
+          0.27863508444148966
+        ]
+      },
+      "I3_minus_I2": {
+        "n": 47,
+        "mean_kwh": -1.0502904645390068,
+        "ci95_kwh": [
+          -1.9197743527482272,
+          -0.2835259000886523
+        ]
+      },
+      "I3_minus_I1": {
+        "n": 47,
+        "mean_kwh": -0.5020249414893616,
+        "ci95_kwh": [
+          -1.2492053989361702,
+          0.2868145395390069
+        ]
+      }
+    },
+    "lcl_event_normal_pairs_available": 6155,
+    "lcl": {
+      "n": 79,
+      "mean_kwh": -0.10678989491817513,
+      "ci95_kwh": [
+        -0.22286891422283714,
+        -0.012599343441490492
+      ]
+    }
+  },
+  "sensitivity_observed_portion_of_all_windows": {
+    "simulator_event_normal_pairs_planned": 96,
+    "simulator": {
+      "I1": {
+        "n": 48,
+        "mean_kwh": -0.2620038645833334,
+        "ci95_kwh": [
+          -0.802863819184028,
+          0.24217202430555557
+        ]
+      },
+      "I2": {
+        "n": 48,
+        "mean_kwh": 0.044082395833333364,
+        "ci95_kwh": [
+          -0.36435076063368055,
+          0.47650028637152786
+        ]
+      },
+      "I3": {
+        "n": 48,
+        "mean_kwh": -0.7633585295138889,
+        "ci95_kwh": [
+          -1.2076750825086804,
+          -0.33866366015625005
+        ]
+      }
+    },
+    "same_household_prompt_contrasts": {
+      "I1_minus_I2": {
+        "n": 48,
+        "mean_kwh": -0.30608626041666676,
+        "ci95_kwh": [
+          -0.9566862793402778,
+          0.28838530269097135
+        ]
+      },
+      "I3_minus_I2": {
+        "n": 48,
+        "mean_kwh": -0.8074409253472222,
+        "ci95_kwh": [
+          -1.4421073649305558,
+          -0.19062455368923611
+        ]
+      },
+      "I3_minus_I1": {
+        "n": 48,
+        "mean_kwh": -0.5013546649305555,
+        "ci95_kwh": [
+          -1.1509925858940973,
+          0.11467359131944418
+        ]
+      }
+    },
+    "lcl_event_normal_pairs_available": 7377,
+    "lcl": {
+      "n": 79,
+      "mean_kwh": -0.0941118988989465,
+      "ci95_kwh": [
+        -0.1975906039863609,
+        -0.0084888002783065
+      ]
+    }
+  },
+  "early_events_clipped_in_sensitivity": [
+    {
+      "houseId": "t10-1",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-4",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-6",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-10",
+      "event": "2013-09-16",
+      "normal": "2013-09-09",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-13",
+      "event": "2013-02-17",
+      "normal": "2013-02-10",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-15",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-18",
+      "event": "2013-09-29",
+      "normal": "2013-09-22",
+      "start_slot": 26,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-28",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-32",
+      "event": "2013-09-29",
+      "normal": "2013-09-22",
+      "start_slot": 26,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-38",
+      "event": "2013-02-17",
+      "normal": "2013-02-10",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-40",
+      "event": "2013-06-07",
+      "normal": "2013-05-31",
+      "start_slot": 26,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-40",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-41",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-42",
+      "event": "2013-09-04",
+      "normal": "2013-08-28",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-44",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-45",
+      "event": "2013-02-17",
+      "normal": "2013-02-10",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    }
+  ],
+  "primary_common_household_event_pairs": {
+    "simulator_event_normal_pairs_planned": 80,
+    "simulator": {
+      "I1": {
+        "n": 47,
+        "mean_kwh": -0.32636179964539025,
+        "ci95_kwh": [
+          -1.1098271533244684,
+          0.317579428900708
+        ]
+      },
+      "I2": {
+        "n": 47,
+        "mean_kwh": 0.22190372340425535,
+        "ci95_kwh": [
+          -0.30561650726950346,
+          0.8256258182180849
+        ]
+      },
+      "I3": {
+        "n": 47,
+        "mean_kwh": -0.8283867411347517,
+        "ci95_kwh": [
+          -1.293902169991135,
+          -0.34250399392730646
+        ]
+      }
+    },
+    "same_household_prompt_contrasts": {
+      "I1_minus_I2": {
+        "n": 47,
+        "mean_kwh": -0.5482655230496454,
+        "ci95_kwh": [
+          -1.4903259119680854,
+          0.27863508444148966
+        ]
+      },
+      "I3_minus_I2": {
+        "n": 47,
+        "mean_kwh": -1.0502904645390068,
+        "ci95_kwh": [
+          -1.9197743527482272,
+          -0.2835259000886523
+        ]
+      },
+      "I3_minus_I1": {
+        "n": 47,
+        "mean_kwh": -0.5020249414893616,
+        "ci95_kwh": [
+          -1.2492053989361702,
+          0.2868145395390069
+        ]
+      }
+    },
+    "lcl_event_normal_pairs_available": 6155,
+    "lcl": {
+      "n": 79,
+      "mean_kwh": -0.10678989491817513,
+      "ci95_kwh": [
+        -0.22286891422283714,
+        -0.012599343441490492
+      ]
+    }
+  }
+}

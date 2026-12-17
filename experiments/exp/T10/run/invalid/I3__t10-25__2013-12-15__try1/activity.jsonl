@@ -1,0 +1,8 @@
+{"personId":"p1","activity":"sleep","start":0,"end":210,"roomId":"bedroom1","objectId":"bed1"}
+{"personId":"p1","activity":"personal_care","start":210,"end":225,"roomId":"bedroom1"}
+{"personId":"p1","activity":"walking","start":225,"end":226,"roomId":"bedroom1"}
+{"personId":"p1","activity":"cook","start":226,"end":246,"roomId":"kitchen","objectId":"hob"}
+{"personId":"p1","activity":"eat","start":246,"end":266,"roomId":"kitchen"}
+{"personId":"p1","activity":"kitchen_cleanup","start":266,"end":276,"roomId":"kitchen","objectId":"sink"}
+{"personId":"p1","activity":"laundry","start":276,"end":279,"roomId":"kitchen","objectId":"washer"}
+{"personId":"p1","activity":"kitchen_cleanup","start":279,"end":289,"roomId":"kitchen","objectId":"sink"}

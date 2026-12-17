@@ -1,0 +1,37 @@
+{
+  "id": "Ours__t1-3__2013-05-06__holalt",
+  "exp": "T5",
+  "condition": "Ours",
+  "source": "LONDON",
+  "houseId": "t1-3",
+  "date": "2013-05-06",
+  "seed": 20241124,
+  "pairOf": "T1/Ours__t1-3__2013-05-06__hol",
+  "event": "holiday_alt",
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 26,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time"
+    },
+    {
+      "id": "p2",
+      "age": 39,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 154,
+  "failedCalls": 0,
+  "tokens": 570278,
+  "allowanceUsd": 0.033541250000000015,
+  "listCostUsd": 0.05590197000000002,
+  "seconds": 746
+}

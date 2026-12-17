@@ -1,0 +1,242 @@
+[
+  {
+    "id": "A6__ATUS-20240504241928__2024-05-14",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504241928",
+    "date": "2024-05-14",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240504241928__2024-05-14"
+  },
+  {
+    "id": "A6__ATUS-20240403241369__2024-04-28",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240403241369",
+    "date": "2024-04-28",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240403241369__2024-04-28"
+  },
+  {
+    "id": "A6__ATUS-20241008241298__2024-10-17",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20241008241298",
+    "date": "2024-10-17",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20241008241298__2024-10-17"
+  },
+  {
+    "id": "A6__ATUS-20240605242299__2024-06-16",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605242299",
+    "date": "2024-06-16",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240605242299__2024-06-16"
+  },
+  {
+    "id": "A6__ATUS-20240707241983__2024-07-29",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240707241983",
+    "date": "2024-07-29",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240707241983__2024-07-29"
+  },
+  {
+    "id": "A6__ATUS-20240404241934__2024-04-28",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240404241934",
+    "date": "2024-04-28",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240404241934__2024-04-28"
+  },
+  {
+    "id": "A6__ATUS-20240908240581__2024-09-14",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240908240581",
+    "date": "2024-09-14",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240908240581__2024-09-14"
+  },
+  {
+    "id": "A6__ATUS-20241009240237__2024-10-19",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009240237",
+    "date": "2024-10-19",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20241009240237__2024-10-19"
+  },
+  {
+    "id": "A6__ATUS-20240504240905__2024-05-05",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240905",
+    "date": "2024-05-05",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240504240905__2024-05-05"
+  },
+  {
+    "id": "A6__ATUS-20241009242312__2024-10-14",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009242312",
+    "date": "2024-10-14",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20241009242312__2024-10-14"
+  },
+  {
+    "id": "A6__ATUS-20241211240935__2024-12-21",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20241211240935",
+    "date": "2024-12-21",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20241211240935__2024-12-21"
+  },
+  {
+    "id": "A6__ATUS-20240403241402__2024-04-27",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240403241402",
+    "date": "2024-04-27",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240403241402__2024-04-27"
+  },
+  {
+    "id": "A6__ATUS-20240503241835__2024-05-04",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240503241835",
+    "date": "2024-05-04",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240503241835__2024-05-04"
+  },
+  {
+    "id": "A6__ATUS-20240303242338__2024-03-24",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240303242338",
+    "date": "2024-03-24",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240303242338__2024-03-24"
+  },
+  {
+    "id": "A6__ATUS-20241110242134__2024-11-16",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20241110242134",
+    "date": "2024-11-16",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20241110242134__2024-11-16"
+  },
+  {
+    "id": "A6__ATUS-20240504240114__2024-05-04",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240114",
+    "date": "2024-05-04",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240504240114__2024-05-04"
+  },
+  {
+    "id": "A6__ATUS-20240504240526__2024-05-19",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240526",
+    "date": "2024-05-19",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240504240526__2024-05-19"
+  },
+  {
+    "id": "A6__ATUS-20240605241535__2024-06-27",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605241535",
+    "date": "2024-06-27",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20240605241535__2024-06-27"
+  },
+  {
+    "id": "A6__ATUS-20241008241213__2024-10-25",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20241008241213",
+    "date": "2024-10-25",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20241008241213__2024-10-25"
+  },
+  {
+    "id": "A6__ATUS-20241210242149__2024-12-22",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "ATUS",
+    "houseId": "ATUS-20241210242149",
+    "date": "2024-12-22",
+    "seed": 20241124,
+    "pairOf": "T9/Ours__ATUS-20241210242149__2024-12-22"
+  },
+  {
+    "id": "A6__REFIT20__2014-12-31",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2014-12-31",
+    "seed": 20241124,
+    "pairOf": "T12/Ours__REFIT20__2014-12-31"
+  },
+  {
+    "id": "A6__REFIT20__2015-03-17",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2015-03-17",
+    "seed": 20241124,
+    "pairOf": "T12/Ours__REFIT20__2015-03-17"
+  },
+  {
+    "id": "A6__REFIT20__2015-06-07",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2015-06-07",
+    "seed": 20241124,
+    "pairOf": "T12/Ours__REFIT20__2015-06-07"
+  },
+  {
+    "id": "A6__REFIT20__2014-11-15",
+    "exp": "T11",
+    "condition": "A6",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2014-11-15",
+    "seed": 20241124,
+    "pairOf": "T12/Ours__REFIT20__2014-11-15"
+  }
+]

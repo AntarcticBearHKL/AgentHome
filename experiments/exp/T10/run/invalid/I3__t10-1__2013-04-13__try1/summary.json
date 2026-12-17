@@ -1,0 +1,30 @@
+{
+  "id": "I3__t10-1__2013-04-13",
+  "exp": "T10",
+  "condition": "I3",
+  "source": "LONDON",
+  "houseId": "t10-1",
+  "date": "2013-04-13",
+  "seed": 20241124,
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": false,
+  "reasons": [
+    "p1 awake for 122 minutes without a wake-up"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 25,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "part_time"
+    }
+  ],
+  "calls": 62,
+  "failedCalls": 0,
+  "tokens": 227089,
+  "allowanceUsd": 0.0122472,
+  "listCostUsd": 0.020411939999999996,
+  "seconds": 1085
+}

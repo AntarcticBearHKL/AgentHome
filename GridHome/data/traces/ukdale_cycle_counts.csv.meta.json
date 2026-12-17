@@ -1,0 +1,11 @@
+{
+  "output": "ukdale_cycle_counts.csv",
+  "inputs": {
+    "raw/ukdale/ukdale.zip": "1998f4787c58ab0cd105524f4c3e6796ca961f64cafd42c289b87b7a925a26db"
+  },
+  "params": {
+    "source": "UK-DALE",
+    "cap": null
+  },
+  "rows": 39
+}

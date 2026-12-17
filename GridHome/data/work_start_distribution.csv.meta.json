@@ -1,0 +1,13 @@
+{
+  "output": "work_start_distribution.csv",
+  "inputs": {
+    "work/extract/atusresp_0324.dat": "15c7b9b272a5611c455e6292feafebe19f8403837d68d38111554f7f7bc5ebe2",
+    "work/extract/atusact_0324.dat": "c26e983f6222df55c5b74a70113b6552545a8fe59f8e9fdd5f4725be37a4998e",
+    "GridHome/data/atus_personas_2024.parquet": "539d23e3b01dd04fc41b816bbafde2ff4d253f8aa3f422f69a07db70fa0a76b4"
+  },
+  "params": {
+    "source": "ATUS 2024 dev split, employed respondents, weekdays",
+    "measure": "first episode with TRCODEP 05xxxx"
+  },
+  "rows": 157
+}

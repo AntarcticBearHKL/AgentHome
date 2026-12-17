@@ -1,0 +1,35 @@
+{
+  "valid": false,
+  "reasons": [
+    "p1 awake for 122 minutes without a wake-up"
+  ],
+  "metrics": {
+    "wakes": 29,
+    "uncommitted": 0,
+    "uncommittedRate": 0,
+    "actions": 70,
+    "rejections": 5,
+    "rejectionRate": 0.07142857142857142,
+    "dropped": 0,
+    "wakesByPerson": {
+      "p1": 29
+    },
+    "calls": 53,
+    "devices": [
+      "fridge",
+      "hob",
+      "washer",
+      "dryer",
+      "dishwasher",
+      "light_kitchen",
+      "light_living"
+    ],
+    "cooks": 4,
+    "firstAwake": {
+      "p1": 125
+    },
+    "outPeriods": {
+      "p1": []
+    }
+  }
+}

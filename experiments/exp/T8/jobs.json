@@ -1,0 +1,16 @@
+{
+  "total": 1,
+  "done": [
+    "Ours__ATUS-20240706241887__2024-07-16__planash"
+  ],
+  "failed": [],
+  "pending": [],
+  "usage": [
+    {
+      "weekly": 24,
+      "monthly": 12
+    }
+  ],
+  "usageLog": [],
+  "commit": "19996a53b032854a7364a17b30ac5ac73bfbff55"
+}

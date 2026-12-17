@@ -1,0 +1,177 @@
+source,house,channel,appliance_label,device_class,standby_w,samples
+REFIT,REFIT01,1,Fridge,fridge,0.0,2600406
+REFIT,REFIT01,2,Freezer(1),freezer,0.0,2178276
+REFIT,REFIT01,3,Freezer(2),freezer,0.0,2042883
+REFIT,REFIT01,4,Washer Dryer,washer_dryer,0.0,3367508
+REFIT,REFIT01,5,Washing Machine,washer,0.0,3331156
+REFIT,REFIT01,6,Dishwasher,dishwasher,0.0,3356893
+REFIT,REFIT01,7,Computer,computer,0.0,3172532
+REFIT,REFIT01,8,Television Site,tv,0.0,2810511
+REFIT,REFIT01,9,Electric Heater,heater,1.0,3079182
+REFIT,REFIT10,1,Magimix(Blender),other,0.0,2343329
+REFIT,REFIT10,2,Toaster,toaster,0.0,3496200
+REFIT,REFIT10,3,Chest Freezer,freezer,0.0,1476707
+REFIT,REFIT10,4,Fridge-Freezer,fridge,0.0,2758230
+REFIT,REFIT10,5,Washing Machine,washer,0.0,3230208
+REFIT,REFIT10,6,Dishwasher,dishwasher,1.0,2857233
+REFIT,REFIT10,7,Television Site,tv,18.0,18754
+REFIT,REFIT10,8,Microwave,microwave,0.0,3487536
+REFIT,REFIT10,9,K Mix,other,0.0,3493784
+REFIT,REFIT11,1,Fridge,fridge,0.0,2100695
+REFIT,REFIT11,2,Fridge-Freezer,fridge,0.0,1544134
+REFIT,REFIT11,3,Washing Machine,washer,0.0,2293886
+REFIT,REFIT11,4,Dishwasher,dishwasher,0.0,2310267
+REFIT,REFIT11,5,Computer Site,computer,0.0,2263034
+REFIT,REFIT11,6,Microwave,microwave,2.0,2319226
+REFIT,REFIT11,7,Kettle,kettle,0.0,2301700
+REFIT,REFIT11,8,Router,other,10.0,2322821
+REFIT,REFIT11,9,Hi-Fi,other,0.0,2322804
+REFIT,REFIT12,1,Fridge-Freezer,fridge,0.0,2164593
+REFIT,REFIT12,4,Computer Site,computer,0.0,3201329
+REFIT,REFIT12,5,Microwave,microwave,0.0,3226793
+REFIT,REFIT12,6,Kettle,kettle,0.0,3230765
+REFIT,REFIT12,7,Toaster,toaster,0.0,3230766
+REFIT,REFIT12,8,Television,tv,0.0,3230766
+REFIT,REFIT13,1,Television Site,tv,0.0,2393259
+REFIT,REFIT13,2,Freezer,freezer,0.0,2252119
+REFIT,REFIT13,3,Washing Machine,washer,0.0,2358785
+REFIT,REFIT13,4,Dishwasher,dishwasher,0.0,2421468
+REFIT,REFIT13,6,Network Site,other,0.0,1441610
+REFIT,REFIT13,7,Microwave,microwave,19.0,2458521
+REFIT,REFIT13,8,Microwave,microwave,1.0,2453098
+REFIT,REFIT13,9,Kettle,kettle,0.0,2437172
+REFIT,REFIT15,1,Fridge-Freezer,fridge,0.0,2107080
+REFIT,REFIT15,2,Tumble Dryer,other,0.0,3037277
+REFIT,REFIT15,3,Washing Machine,washer,0.0,2989564
+REFIT,REFIT15,4,Dishwasher,dishwasher,0.0,3062461
+REFIT,REFIT15,5,Computer Site,computer,0.0,3030631
+REFIT,REFIT15,6,Television Site,tv,0.0,2257680
+REFIT,REFIT15,7,Microwave,microwave,1.0,3059647
+REFIT,REFIT15,8,Hi-Fi,other,0.0,3049506
+REFIT,REFIT15,9,Toaster,toaster,0.0,3065268
+REFIT,REFIT16,1,Fridge-Freezer(1),fridge,0.0,1422342
+REFIT,REFIT16,2,Fridge-Freezer(2),fridge,0.0,1946731
+REFIT,REFIT16,3,Electric Heater(1),heater,0.0,2738983
+REFIT,REFIT16,4,Electric Heater(2),heater,0.0,2734212
+REFIT,REFIT16,5,Washing Machine,washer,0.0,2641156
+REFIT,REFIT16,6,Dishwasher,dishwasher,0.0,2686910
+REFIT,REFIT16,7,Computer Site,computer,6.0,506821
+REFIT,REFIT16,8,Television Site,tv,0.0,1993269
+REFIT,REFIT16,9,Dehumidifier,other,0.0,2548268
+REFIT,REFIT17,1,Freezer,freezer,0.0,1471198
+REFIT,REFIT17,2,Fridge-Freezer,fridge,0.0,1754433
+REFIT,REFIT17,3,Tumble Dryer,other,0.0,2793489
+REFIT,REFIT17,4,Washing Machine,washer,0.0,2748643
+REFIT,REFIT17,5,Computer Site,computer,3.0,2029035
+REFIT,REFIT17,6,Television Site,tv,16.0,2416510
+REFIT,REFIT17,7,Microwave,microwave,2.0,2789251
+REFIT,REFIT17,8,Kettle,kettle,0.0,2777522
+REFIT,REFIT17,9,TV Site(Bedroom),tv,1.0,2783203
+REFIT,REFIT18,1,Fridge(garage),fridge,0.0,1934847
+REFIT,REFIT18,2,Freezer(garage),freezer,0.0,1511642
+REFIT,REFIT18,3,Fridge-Freezer,fridge,9.0,1253443
+REFIT,REFIT18,4,Washer Dryer(garage),washer_dryer,0.0,2487290
+REFIT,REFIT18,5,Washing Machine,washer,0.0,2467407
+REFIT,REFIT18,6,Dishwasher,dishwasher,0.0,2456529
+REFIT,REFIT18,7,Desktop Computer,computer,19.0,1343975
+REFIT,REFIT18,8,Television Site,tv,20.0,987216
+REFIT,REFIT18,9,Microwave,microwave,1.0,2487324
+REFIT,REFIT19,1,Fridge Freezer,fridge,0.0,1479571
+REFIT,REFIT19,2,Washing Machine,washer,0.0,2923718
+REFIT,REFIT19,3,Television Site,tv,7.0,2591103
+REFIT,REFIT19,4,Microwave,microwave,0.0,3003059
+REFIT,REFIT19,5,Kettle,kettle,0.0,2994200
+REFIT,REFIT19,6,Toaster,toaster,0.0,3002966
+REFIT,REFIT19,7,Bread-maker,other,0.0,2970019
+REFIT,REFIT19,8,Games Console,other,0.0,2876096
+REFIT,REFIT19,9,Hi-Fi,other,0.0,2994747
+REFIT,REFIT02,1,Fridge-Freezer,fridge,1.0,1370812
+REFIT,REFIT02,2,Washing Machine,washer,0.0,2235354
+REFIT,REFIT02,3,Dishwasher,dishwasher,0.0,2147671
+REFIT,REFIT02,4,Television Site,tv,0.0,2106668
+REFIT,REFIT02,5,Microwave,microwave,0.0,2319895
+REFIT,REFIT02,6,Toaster,toaster,0.0,2321634
+REFIT,REFIT02,7,Hi-Fi,other,0.0,2324618
+REFIT,REFIT02,8,Kettle,kettle,0.0,2306445
+REFIT,REFIT02,9,Overhead Fan,other,0.0,2316789
+REFIT,REFIT20,1,Fridge,fridge,0.0,1481800
+REFIT,REFIT20,2,Freezer,freezer,2.0,1348033
+REFIT,REFIT20,3,Tumble Dryer,other,0.0,2519689
+REFIT,REFIT20,4,Washing Machine,washer,0.0,2507640
+REFIT,REFIT20,5,Dishwasher,dishwasher,0.0,2528534
+REFIT,REFIT20,6,Computer Site,computer,0.0,2417623
+REFIT,REFIT20,7,Television Site,tv,4.0,2141590
+REFIT,REFIT20,8,Microwave,microwave,2.0,2551173
+REFIT,REFIT20,9,Kettle,kettle,0.0,2549912
+REFIT,REFIT21,1,Fridge-Freezer,fridge,1.0,1484360
+REFIT,REFIT21,2,Tumble Dryer,other,0.0,2744580
+REFIT,REFIT21,3,Washing Machine,washer,0.0,2719345
+REFIT,REFIT21,4,Dishwasher,dishwasher,0.0,2550486
+REFIT,REFIT21,5,Food Mixer,other,0.0,2786027
+REFIT,REFIT21,6,Television,tv,0.0,2228138
+REFIT,REFIT21,7,Kettle,kettle,0.0,2780192
+REFIT,REFIT21,8,Vivarium,other,20.0,2786225
+REFIT,REFIT21,9,Pond Pump,other,0.0,2092399
+REFIT,REFIT03,1,Toaster,toaster,0.0,3390671
+REFIT,REFIT03,2,Fridge-Freezer,fridge,0.0,1794037
+REFIT,REFIT03,3,Freezer,freezer,0.0,1960852
+REFIT,REFIT03,4,Tumble Dryer,other,0.0,3277373
+REFIT,REFIT03,5,Dishwasher,dishwasher,0.0,3272398
+REFIT,REFIT03,6,Washing Machine,washer,0.0,3240349
+REFIT,REFIT03,7,Television Site,tv,0.0,2219736
+REFIT,REFIT03,8,Microwave,microwave,0.0,3389136
+REFIT,REFIT03,9,Kettle,kettle,0.0,3361912
+REFIT,REFIT04,1,Fridge,fridge,0.0,2794350
+REFIT,REFIT04,2,Freezer,freezer,0.0,1972416
+REFIT,REFIT04,3,Fridge-Freezer,fridge,0.0,2289746
+REFIT,REFIT04,4,Washing Machine(1),washer,0.0,3399701
+REFIT,REFIT04,5,Washing Machine(2),washer,0.0,3381114
+REFIT,REFIT04,6,Desktop Computer,computer,9.0,3161861
+REFIT,REFIT04,7,Television Site,tv,0.0,2037615
+REFIT,REFIT04,8,Microwave,microwave,2.0,3386310
+REFIT,REFIT04,9,Kettle,kettle,0.0,3392157
+REFIT,REFIT05,1,Fridge-Freezer,fridge,2.0,1900074
+REFIT,REFIT05,2,Tumble Dryer,other,0.0,3525580
+REFIT,REFIT05,3,Washing Machine,washer,3.0,3631858
+REFIT,REFIT05,4,Dishwasher,dishwasher,0.0,3464393
+REFIT,REFIT05,5,Desktop Computer,computer,9.0,2523827
+REFIT,REFIT05,6,Television Site,tv,0.0,2837354
+REFIT,REFIT05,7,Microwave,microwave,0.0,3755745
+REFIT,REFIT05,8,Kettle,kettle,0.0,3780172
+REFIT,REFIT05,9,Toaster,toaster,0.0,3796875
+REFIT,REFIT06,1,Freezer,freezer,0.0,1977707
+REFIT,REFIT06,2,Washing Machine,washer,0.0,3096929
+REFIT,REFIT06,3,Dishwasher,dishwasher,0.0,3098581
+REFIT,REFIT06,4,MJY Computer,computer,7.0,2042198
+REFIT,REFIT06,5,TV/Satellite,tv,14.0,2385579
+REFIT,REFIT06,6,Microwave,microwave,1.0,3126264
+REFIT,REFIT06,7,Kettle,kettle,0.0,3113446
+REFIT,REFIT06,8,Toaster,toaster,0.0,3134062
+REFIT,REFIT06,9,PGM Computer,computer,7.0,2836047
+REFIT,REFIT07,1,Fridge,fridge,0.0,2616989
+REFIT,REFIT07,2,Freezer(1),freezer,3.0,1602106
+REFIT,REFIT07,3,Freezer(2),freezer,0.0,3190535
+REFIT,REFIT07,4,Tumble Dryer,other,0.0,3198089
+REFIT,REFIT07,5,Washing Machine,washer,0.0,3084546
+REFIT,REFIT07,6,Dishwasher,dishwasher,0.0,3082313
+REFIT,REFIT07,7,Television Site,tv,0.0,2476519
+REFIT,REFIT07,8,Toaster,toaster,0.0,3287370
+REFIT,REFIT07,9,Kettle,kettle,0.0,3279826
+REFIT,REFIT08,1,Fridge,fridge,0.0,2371106
+REFIT,REFIT08,2,Freezer,freezer,0.0,2155882
+REFIT,REFIT08,3,Washer Dryer,washer_dryer,0.0,2902687
+REFIT,REFIT08,4,Washing Machine,washer,0.0,2835047
+REFIT,REFIT08,5,Toaster,toaster,0.0,2913364
+REFIT,REFIT08,6,Computer,computer,17.0,2734276
+REFIT,REFIT08,7,Television Site,tv,5.0,2375762
+REFIT,REFIT08,8,Microwave,microwave,2.0,2903097
+REFIT,REFIT08,9,Kettle,kettle,0.0,2898623
+REFIT,REFIT09,1,Fridge-Freezer,fridge,0.0,1437242
+REFIT,REFIT09,2,Washer Dryer,washer_dryer,0.0,2871418
+REFIT,REFIT09,3,Washing Machine,washer,0.0,2912672
+REFIT,REFIT09,4,Dishwasher,dishwasher,0.0,2791865
+REFIT,REFIT09,5,Television Site,tv,12.0,2471111
+REFIT,REFIT09,6,Microwave,microwave,0.0,2971621
+REFIT,REFIT09,7,Kettle,kettle,0.0,2949530
+REFIT,REFIT09,8,Hi-Fi,other,5.0,2976028
+REFIT,REFIT09,9,Electric Heater,heater,0.0,2956702

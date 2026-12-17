@@ -1,0 +1,44 @@
+{
+  "id": "Ours__ATUS-20240908240581__2024-09-14__home",
+  "exp": "T4",
+  "condition": "Ours",
+  "source": "ATUS",
+  "houseId": "ATUS-20240908240581",
+  "date": "2024-09-14",
+  "seed": 20241124,
+  "pairOf": "T9/Ours__ATUS-20240908240581__2024-09-14",
+  "event": "stayhome",
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20240908240581_1",
+      "age": 63,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "not_working"
+    },
+    {
+      "id": "20240908240581_2",
+      "age": 54,
+      "sex": "male",
+      "role": "spouse",
+      "employment": "not_working"
+    },
+    {
+      "id": "20240908240581_3",
+      "age": 85,
+      "sex": "female",
+      "role": "other",
+      "employment": "retired"
+    }
+  ],
+  "calls": 283,
+  "failedCalls": 0,
+  "tokens": 1125624,
+  "allowanceUsd": 0.07379586000000003,
+  "listCostUsd": 0.12299298999999994,
+  "seconds": 1436
+}

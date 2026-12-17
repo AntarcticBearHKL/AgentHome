@@ -1,0 +1,40 @@
+{
+  "id": "M1F__t7-23__2013-01-27",
+  "exp": "T7",
+  "condition": "M1",
+  "source": "LONDON",
+  "houseId": "t7-23",
+  "date": "2013-01-27",
+  "seed": 20241124,
+  "commit": "b49cd9e91fce63afc2726dfdeb4923b43ee048a8",
+  "valid": false,
+  "reasons": [
+    "event log does not end with day_end at 1440 (last run_paused at 714)",
+    "p1 timeline ends at 714, not 1440",
+    "p2 timeline ends at 714, not 1440",
+    "audit hits: 1"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 28,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "part_time"
+    },
+    {
+      "id": "p2",
+      "age": 33,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 162,
+  "failedCalls": 0,
+  "tokens": 622662,
+  "allowanceUsd": 0.03752884000000001,
+  "listCostUsd": 0.06254806999999998,
+  "seconds": 1947
+}

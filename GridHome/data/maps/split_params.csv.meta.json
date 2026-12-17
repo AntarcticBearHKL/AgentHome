@@ -1,0 +1,9 @@
+{
+  "output": "split_params.csv",
+  "inputs": {},
+  "params": {
+    "seed": 20241124,
+    "dev_fraction": 0.3
+  },
+  "rows": 4
+}

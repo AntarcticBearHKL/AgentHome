@@ -1,0 +1,722 @@
+[
+  {
+    "id": "Ours__ATUS-20240504241928__2024-05-14",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504241928",
+    "date": "2024-05-14",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240403241369__2024-04-28",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240403241369",
+    "date": "2024-04-28",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241008241298__2024-10-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241008241298",
+    "date": "2024-10-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605242299__2024-06-16",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605242299",
+    "date": "2024-06-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240707241983__2024-07-29",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240707241983",
+    "date": "2024-07-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240404241934__2024-04-28",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240404241934",
+    "date": "2024-04-28",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240908240581__2024-09-14",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240908240581",
+    "date": "2024-09-14",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241009240237__2024-10-19",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009240237",
+    "date": "2024-10-19",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504240905__2024-05-05",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240905",
+    "date": "2024-05-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241009242312__2024-10-14",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009242312",
+    "date": "2024-10-14",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241211240935__2024-12-21",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241211240935",
+    "date": "2024-12-21",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240403241402__2024-04-27",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240403241402",
+    "date": "2024-04-27",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240503241835__2024-05-04",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240503241835",
+    "date": "2024-05-04",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240303242338__2024-03-24",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240303242338",
+    "date": "2024-03-24",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241110242134__2024-11-16",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241110242134",
+    "date": "2024-11-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504240114__2024-05-04",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240114",
+    "date": "2024-05-04",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504240526__2024-05-19",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240526",
+    "date": "2024-05-19",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605241535__2024-06-27",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605241535",
+    "date": "2024-06-27",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241008241213__2024-10-25",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241008241213",
+    "date": "2024-10-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241210242149__2024-12-22",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241210242149",
+    "date": "2024-12-22",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240302241243__2024-03-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240302241243",
+    "date": "2024-03-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605240897__2024-06-16",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605240897",
+    "date": "2024-06-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240705241758__2024-07-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240705241758",
+    "date": "2024-07-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240706241317__2024-07-10",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240706241317",
+    "date": "2024-07-10",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605242312__2024-06-13",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605242312",
+    "date": "2024-06-13",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605242234__2024-06-15",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605242234",
+    "date": "2024-06-15",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240606242252__2024-06-29",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240606242252",
+    "date": "2024-06-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240908242229__2024-09-06",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240908242229",
+    "date": "2024-09-06",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241009241465__2024-10-06",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009241465",
+    "date": "2024-10-06",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240606242033__2024-06-30",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240606242033",
+    "date": "2024-06-30",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241009241084__2024-10-04",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009241084",
+    "date": "2024-10-04",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241111241084__2024-11-29",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241111241084",
+    "date": "2024-11-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241110240671__2024-11-16",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241110240671",
+    "date": "2024-11-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240908240523__2024-09-11",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240908240523",
+    "date": "2024-09-11",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240604240885__2024-06-01",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240604240885",
+    "date": "2024-06-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241211241588__2024-12-15",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241211241588",
+    "date": "2024-12-15",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240403241361__2024-04-25",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240403241361",
+    "date": "2024-04-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241009241407__2024-10-05",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009241407",
+    "date": "2024-10-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240907241853__2024-09-20",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240907241853",
+    "date": "2024-09-20",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504242066__2024-05-02",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504242066",
+    "date": "2024-05-02",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240705241116__2024-07-07",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240705241116",
+    "date": "2024-07-07",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240403242239__2024-04-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240403242239",
+    "date": "2024-04-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240112231571__2024-01-15",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240112231571",
+    "date": "2024-01-15",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240112230333__2024-01-24",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240112230333",
+    "date": "2024-01-24",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240403242153__2024-04-09",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240403242153",
+    "date": "2024-04-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240302241816__2024-03-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240302241816",
+    "date": "2024-03-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240404241339__2024-04-28",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240404241339",
+    "date": "2024-04-28",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241009241528__2024-10-07",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241009241528",
+    "date": "2024-10-07",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504240631__2024-05-31",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240631",
+    "date": "2024-05-31",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240505241320__2024-05-30",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240505241320",
+    "date": "2024-05-30",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504240536__2024-05-29",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504240536",
+    "date": "2024-05-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241109241445__2024-11-16",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241109241445",
+    "date": "2024-11-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241211240295__2024-12-12",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241211240295",
+    "date": "2024-12-12",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240808241087__2024-08-25",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240808241087",
+    "date": "2024-08-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504242017__2024-05-25",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504242017",
+    "date": "2024-05-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240302241534__2024-03-28",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240302241534",
+    "date": "2024-03-28",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605241283__2024-06-10",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605241283",
+    "date": "2024-06-10",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240705241828__2024-07-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240705241828",
+    "date": "2024-07-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240806241190__2024-08-07",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240806241190",
+    "date": "2024-08-07",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240606240767__2024-06-23",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240606240767",
+    "date": "2024-06-23",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605240871__2024-06-07",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605240871",
+    "date": "2024-06-07",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240302241673__2024-03-23",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240302241673",
+    "date": "2024-03-23",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240606240239__2024-06-28",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240606240239",
+    "date": "2024-06-28",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240201242343__2024-02-03",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240201242343",
+    "date": "2024-02-03",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240908241991__2024-09-08",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240908241991",
+    "date": "2024-09-08",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240706241472__2024-07-09",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240706241472",
+    "date": "2024-07-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240807241392__2024-08-25",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240807241392",
+    "date": "2024-08-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605242084__2024-06-10",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605242084",
+    "date": "2024-06-10",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241210240072__2024-12-14",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241210240072",
+    "date": "2024-12-14",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240706242251__2024-07-24",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240706242251",
+    "date": "2024-07-24",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240808241366__2024-08-27",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240808241366",
+    "date": "2024-08-27",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240504241888__2024-05-28",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240504241888",
+    "date": "2024-05-28",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240503241703__2024-05-19",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240503241703",
+    "date": "2024-05-19",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240807240146__2024-08-01",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240807240146",
+    "date": "2024-08-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605241212__2024-06-16",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605241212",
+    "date": "2024-06-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240807241481__2024-08-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240807241481",
+    "date": "2024-08-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240907241434__2024-09-11",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240907241434",
+    "date": "2024-09-11",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240605240618__2024-06-17",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240605240618",
+    "date": "2024-06-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20240606240518__2024-06-28",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20240606240518",
+    "date": "2024-06-28",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__ATUS-20241109241131__2024-11-08",
+    "exp": "T9",
+    "condition": "Ours",
+    "source": "ATUS",
+    "houseId": "ATUS-20241109241131",
+    "date": "2024-11-08",
+    "seed": 20241124
+  }
+]

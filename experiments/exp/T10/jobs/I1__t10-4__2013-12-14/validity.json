@@ -1,0 +1,40 @@
+{
+  "valid": true,
+  "reasons": [],
+  "metrics": {
+    "wakes": 34,
+    "uncommitted": 0,
+    "uncommittedRate": 0,
+    "actions": 79,
+    "rejections": 8,
+    "rejectionRate": 0.10126582278481013,
+    "dropped": 0,
+    "wakesByPerson": {
+      "p1": 34
+    },
+    "calls": 53,
+    "devices": [
+      "fridge",
+      "light_bed1",
+      "hob",
+      "light_kitchen",
+      "washer",
+      "dryer",
+      "tv",
+      "light_living",
+      "dishwasher"
+    ],
+    "cooks": 3,
+    "firstAwake": {
+      "p1": 180
+    },
+    "outPeriods": {
+      "p1": [
+        [
+          349,
+          400
+        ]
+      ]
+    }
+  }
+}

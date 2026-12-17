@@ -1,0 +1,11 @@
+{
+  "output": "lcl_split.csv",
+  "inputs": {
+    "raw/lcl/Partitioned_LCL_Data.zip": "149a6a9c43c622fd0a14b7d11be055665317d3018d9fb7e1043bd51420bfaea5"
+  },
+  "params": {
+    "seed": 20241124,
+    "dev_fraction": 0.3
+  },
+  "rows": 5566
+}

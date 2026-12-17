@@ -1,0 +1,362 @@
+[
+  {
+    "houseId": "REFIT01",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "4 bed",
+    "channels": [
+      "Computer",
+      "Dishwasher",
+      "Electric Heater",
+      "Freezer(1)",
+      "Freezer(2)",
+      "Fridge",
+      "Television Site",
+      "Washer Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT02",
+    "source": "REFIT",
+    "occupancy": 4,
+    "dwellingType": "Semi-detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Dishwasher",
+      "Fridge-Freezer",
+      "Hi-Fi",
+      "Kettle",
+      "Microwave",
+      "Overhead Fan",
+      "Television Site",
+      "Toaster",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT03",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Dishwasher",
+      "Freezer",
+      "Fridge-Freezer",
+      "Kettle",
+      "Microwave",
+      "Television Site",
+      "Toaster",
+      "Tumble Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT04",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "4 bed",
+    "channels": [
+      "Desktop Computer",
+      "Freezer",
+      "Fridge",
+      "Fridge-Freezer",
+      "Kettle",
+      "Microwave",
+      "Television Site",
+      "Washing Machine(1)",
+      "Washing Machine(2)"
+    ]
+  },
+  {
+    "houseId": "REFIT05",
+    "source": "REFIT",
+    "occupancy": 4,
+    "dwellingType": "Mid-terrace",
+    "bedrooms": "4 bed",
+    "channels": [
+      "Desktop Computer",
+      "Dishwasher",
+      "Fridge-Freezer",
+      "Kettle",
+      "Microwave",
+      "Television Site",
+      "Toaster",
+      "Tumble Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT06",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "4 bed",
+    "channels": [
+      "Dishwasher",
+      "Freezer",
+      "Kettle",
+      "MJY Computer",
+      "Microwave",
+      "PGM Computer",
+      "TV/Satellite",
+      "Toaster",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT07",
+    "source": "REFIT",
+    "occupancy": 4,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Dishwasher",
+      "Freezer(1)",
+      "Freezer(2)",
+      "Fridge",
+      "Kettle",
+      "Television Site",
+      "Toaster",
+      "Tumble Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT08",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "2 bed",
+    "channels": [
+      "Computer",
+      "Freezer",
+      "Fridge",
+      "Kettle",
+      "Microwave",
+      "Television Site",
+      "Toaster",
+      "Washer Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT09",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Dishwasher",
+      "Electric Heater",
+      "Fridge-Freezer",
+      "Hi-Fi",
+      "Kettle",
+      "Microwave",
+      "Television Site",
+      "Washer Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT10",
+    "source": "REFIT",
+    "occupancy": 4,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Chest Freezer",
+      "Dishwasher",
+      "Fridge-Freezer",
+      "K Mix",
+      "Magimix(Blender)",
+      "Microwave",
+      "Television Site",
+      "Toaster",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT11",
+    "source": "REFIT",
+    "occupancy": 1,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Computer Site",
+      "Dishwasher",
+      "Fridge",
+      "Fridge-Freezer",
+      "Hi-Fi",
+      "Kettle",
+      "Microwave",
+      "Router",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT12",
+    "source": "REFIT",
+    "occupancy": 3,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "???",
+      "???",
+      "???",
+      "Computer Site",
+      "Fridge-Freezer",
+      "Kettle",
+      "Microwave",
+      "Television",
+      "Toaster"
+    ]
+  },
+  {
+    "houseId": "REFIT13",
+    "source": "REFIT",
+    "occupancy": 4,
+    "dwellingType": "Detached",
+    "bedrooms": "4 bed",
+    "channels": [
+      "???",
+      "Dishwasher",
+      "Freezer",
+      "Kettle",
+      "Microwave",
+      "Microwave",
+      "Network Site",
+      "Television Site",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT15",
+    "source": "REFIT",
+    "occupancy": 1,
+    "dwellingType": "Semi-detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Computer Site",
+      "Dishwasher",
+      "Fridge-Freezer",
+      "Hi-Fi",
+      "Microwave",
+      "Television Site",
+      "Toaster",
+      "Tumble Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT16",
+    "source": "REFIT",
+    "occupancy": 6,
+    "dwellingType": "Detached",
+    "bedrooms": "5 bed",
+    "channels": [
+      "Computer Site",
+      "Dehumidifier",
+      "Dishwasher",
+      "Electric Heater(1)",
+      "Electric Heater(2)",
+      "Fridge-Freezer(1)",
+      "Fridge-Freezer(2)",
+      "Television Site",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT17",
+    "source": "REFIT",
+    "occupancy": 3,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Computer Site",
+      "Freezer",
+      "Fridge-Freezer",
+      "Kettle",
+      "Microwave",
+      "TV Site(Bedroom)",
+      "Television Site",
+      "Tumble Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT18",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Desktop Computer",
+      "Dishwasher",
+      "Freezer(garage)",
+      "Fridge(garage)",
+      "Fridge-Freezer",
+      "Microwave",
+      "Television Site",
+      "Washer Dryer(garage)",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT19",
+    "source": "REFIT",
+    "occupancy": 4,
+    "dwellingType": "Semi-detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Bread-maker",
+      "Fridge Freezer",
+      "Games Console",
+      "Hi-Fi",
+      "Kettle",
+      "Microwave",
+      "Television Site",
+      "Toaster",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT20",
+    "source": "REFIT",
+    "occupancy": 2,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Computer Site",
+      "Dishwasher",
+      "Freezer",
+      "Fridge",
+      "Kettle",
+      "Microwave",
+      "Television Site",
+      "Tumble Dryer",
+      "Washing Machine"
+    ]
+  },
+  {
+    "houseId": "REFIT21",
+    "source": "REFIT",
+    "occupancy": 4,
+    "dwellingType": "Detached",
+    "bedrooms": "3 bed",
+    "channels": [
+      "Dishwasher",
+      "Food Mixer",
+      "Fridge-Freezer",
+      "Kettle",
+      "Pond Pump",
+      "Television",
+      "Tumble Dryer",
+      "Vivarium",
+      "Washing Machine"
+    ]
+  }
+]

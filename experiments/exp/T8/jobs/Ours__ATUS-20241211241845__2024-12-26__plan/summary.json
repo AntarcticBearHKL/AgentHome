@@ -1,0 +1,64 @@
+{
+  "id": "Ours__ATUS-20241211241845__2024-12-26__plan",
+  "exp": "T8",
+  "condition": "Ours",
+  "source": "ATUS",
+  "houseId": "ATUS-20241211241845",
+  "date": "2024-12-26",
+  "seed": 20241124,
+  "event": "outing",
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20241211241845_1",
+      "age": 52,
+      "sex": "male",
+      "role": "respondent",
+      "employment": "full_time"
+    },
+    {
+      "id": "20241211241845_2",
+      "age": 48,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "not_working"
+    },
+    {
+      "id": "20241211241845_3",
+      "age": 16,
+      "sex": "female",
+      "role": "child",
+      "employment": "student"
+    },
+    {
+      "id": "20241211241845_4",
+      "age": 14,
+      "sex": "male",
+      "role": "child",
+      "employment": "student"
+    },
+    {
+      "id": "20241211241845_5",
+      "age": 12,
+      "sex": "male",
+      "role": "child",
+      "employment": "student"
+    },
+    {
+      "id": "20241211241845_6",
+      "age": 11,
+      "sex": "female",
+      "role": "child",
+      "employment": "student"
+    }
+  ],
+  "calls": 170,
+  "failedCalls": 0,
+  "tokens": 687197,
+  "allowanceUsd": 0.05607341999999999,
+  "listCostUsd": 0.09345559999999996,
+  "seconds": 1344
+}

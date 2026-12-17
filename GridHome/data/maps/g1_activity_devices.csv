@@ -1,0 +1,14 @@
+activity,condition,object_type,device_action,params_json,note
+cook,duration_minutes>10,hob,on,"{""level"":""medium""}",hob stays on until the activity ends
+cook,duration_minutes<=10,microwave,run,"{""minutes"":""activity_minutes""}",short cooking uses the microwave
+kitchen_cleanup,dishes_dirty>=12,dishwasher,load_then_start,"{""program"":""standard""}",load all dirty dishes then start
+kitchen_cleanup,dishes_dirty<12,sink,wash_dishes,"{""n"":""dirty_dishes""}",hand wash at the sink
+laundry,washer_present,washer,load_then_start,"{""program"":""standard""}",load dirty clothes then start
+laundry,washer_finished_and_dryer_present,dryer,load_then_start,"{""program"":""standard""}",started when the washer finishes
+laundry,washer_finished_and_no_dryer,drying_rack,hang,"{}",hang the wet clothes
+watch_tv,,tv,on,"{}",off when the activity ends
+screen_leisure,,computer,on,"{}",off when the activity ends
+work_or_study_at_home,,computer,on,"{}",off when the activity ends
+personal_care,duration_minutes>=10,hair_dryer,dry,"{""minutes"":5}",five minutes of hair drying
+any,room_is_dim_or_dark,light,on,"{}",one light per room
+any,room_becomes_empty,light,off,"{}",turn the room light off

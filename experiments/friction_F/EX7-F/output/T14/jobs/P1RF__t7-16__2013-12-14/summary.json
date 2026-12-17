@@ -1,0 +1,29 @@
+{
+  "id": "P1RF__t7-16__2013-12-14",
+  "exp": "T14",
+  "condition": "P1R",
+  "source": "LONDON",
+  "houseId": "t7-16",
+  "date": "2013-12-14",
+  "seed": 20241124,
+  "policyBaselineKwh": 0.6146500000000031,
+  "commit": "b49cd9e91fce63afc2726dfdeb4923b43ee048a8",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 69,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "retired"
+    }
+  ],
+  "calls": 88,
+  "failedCalls": 0,
+  "tokens": 330762,
+  "allowanceUsd": 0.021467879999999995,
+  "listCostUsd": 0.03577975,
+  "seconds": 395
+}

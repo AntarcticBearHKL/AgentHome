@@ -1,0 +1,36 @@
+{
+  "id": "Ours__ATUS-20241009242099__2024-10-16__planash",
+  "exp": "T8",
+  "condition": "Ours",
+  "source": "ATUS",
+  "houseId": "ATUS-20241009242099",
+  "date": "2024-10-16",
+  "seed": 20241124,
+  "event": "outing_ash",
+  "commit": "19996a53b032854a7364a17b30ac5ac73bfbff55",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20241009242099_1",
+      "age": 60,
+      "sex": "male",
+      "role": "respondent",
+      "employment": "full_time"
+    },
+    {
+      "id": "20241009242099_2",
+      "age": 66,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "retired"
+    }
+  ],
+  "calls": 85,
+  "failedCalls": 0,
+  "tokens": 318860,
+  "allowanceUsd": 0.023188939999999998,
+  "listCostUsd": 0.03864814000000001,
+  "seconds": 360
+}

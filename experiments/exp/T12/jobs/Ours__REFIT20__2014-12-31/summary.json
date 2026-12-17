@@ -1,0 +1,35 @@
+{
+  "id": "Ours__REFIT20__2014-12-31",
+  "exp": "T12",
+  "condition": "Ours",
+  "source": "REFIT",
+  "houseId": "REFIT20",
+  "date": "2014-12-31",
+  "seed": 20241124,
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 32,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time"
+    },
+    {
+      "id": "p2",
+      "age": 45,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 100,
+  "failedCalls": 0,
+  "tokens": 367248,
+  "allowanceUsd": 0.024738890000000006,
+  "listCostUsd": 0.04123138,
+  "seconds": 582
+}

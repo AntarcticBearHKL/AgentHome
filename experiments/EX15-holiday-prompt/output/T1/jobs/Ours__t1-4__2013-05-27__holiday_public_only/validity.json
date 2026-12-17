@@ -1,0 +1,40 @@
+{
+  "valid": false,
+  "reasons": [
+    "event log does not end with day_end at 1440 (last run_paused at 461)",
+    "p1 timeline ends at 461, not 1440",
+    "p2 timeline ends at 461, not 1440",
+    "audit hits: 1"
+  ],
+  "metrics": {
+    "wakes": 23,
+    "uncommitted": 0,
+    "uncommittedRate": 0,
+    "actions": 47,
+    "rejections": 5,
+    "rejectionRate": 0.10638297872340426,
+    "dropped": 0,
+    "wakesByPerson": {
+      "p1": 12,
+      "p2": 11
+    },
+    "calls": 36,
+    "devices": [
+      "fridge",
+      "hob",
+      "oven",
+      "dishwasher",
+      "washer",
+      "tv"
+    ],
+    "cooks": 3,
+    "firstAwake": {
+      "p1": 240,
+      "p2": 240
+    },
+    "outPeriods": {
+      "p1": [],
+      "p2": []
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "runId": "ad78846120dc",
+  "kernelVersion": "0.4.0-p3",
+  "houseId": "DEMO-01",
+  "date": "2024-03-11",
+  "seed": 20241124,
+  "startMinute": 0,
+  "configHash": "3674a238f31c5955",
+  "traceLibraryHash": "d0a67ed1056f2031e49ca7604805c44eda1ff7e839140ecdf85ee4d3d9d5e7a1",
+  "traceLibraryFullHash": "7257007130fcf56c1e387e93d4bcaca8fa153f9363d0b0e80af9458c1f4d8b8c",
+  "frozenHashes": {
+    "catalog": "9c23a580b3d879b1",
+    "powerModel": "be54a1b691d58351"
+  },
+  "createdAt": "2024-03-11T04:00:00Z",
+  "conditions": "Ours",
+  "agentKinds": {
+    "p1": "llm",
+    "p2": "llm",
+    "p3": "rule"
+  }
+}

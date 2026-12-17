@@ -1,0 +1,11 @@
+pandas==2.3.3
+numpy==2.2.6
+pyarrow==25.0.1
+pytest>=8.0
+openpyxl>=3.1
+py7zr>=0.22
+duckdb>=1.5
+scikit-learn>=1.7
+scipy>=1.15
+torch==2.14.1
+faker==37.1.0

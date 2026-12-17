@@ -1,0 +1,201 @@
+house,occupancy,construction,appliances_owned,dwelling_type,bedrooms,channel,appliance_label,device_class,readable
+1,2,1975-1980,35,Detached,4 bed,0,Aggregate,aggregate,True
+1,2,1975-1980,35,Detached,4 bed,1,Fridge,fridge,True
+1,2,1975-1980,35,Detached,4 bed,2,Freezer(1),freezer,True
+1,2,1975-1980,35,Detached,4 bed,3,Freezer(2),freezer,True
+1,2,1975-1980,35,Detached,4 bed,4,Washer Dryer,washer_dryer,True
+1,2,1975-1980,35,Detached,4 bed,5,Washing Machine,washer,True
+1,2,1975-1980,35,Detached,4 bed,6,Dishwasher,dishwasher,True
+1,2,1975-1980,35,Detached,4 bed,7,Computer,computer,True
+1,2,1975-1980,35,Detached,4 bed,8,Television Site,tv,True
+1,2,1975-1980,35,Detached,4 bed,9,Electric Heater,heater,True
+2,4,-,15,Semi-detached,3 bed,0,Aggregate,aggregate,True
+2,4,-,15,Semi-detached,3 bed,1,Fridge-Freezer,fridge,True
+2,4,-,15,Semi-detached,3 bed,2,Washing Machine,washer,True
+2,4,-,15,Semi-detached,3 bed,3,Dishwasher,dishwasher,True
+2,4,-,15,Semi-detached,3 bed,4,Television Site,tv,True
+2,4,-,15,Semi-detached,3 bed,5,Microwave,microwave,True
+2,4,-,15,Semi-detached,3 bed,6,Toaster,toaster,True
+2,4,-,15,Semi-detached,3 bed,7,Hi-Fi,other,True
+2,4,-,15,Semi-detached,3 bed,8,Kettle,kettle,True
+2,4,-,15,Semi-detached,3 bed,9,Overhead Fan,other,True
+3,2,1988,27,Detached,3 bed,0,Aggregate,aggregate,True
+3,2,1988,27,Detached,3 bed,1,Toaster,toaster,True
+3,2,1988,27,Detached,3 bed,2,Fridge-Freezer,fridge,True
+3,2,1988,27,Detached,3 bed,3,Freezer,freezer,True
+3,2,1988,27,Detached,3 bed,4,Tumble Dryer,other,True
+3,2,1988,27,Detached,3 bed,5,Dishwasher,dishwasher,True
+3,2,1988,27,Detached,3 bed,6,Washing Machine,washer,True
+3,2,1988,27,Detached,3 bed,7,Television Site,tv,True
+3,2,1988,27,Detached,3 bed,8,Microwave,microwave,True
+3,2,1988,27,Detached,3 bed,9,Kettle,kettle,True
+4,2,1850-1899,33,Detached,4 bed,0,Aggregate,aggregate,True
+4,2,1850-1899,33,Detached,4 bed,1,Fridge,fridge,True
+4,2,1850-1899,33,Detached,4 bed,2,Freezer,freezer,True
+4,2,1850-1899,33,Detached,4 bed,3,Fridge-Freezer,fridge,True
+4,2,1850-1899,33,Detached,4 bed,4,Washing Machine(1),washer,True
+4,2,1850-1899,33,Detached,4 bed,5,Washing Machine(2),washer,True
+4,2,1850-1899,33,Detached,4 bed,6,Desktop Computer,computer,True
+4,2,1850-1899,33,Detached,4 bed,7,Television Site,tv,True
+4,2,1850-1899,33,Detached,4 bed,8,Microwave,microwave,True
+4,2,1850-1899,33,Detached,4 bed,9,Kettle,kettle,True
+5,4,1878,44,Mid-terrace,4 bed,0,Aggregate,aggregate,True
+5,4,1878,44,Mid-terrace,4 bed,1,Fridge-Freezer,fridge,True
+5,4,1878,44,Mid-terrace,4 bed,2,Tumble Dryer,other,True
+5,4,1878,44,Mid-terrace,4 bed,3,Washing Machine,washer,True
+5,4,1878,44,Mid-terrace,4 bed,4,Dishwasher,dishwasher,True
+5,4,1878,44,Mid-terrace,4 bed,5,Desktop Computer,computer,True
+5,4,1878,44,Mid-terrace,4 bed,6,Television Site,tv,True
+5,4,1878,44,Mid-terrace,4 bed,7,Microwave,microwave,True
+5,4,1878,44,Mid-terrace,4 bed,8,Kettle,kettle,True
+5,4,1878,44,Mid-terrace,4 bed,9,Toaster,toaster,True
+6,2,2005,49,Detached,4 bed,0,Aggregate,aggregate,True
+6,2,2005,49,Detached,4 bed,1,Freezer,freezer,True
+6,2,2005,49,Detached,4 bed,2,Washing Machine,washer,True
+6,2,2005,49,Detached,4 bed,3,Dishwasher,dishwasher,True
+6,2,2005,49,Detached,4 bed,4,MJY Computer,computer,True
+6,2,2005,49,Detached,4 bed,5,TV/Satellite,tv,True
+6,2,2005,49,Detached,4 bed,6,Microwave,microwave,True
+6,2,2005,49,Detached,4 bed,7,Kettle,kettle,True
+6,2,2005,49,Detached,4 bed,8,Toaster,toaster,True
+6,2,2005,49,Detached,4 bed,9,PGM Computer,computer,True
+7,4,1965-1974,25,Detached,3 bed,0,Aggregate,aggregate,True
+7,4,1965-1974,25,Detached,3 bed,1,Fridge,fridge,True
+7,4,1965-1974,25,Detached,3 bed,2,Freezer(1),freezer,True
+7,4,1965-1974,25,Detached,3 bed,3,Freezer(2),freezer,True
+7,4,1965-1974,25,Detached,3 bed,4,Tumble Dryer,other,True
+7,4,1965-1974,25,Detached,3 bed,5,Washing Machine,washer,True
+7,4,1965-1974,25,Detached,3 bed,6,Dishwasher,dishwasher,True
+7,4,1965-1974,25,Detached,3 bed,7,Television Site,tv,True
+7,4,1965-1974,25,Detached,3 bed,8,Toaster,toaster,True
+7,4,1965-1974,25,Detached,3 bed,9,Kettle,kettle,True
+8,2,1966,35,Detached,2 bed,0,Aggregate,aggregate,True
+8,2,1966,35,Detached,2 bed,1,Fridge,fridge,True
+8,2,1966,35,Detached,2 bed,2,Freezer,freezer,True
+8,2,1966,35,Detached,2 bed,3,Washer Dryer,washer_dryer,True
+8,2,1966,35,Detached,2 bed,4,Washing Machine,washer,True
+8,2,1966,35,Detached,2 bed,5,Toaster,toaster,True
+8,2,1966,35,Detached,2 bed,6,Computer,computer,True
+8,2,1966,35,Detached,2 bed,7,Television Site,tv,True
+8,2,1966,35,Detached,2 bed,8,Microwave,microwave,True
+8,2,1966,35,Detached,2 bed,9,Kettle,kettle,True
+9,2,1919-1944,24,Detached,3 bed,0,Aggregate,aggregate,True
+9,2,1919-1944,24,Detached,3 bed,1,Fridge-Freezer,fridge,True
+9,2,1919-1944,24,Detached,3 bed,2,Washer Dryer,washer_dryer,True
+9,2,1919-1944,24,Detached,3 bed,3,Washing Machine,washer,True
+9,2,1919-1944,24,Detached,3 bed,4,Dishwasher,dishwasher,True
+9,2,1919-1944,24,Detached,3 bed,5,Television Site,tv,True
+9,2,1919-1944,24,Detached,3 bed,6,Microwave,microwave,True
+9,2,1919-1944,24,Detached,3 bed,7,Kettle,kettle,True
+9,2,1919-1944,24,Detached,3 bed,8,Hi-Fi,other,True
+9,2,1919-1944,24,Detached,3 bed,9,Electric Heater,heater,True
+10,4,1919-1944,31,Detached,3 bed,0,Aggregate,aggregate,True
+10,4,1919-1944,31,Detached,3 bed,1,Magimix(Blender),other,True
+10,4,1919-1944,31,Detached,3 bed,2,Toaster,toaster,True
+10,4,1919-1944,31,Detached,3 bed,3,Chest Freezer,freezer,True
+10,4,1919-1944,31,Detached,3 bed,4,Fridge-Freezer,fridge,True
+10,4,1919-1944,31,Detached,3 bed,5,Washing Machine,washer,True
+10,4,1919-1944,31,Detached,3 bed,6,Dishwasher,dishwasher,True
+10,4,1919-1944,31,Detached,3 bed,7,Television Site,tv,True
+10,4,1919-1944,31,Detached,3 bed,8,Microwave,microwave,True
+10,4,1919-1944,31,Detached,3 bed,9,K Mix,other,True
+11,1,1945-1964,25,Detached,3 bed,0,Aggregate,aggregate,True
+11,1,1945-1964,25,Detached,3 bed,1,Fridge,fridge,True
+11,1,1945-1964,25,Detached,3 bed,2,Fridge-Freezer,fridge,True
+11,1,1945-1964,25,Detached,3 bed,3,Washing Machine,washer,True
+11,1,1945-1964,25,Detached,3 bed,4,Dishwasher,dishwasher,True
+11,1,1945-1964,25,Detached,3 bed,5,Computer Site,computer,True
+11,1,1945-1964,25,Detached,3 bed,6,Microwave,microwave,True
+11,1,1945-1964,25,Detached,3 bed,7,Kettle,kettle,True
+11,1,1945-1964,25,Detached,3 bed,8,Router,other,True
+11,1,1945-1964,25,Detached,3 bed,9,Hi-Fi,other,True
+12,3,1991-1995,26,Detached,3 bed,0,Aggregate,aggregate,True
+12,3,1991-1995,26,Detached,3 bed,1,Fridge-Freezer,fridge,True
+12,3,1991-1995,26,Detached,3 bed,2,???,other,False
+12,3,1991-1995,26,Detached,3 bed,3,???,other,False
+12,3,1991-1995,26,Detached,3 bed,4,Computer Site,computer,True
+12,3,1991-1995,26,Detached,3 bed,5,Microwave,microwave,True
+12,3,1991-1995,26,Detached,3 bed,6,Kettle,kettle,True
+12,3,1991-1995,26,Detached,3 bed,7,Toaster,toaster,True
+12,3,1991-1995,26,Detached,3 bed,8,Television,tv,True
+12,3,1991-1995,26,Detached,3 bed,9,???,other,False
+13,4,post 2002,28,Detached,4 bed,0,Aggregate,aggregate,True
+13,4,post 2002,28,Detached,4 bed,1,Television Site,tv,True
+13,4,post 2002,28,Detached,4 bed,2,Freezer,freezer,True
+13,4,post 2002,28,Detached,4 bed,3,Washing Machine,washer,True
+13,4,post 2002,28,Detached,4 bed,4,Dishwasher,dishwasher,True
+13,4,post 2002,28,Detached,4 bed,5,???,other,False
+13,4,post 2002,28,Detached,4 bed,6,Network Site,other,True
+13,4,post 2002,28,Detached,4 bed,7,Microwave,microwave,True
+13,4,post 2002,28,Detached,4 bed,8,Microwave,microwave,True
+13,4,post 2002,28,Detached,4 bed,9,Kettle,kettle,True
+15,1,1965-1974,19,Semi-detached,3 bed,0,Aggregate,aggregate,True
+15,1,1965-1974,19,Semi-detached,3 bed,1,Fridge-Freezer,fridge,True
+15,1,1965-1974,19,Semi-detached,3 bed,2,Tumble Dryer,other,True
+15,1,1965-1974,19,Semi-detached,3 bed,3,Washing Machine,washer,True
+15,1,1965-1974,19,Semi-detached,3 bed,4,Dishwasher,dishwasher,True
+15,1,1965-1974,19,Semi-detached,3 bed,5,Computer Site,computer,True
+15,1,1965-1974,19,Semi-detached,3 bed,6,Television Site,tv,True
+15,1,1965-1974,19,Semi-detached,3 bed,7,Microwave,microwave,True
+15,1,1965-1974,19,Semi-detached,3 bed,8,Hi-Fi,other,True
+15,1,1965-1974,19,Semi-detached,3 bed,9,Toaster,toaster,True
+16,6,1981-1990,48,Detached,5 bed,0,Aggregate,aggregate,True
+16,6,1981-1990,48,Detached,5 bed,1,Fridge-Freezer(1),fridge,True
+16,6,1981-1990,48,Detached,5 bed,2,Fridge-Freezer(2),fridge,True
+16,6,1981-1990,48,Detached,5 bed,3,Electric Heater(1),heater,True
+16,6,1981-1990,48,Detached,5 bed,4,Electric Heater(2),heater,True
+16,6,1981-1990,48,Detached,5 bed,5,Washing Machine,washer,True
+16,6,1981-1990,48,Detached,5 bed,6,Dishwasher,dishwasher,True
+16,6,1981-1990,48,Detached,5 bed,7,Computer Site,computer,True
+16,6,1981-1990,48,Detached,5 bed,8,Television Site,tv,True
+16,6,1981-1990,48,Detached,5 bed,9,Dehumidifier,other,True
+17,3,mid 60s,22,Detached,3 bed,0,Aggregate,aggregate,True
+17,3,mid 60s,22,Detached,3 bed,1,Freezer,freezer,True
+17,3,mid 60s,22,Detached,3 bed,2,Fridge-Freezer,fridge,True
+17,3,mid 60s,22,Detached,3 bed,3,Tumble Dryer,other,True
+17,3,mid 60s,22,Detached,3 bed,4,Washing Machine,washer,True
+17,3,mid 60s,22,Detached,3 bed,5,Computer Site,computer,True
+17,3,mid 60s,22,Detached,3 bed,6,Television Site,tv,True
+17,3,mid 60s,22,Detached,3 bed,7,Microwave,microwave,True
+17,3,mid 60s,22,Detached,3 bed,8,Kettle,kettle,True
+17,3,mid 60s,22,Detached,3 bed,9,TV Site(Bedroom),tv,True
+18,2,1965-1974,34,Detached,3 bed,0,Aggregate,aggregate,True
+18,2,1965-1974,34,Detached,3 bed,1,Fridge(garage),fridge,True
+18,2,1965-1974,34,Detached,3 bed,2,Freezer(garage),freezer,True
+18,2,1965-1974,34,Detached,3 bed,3,Fridge-Freezer,fridge,True
+18,2,1965-1974,34,Detached,3 bed,4,Washer Dryer(garage),washer_dryer,True
+18,2,1965-1974,34,Detached,3 bed,5,Washing Machine,washer,True
+18,2,1965-1974,34,Detached,3 bed,6,Dishwasher,dishwasher,True
+18,2,1965-1974,34,Detached,3 bed,7,Desktop Computer,computer,True
+18,2,1965-1974,34,Detached,3 bed,8,Television Site,tv,True
+18,2,1965-1974,34,Detached,3 bed,9,Microwave,microwave,True
+19,4,1945-1964,26,Semi-detached,3 bed,0,Aggregate,aggregate,True
+19,4,1945-1964,26,Semi-detached,3 bed,1,Fridge Freezer,fridge,True
+19,4,1945-1964,26,Semi-detached,3 bed,2,Washing Machine,washer,True
+19,4,1945-1964,26,Semi-detached,3 bed,3,Television Site,tv,True
+19,4,1945-1964,26,Semi-detached,3 bed,4,Microwave,microwave,True
+19,4,1945-1964,26,Semi-detached,3 bed,5,Kettle,kettle,True
+19,4,1945-1964,26,Semi-detached,3 bed,6,Toaster,toaster,True
+19,4,1945-1964,26,Semi-detached,3 bed,7,Bread-maker,other,True
+19,4,1945-1964,26,Semi-detached,3 bed,8,Games Console,other,True
+19,4,1945-1964,26,Semi-detached,3 bed,9,Hi-Fi,other,True
+20,2,1965-1974,39,Detached,3 bed,0,Aggregate,aggregate,True
+20,2,1965-1974,39,Detached,3 bed,1,Fridge,fridge,True
+20,2,1965-1974,39,Detached,3 bed,2,Freezer,freezer,True
+20,2,1965-1974,39,Detached,3 bed,3,Tumble Dryer,other,True
+20,2,1965-1974,39,Detached,3 bed,4,Washing Machine,washer,True
+20,2,1965-1974,39,Detached,3 bed,5,Dishwasher,dishwasher,True
+20,2,1965-1974,39,Detached,3 bed,6,Computer Site,computer,True
+20,2,1965-1974,39,Detached,3 bed,7,Television Site,tv,True
+20,2,1965-1974,39,Detached,3 bed,8,Microwave,microwave,True
+20,2,1965-1974,39,Detached,3 bed,9,Kettle,kettle,True
+21,4,1981-1990,23,Detached,3 bed,0,Aggregate,aggregate,True
+21,4,1981-1990,23,Detached,3 bed,1,Fridge-Freezer,fridge,True
+21,4,1981-1990,23,Detached,3 bed,2,Tumble Dryer,other,True
+21,4,1981-1990,23,Detached,3 bed,3,Washing Machine,washer,True
+21,4,1981-1990,23,Detached,3 bed,4,Dishwasher,dishwasher,True
+21,4,1981-1990,23,Detached,3 bed,5,Food Mixer,other,True
+21,4,1981-1990,23,Detached,3 bed,6,Television,tv,True
+21,4,1981-1990,23,Detached,3 bed,7,Kettle,kettle,True
+21,4,1981-1990,23,Detached,3 bed,8,Vivarium,other,True
+21,4,1981-1990,23,Detached,3 bed,9,Pond Pump,other,True

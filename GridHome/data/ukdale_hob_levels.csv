@@ -1,0 +1,5 @@
+house,channel,label,p25_w,p50_w,p75_w,samples_on
+UKDALE2,9,rice_cooker,398.8,404.0,408.0,11288
+UKDALE2,19,cooker,128.0,256.0,1023.0,39
+UKDALE5,20,oven,111.0,2105.0,2134.0,32361
+UKDALE5,21,electric_hob,964.0,1599.0,1654.0,10309

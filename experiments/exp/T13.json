@@ -1,0 +1,1049 @@
+{
+ "T13": {
+  "note": "descriptive only; no estimate or confidence interval",
+  "n": 10,
+  "planned_actions": 1424,
+  "dropped_actions": 120,
+  "drop_rate": 0.084,
+  "mean_other_minutes": {
+   "oneshot": 82.6,
+   "react": 8.5
+  },
+  "cases": [
+   {
+    "house": "t1-10",
+    "date": "2013-08-26",
+    "planned": 87,
+    "dropped": 11,
+    "executed": 76,
+    "dropped_reasons": [
+     "schedule item rejected: There is no object called \"ready food\" here.",
+     "schedule item rejected: There are no dirty clothes.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: There are no finished dry clothes to unload.",
+     "schedule item rejected: There is no object called \"cooked meal\" here.",
+     "schedule item rejected: There is no object called \"ready food\" here.",
+     "schedule item rejected: There is no one here to spend time with.",
+     "schedule item rejected: There is no object called \"cooked meal\" here."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 568,
+      "read_or_rest": 265,
+      "watch_tv": 150,
+      "out": 120,
+      "exercise_or_hobby": 73,
+      "other": 72,
+      "cook": 60,
+      "kitchen_cleanup": 47,
+      "personal_care": 33,
+      "cleaning": 30,
+      "walking": 22
+     },
+     "shares": {
+      "sleep": 0.394,
+      "read_or_rest": 0.184,
+      "watch_tv": 0.104,
+      "out": 0.083,
+      "exercise_or_hobby": 0.051,
+      "other": 0.05,
+      "cook": 0.042,
+      "kitchen_cleanup": 0.033,
+      "personal_care": 0.023,
+      "cleaning": 0.021,
+      "walking": 0.015
+     },
+     "other_minutes": 72,
+     "devices": [
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_kitchen",
+      "light_living",
+      "oven",
+      "tv"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 740,
+      "read_or_rest": 265,
+      "cook": 100,
+      "eat": 100,
+      "kitchen_cleanup": 65,
+      "watch_tv": 60,
+      "laundry": 32,
+      "cleaning": 30,
+      "walking": 28,
+      "personal_care": 20
+     },
+     "shares": {
+      "sleep": 0.514,
+      "read_or_rest": 0.184,
+      "cook": 0.069,
+      "eat": 0.069,
+      "kitchen_cleanup": 0.045,
+      "watch_tv": 0.042,
+      "laundry": 0.022,
+      "cleaning": 0.021,
+      "walking": 0.019,
+      "personal_care": 0.014
+     },
+     "other_minutes": 0,
+     "devices": [
+      "dryer",
+      "fridge",
+      "hob",
+      "light_kitchen",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-1",
+    "date": "2013-03-29",
+    "planned": 111,
+    "dropped": 10,
+    "executed": 101,
+    "dropped_reasons": [
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There are no dirty clothes.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: There are no finished dry clothes to unload.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There is no ready food in the fridge."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 563,
+      "watch_tv": 195,
+      "out": 166,
+      "read_or_rest": 139,
+      "other": 78,
+      "cook": 75,
+      "eat": 74,
+      "personal_care": 48,
+      "cleaning": 34,
+      "exercise_or_hobby": 33,
+      "walking": 32,
+      "kitchen_cleanup": 3
+     },
+     "shares": {
+      "sleep": 0.391,
+      "watch_tv": 0.135,
+      "out": 0.115,
+      "read_or_rest": 0.097,
+      "other": 0.054,
+      "cook": 0.052,
+      "eat": 0.051,
+      "personal_care": 0.033,
+      "cleaning": 0.024,
+      "exercise_or_hobby": 0.023,
+      "walking": 0.022,
+      "kitchen_cleanup": 0.002
+     },
+     "other_minutes": 78,
+     "devices": [
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_hall",
+      "light_kitchen",
+      "light_living",
+      "tv"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 591,
+      "watch_tv": 253,
+      "read_or_rest": 250,
+      "eat": 95,
+      "cook": 70,
+      "kitchen_cleanup": 66,
+      "personal_care": 35,
+      "laundry": 32,
+      "exercise_or_hobby": 30,
+      "walking": 18
+     },
+     "shares": {
+      "sleep": 0.41,
+      "watch_tv": 0.176,
+      "read_or_rest": 0.174,
+      "eat": 0.066,
+      "cook": 0.049,
+      "kitchen_cleanup": 0.046,
+      "personal_care": 0.024,
+      "laundry": 0.022,
+      "exercise_or_hobby": 0.021,
+      "walking": 0.013
+     },
+     "other_minutes": 0,
+     "devices": [
+      "dryer",
+      "fridge",
+      "hob",
+      "light_kitchen",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-2",
+    "date": "2013-04-01",
+    "planned": 226,
+    "dropped": 20,
+    "executed": 206,
+    "dropped_reasons": [
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: The dishwasher is empty.",
+     "schedule item rejected: There is no object called \"bathroom\" here.",
+     "schedule item rejected: The washing machine is still running.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There are no finished dry clothes to unload.",
+     "schedule item rejected: There is no ready food in the fridge.",
+     "schedule item rejected: There is no ready food in the fridge.",
+     "schedule item rejected: The Kettle is already running.",
+     "schedule item rejected: There is no ready food in the fridge.",
+     "schedule item rejected: There is no ready food in the fridge.",
+     "schedule item rejected: There is no ready food in the fridge.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are clean dishes inside. Unload them first.",
+     "schedule item rejected: The dishes inside are already clean.",
+     "schedule item rejected: There are not enough dirty dishes."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 1063,
+      "read_or_rest": 458,
+      "out": 434,
+      "watch_tv": 309,
+      "personal_care": 155,
+      "walking": 100,
+      "eat": 95,
+      "other": 89,
+      "cook": 77,
+      "cleaning": 46,
+      "kitchen_cleanup": 26,
+      "screen_leisure": 25,
+      "laundry": 3
+     },
+     "shares": {
+      "sleep": 0.369,
+      "read_or_rest": 0.159,
+      "out": 0.151,
+      "watch_tv": 0.107,
+      "personal_care": 0.054,
+      "walking": 0.035,
+      "eat": 0.033,
+      "other": 0.031,
+      "cook": 0.027,
+      "cleaning": 0.016,
+      "kitchen_cleanup": 0.009,
+      "screen_leisure": 0.009,
+      "laundry": 0.001
+     },
+     "other_minutes": 89,
+     "devices": [
+      "dishwasher",
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_hall",
+      "light_kitchen",
+      "oven",
+      "tv",
+      "washer"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 1197,
+      "socialise_at_home": 450,
+      "watch_tv": 436,
+      "out": 295,
+      "eat": 160,
+      "kitchen_cleanup": 140,
+      "cook": 93,
+      "personal_care": 53,
+      "walking": 48,
+      "laundry": 8
+     },
+     "shares": {
+      "sleep": 0.416,
+      "socialise_at_home": 0.156,
+      "watch_tv": 0.151,
+      "out": 0.102,
+      "eat": 0.056,
+      "kitchen_cleanup": 0.049,
+      "cook": 0.032,
+      "personal_care": 0.018,
+      "walking": 0.017,
+      "laundry": 0.003
+     },
+     "other_minutes": 0,
+     "devices": [
+      "dishwasher",
+      "dryer",
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_hall",
+      "light_kitchen",
+      "light_living",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-3",
+    "date": "2013-05-06",
+    "planned": 155,
+    "dropped": 14,
+    "executed": 141,
+    "dropped_reasons": [
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: The dishwasher is empty.",
+     "schedule item rejected: There are no dirty clothes.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: The dishwasher is empty.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: The sink is in use by Elizabeth.",
+     "schedule item rejected: There is no one here to spend time with.",
+     "schedule item rejected: There is no TV here."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 1140,
+      "read_or_rest": 557,
+      "watch_tv": 292,
+      "out": 178,
+      "cleaning": 170,
+      "exercise_or_hobby": 132,
+      "eat": 99,
+      "walking": 64,
+      "personal_care": 63,
+      "socialise_at_home": 58,
+      "cook": 50,
+      "other": 39,
+      "kitchen_cleanup": 38
+     },
+     "shares": {
+      "sleep": 0.396,
+      "read_or_rest": 0.193,
+      "watch_tv": 0.101,
+      "out": 0.062,
+      "cleaning": 0.059,
+      "exercise_or_hobby": 0.046,
+      "eat": 0.034,
+      "walking": 0.022,
+      "personal_care": 0.022,
+      "socialise_at_home": 0.02,
+      "cook": 0.017,
+      "other": 0.014,
+      "kitchen_cleanup": 0.013
+     },
+     "other_minutes": 39,
+     "devices": [
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_bed2",
+      "light_kitchen",
+      "light_living",
+      "tv"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 1103,
+      "watch_tv": 769,
+      "socialise_at_home": 399,
+      "eat": 187,
+      "kitchen_cleanup": 119,
+      "cook": 115,
+      "read_or_rest": 55,
+      "personal_care": 50,
+      "walking": 42,
+      "laundry": 29,
+      "cleaning": 8,
+      "other": 4
+     },
+     "shares": {
+      "sleep": 0.383,
+      "watch_tv": 0.267,
+      "socialise_at_home": 0.139,
+      "eat": 0.065,
+      "kitchen_cleanup": 0.041,
+      "cook": 0.04,
+      "read_or_rest": 0.019,
+      "personal_care": 0.017,
+      "walking": 0.015,
+      "laundry": 0.01,
+      "cleaning": 0.003,
+      "other": 0.001
+     },
+     "other_minutes": 4,
+     "devices": [
+      "dishwasher",
+      "dryer",
+      "fridge",
+      "hob",
+      "kettle",
+      "light_kitchen",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-4",
+    "date": "2013-05-27",
+    "planned": 160,
+    "dropped": 7,
+    "executed": 153,
+    "dropped_reasons": [
+     "schedule item rejected: The bathroom is occupied (Shirley). The door is closed.",
+     "schedule item rejected: There are clean dishes inside. Unload them first.",
+     "schedule item rejected: The dishes inside are already clean.",
+     "schedule item rejected: The TV is off.",
+     "schedule item rejected: There are clean dishes inside. Unload them first.",
+     "schedule item rejected: The dishes inside are already clean.",
+     "schedule item rejected: The TV is off."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 1073,
+      "read_or_rest": 453,
+      "out": 438,
+      "eat": 180,
+      "socialise_at_home": 180,
+      "personal_care": 148,
+      "watch_tv": 120,
+      "cook": 100,
+      "other": 87,
+      "walking": 54,
+      "kitchen_cleanup": 47
+     },
+     "shares": {
+      "sleep": 0.373,
+      "read_or_rest": 0.157,
+      "out": 0.152,
+      "eat": 0.062,
+      "socialise_at_home": 0.062,
+      "personal_care": 0.051,
+      "watch_tv": 0.042,
+      "cook": 0.035,
+      "other": 0.03,
+      "walking": 0.019,
+      "kitchen_cleanup": 0.016
+     },
+     "other_minutes": 87,
+     "devices": [
+      "dishwasher",
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_kitchen",
+      "light_living",
+      "oven",
+      "tv"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 1106,
+      "socialise_at_home": 551,
+      "kitchen_cleanup": 221,
+      "eat": 194,
+      "read_or_rest": 189,
+      "watch_tv": 164,
+      "out": 134,
+      "cook": 125,
+      "walking": 77,
+      "laundry": 46,
+      "personal_care": 37,
+      "other": 36
+     },
+     "shares": {
+      "sleep": 0.384,
+      "socialise_at_home": 0.191,
+      "kitchen_cleanup": 0.077,
+      "eat": 0.067,
+      "read_or_rest": 0.066,
+      "watch_tv": 0.057,
+      "out": 0.047,
+      "cook": 0.043,
+      "walking": 0.027,
+      "laundry": 0.016,
+      "personal_care": 0.013,
+      "other": 0.013
+     },
+     "other_minutes": 36,
+     "devices": [
+      "dishwasher",
+      "dryer",
+      "fridge",
+      "hob",
+      "kettle",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-5",
+    "date": "2013-08-26",
+    "planned": 118,
+    "dropped": 5,
+    "executed": 113,
+    "dropped_reasons": [
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There are not enough dirty dishes."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 582,
+      "out": 149,
+      "watch_tv": 135,
+      "read_or_rest": 95,
+      "eat": 68,
+      "other": 67,
+      "personal_care": 59,
+      "screen_leisure": 45,
+      "cook": 44,
+      "kitchen_cleanup": 43,
+      "walking": 42,
+      "laundry": 42,
+      "cleaning": 35,
+      "exercise_or_hobby": 34
+     },
+     "shares": {
+      "sleep": 0.404,
+      "out": 0.103,
+      "watch_tv": 0.094,
+      "read_or_rest": 0.066,
+      "eat": 0.047,
+      "other": 0.047,
+      "personal_care": 0.041,
+      "screen_leisure": 0.031,
+      "cook": 0.031,
+      "kitchen_cleanup": 0.03,
+      "walking": 0.029,
+      "laundry": 0.029,
+      "cleaning": 0.024,
+      "exercise_or_hobby": 0.024
+     },
+     "other_minutes": 67,
+     "devices": [
+      "dryer",
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_kitchen",
+      "light_living",
+      "oven",
+      "tv",
+      "washer"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 870,
+      "read_or_rest": 136,
+      "watch_tv": 120,
+      "eat": 80,
+      "cook": 78,
+      "laundry": 49,
+      "walking": 33,
+      "personal_care": 30,
+      "kitchen_cleanup": 24,
+      "cleaning": 20,
+      "awake": 0
+     },
+     "shares": {
+      "sleep": 0.604,
+      "read_or_rest": 0.094,
+      "watch_tv": 0.083,
+      "eat": 0.056,
+      "cook": 0.054,
+      "laundry": 0.034,
+      "walking": 0.023,
+      "personal_care": 0.021,
+      "kitchen_cleanup": 0.017,
+      "cleaning": 0.014,
+      "awake": 0.0
+     },
+     "other_minutes": 0,
+     "devices": [
+      "dryer",
+      "fridge",
+      "hob",
+      "light_kitchen",
+      "light_living",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-6",
+    "date": "2013-03-29",
+    "planned": 123,
+    "dropped": 9,
+    "executed": 114,
+    "dropped_reasons": [
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There are no dirty clothes.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: There are no finished dry clothes to unload.",
+     "schedule item rejected: There are not enough dirty dishes."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 508,
+      "read_or_rest": 207,
+      "watch_tv": 150,
+      "out": 85,
+      "cleaning": 71,
+      "exercise_or_hobby": 68,
+      "cook": 65,
+      "screen_leisure": 63,
+      "personal_care": 59,
+      "eat": 58,
+      "other": 46,
+      "walking": 36,
+      "kitchen_cleanup": 24
+     },
+     "shares": {
+      "sleep": 0.353,
+      "read_or_rest": 0.144,
+      "watch_tv": 0.104,
+      "out": 0.059,
+      "cleaning": 0.049,
+      "exercise_or_hobby": 0.047,
+      "cook": 0.045,
+      "screen_leisure": 0.044,
+      "personal_care": 0.041,
+      "eat": 0.04,
+      "other": 0.032,
+      "walking": 0.025,
+      "kitchen_cleanup": 0.017
+     },
+     "other_minutes": 46,
+     "devices": [
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_hall",
+      "light_kitchen",
+      "light_living",
+      "tv"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 584,
+      "watch_tv": 313,
+      "read_or_rest": 154,
+      "kitchen_cleanup": 98,
+      "eat": 95,
+      "cook": 75,
+      "cleaning": 40,
+      "laundry": 32,
+      "walking": 26,
+      "personal_care": 23
+     },
+     "shares": {
+      "sleep": 0.406,
+      "watch_tv": 0.217,
+      "read_or_rest": 0.107,
+      "kitchen_cleanup": 0.068,
+      "eat": 0.066,
+      "cook": 0.052,
+      "cleaning": 0.028,
+      "laundry": 0.022,
+      "walking": 0.018,
+      "personal_care": 0.016
+     },
+     "other_minutes": 0,
+     "devices": [
+      "dishwasher",
+      "dryer",
+      "fridge",
+      "hob",
+      "light_living",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-7",
+    "date": "2013-04-01",
+    "planned": 220,
+    "dropped": 17,
+    "executed": 203,
+    "dropped_reasons": [
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: The dishwasher is empty.",
+     "schedule item rejected: The washing machine is still running.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: There are no finished dry clothes to unload.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: The dishwasher is empty.",
+     "schedule item rejected: There is no TV here.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: The dishwasher is empty.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There is no cooked food ready."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 1043,
+      "read_or_rest": 560,
+      "watch_tv": 220,
+      "out": 217,
+      "exercise_or_hobby": 172,
+      "socialise_at_home": 137,
+      "personal_care": 121,
+      "other": 119,
+      "eat": 111,
+      "walking": 82,
+      "cook": 49,
+      "cleaning": 40,
+      "kitchen_cleanup": 6,
+      "laundry": 3
+     },
+     "shares": {
+      "sleep": 0.362,
+      "read_or_rest": 0.194,
+      "watch_tv": 0.076,
+      "out": 0.075,
+      "exercise_or_hobby": 0.06,
+      "socialise_at_home": 0.048,
+      "personal_care": 0.042,
+      "other": 0.041,
+      "eat": 0.039,
+      "walking": 0.028,
+      "cook": 0.017,
+      "cleaning": 0.014,
+      "kitchen_cleanup": 0.002,
+      "laundry": 0.001
+     },
+     "other_minutes": 119,
+     "devices": [
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_hall",
+      "light_kitchen",
+      "light_living",
+      "oven",
+      "tv",
+      "washer"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 1424,
+      "watch_tv": 508,
+      "socialise_at_home": 287,
+      "cook": 196,
+      "eat": 128,
+      "walking": 79,
+      "laundry": 64,
+      "kitchen_cleanup": 56,
+      "personal_care": 47,
+      "cleaning": 40,
+      "read_or_rest": 26,
+      "other": 25
+     },
+     "shares": {
+      "sleep": 0.494,
+      "watch_tv": 0.176,
+      "socialise_at_home": 0.1,
+      "cook": 0.068,
+      "eat": 0.044,
+      "walking": 0.027,
+      "laundry": 0.022,
+      "kitchen_cleanup": 0.019,
+      "personal_care": 0.016,
+      "cleaning": 0.014,
+      "read_or_rest": 0.009,
+      "other": 0.009
+     },
+     "other_minutes": 25,
+     "devices": [
+      "dishwasher",
+      "dryer",
+      "fridge",
+      "hob",
+      "kettle",
+      "light_kitchen",
+      "light_living",
+      "oven",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-8",
+    "date": "2013-05-06",
+    "planned": 129,
+    "dropped": 15,
+    "executed": 114,
+    "dropped_reasons": [
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There are no dirty clothes.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: There are no finished dry clothes to unload.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There is no ready food in the fridge.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There is no ready food in the fridge.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 568,
+      "read_or_rest": 236,
+      "watch_tv": 150,
+      "other": 120,
+      "out": 85,
+      "exercise_or_hobby": 83,
+      "cook": 54,
+      "personal_care": 43,
+      "walking": 42,
+      "eat": 31,
+      "cleaning": 28
+     },
+     "shares": {
+      "sleep": 0.394,
+      "read_or_rest": 0.164,
+      "watch_tv": 0.104,
+      "other": 0.083,
+      "out": 0.059,
+      "exercise_or_hobby": 0.058,
+      "cook": 0.037,
+      "personal_care": 0.03,
+      "walking": 0.029,
+      "eat": 0.022,
+      "cleaning": 0.019
+     },
+     "other_minutes": 120,
+     "devices": [
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_kitchen",
+      "light_living",
+      "oven",
+      "tv"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 623,
+      "watch_tv": 230,
+      "read_or_rest": 225,
+      "eat": 100,
+      "kitchen_cleanup": 86,
+      "cook": 75,
+      "personal_care": 35,
+      "walking": 34,
+      "laundry": 27,
+      "other": 5
+     },
+     "shares": {
+      "sleep": 0.433,
+      "watch_tv": 0.16,
+      "read_or_rest": 0.156,
+      "eat": 0.069,
+      "kitchen_cleanup": 0.06,
+      "cook": 0.052,
+      "personal_care": 0.024,
+      "walking": 0.024,
+      "laundry": 0.019,
+      "other": 0.003
+     },
+     "other_minutes": 5,
+     "devices": [
+      "dryer",
+      "fridge",
+      "hob",
+      "kettle",
+      "tv",
+      "washer"
+     ]
+    }
+   },
+   {
+    "house": "t1-9",
+    "date": "2013-05-27",
+    "planned": 95,
+    "dropped": 12,
+    "executed": 83,
+    "dropped_reasons": [
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: There are no dirty clothes.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: The washing machine is empty.",
+     "schedule item rejected: There are no wet clothes.",
+     "schedule item rejected: Load wet clothes before starting the dryer.",
+     "schedule item rejected: There are no finished dry clothes to unload.",
+     "schedule item rejected: There is no cooked food ready.",
+     "schedule item rejected: There are not enough dirty dishes.",
+     "schedule item rejected: Personal care belongs in a bathroom or bedroom.",
+     "schedule item rejected: There are not enough dirty dishes."
+    ],
+    "oneshot": {
+     "minutes": {
+      "sleep": 540,
+      "out": 173,
+      "watch_tv": 150,
+      "read_or_rest": 137,
+      "other": 109,
+      "cook": 64,
+      "screen_leisure": 63,
+      "personal_care": 55,
+      "exercise_or_hobby": 55,
+      "eat": 42,
+      "cleaning": 34,
+      "walking": 18
+     },
+     "shares": {
+      "sleep": 0.375,
+      "out": 0.12,
+      "watch_tv": 0.104,
+      "read_or_rest": 0.095,
+      "other": 0.076,
+      "cook": 0.044,
+      "screen_leisure": 0.044,
+      "personal_care": 0.038,
+      "exercise_or_hobby": 0.038,
+      "eat": 0.029,
+      "cleaning": 0.024,
+      "walking": 0.013
+     },
+     "other_minutes": 109,
+     "devices": [
+      "fridge",
+      "hair_dryer",
+      "hob",
+      "kettle",
+      "light_bath",
+      "light_bed1",
+      "light_kitchen",
+      "light_living",
+      "oven",
+      "tv"
+     ]
+    },
+    "react": {
+     "minutes": {
+      "sleep": 807,
+      "read_or_rest": 150,
+      "watch_tv": 114,
+      "out": 72,
+      "cook": 60,
+      "eat": 60,
+      "laundry": 57,
+      "kitchen_cleanup": 46,
+      "personal_care": 35,
+      "walking": 24,
+      "other": 15
+     },
+     "shares": {
+      "sleep": 0.56,
+      "read_or_rest": 0.104,
+      "watch_tv": 0.079,
+      "out": 0.05,
+      "cook": 0.042,
+      "eat": 0.042,
+      "laundry": 0.04,
+      "kitchen_cleanup": 0.032,
+      "personal_care": 0.024,
+      "walking": 0.017,
+      "other": 0.01
+     },
+     "other_minutes": 15,
+     "devices": [
+      "dryer",
+      "fridge",
+      "hob",
+      "tv",
+      "washer"
+     ]
+    }
+   }
+  ]
+ },
+ "verdicts": {}
+}

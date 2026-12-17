@@ -1,0 +1,557 @@
+[
+  {
+    "id": "Ours__n1-2__2013-03-29__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-2",
+    "date": "2013-03-29",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-2__2013-03-29",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-2",
+    "date": "2013-03-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-2__2013-03-22",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-2",
+    "date": "2013-03-22",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-2__2013-04-05",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-2",
+    "date": "2013-04-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-3__2013-04-01__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-3",
+    "date": "2013-04-01",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-3__2013-04-01",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-3",
+    "date": "2013-04-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-3__2013-03-25",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-3",
+    "date": "2013-03-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-3__2013-04-08",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-3",
+    "date": "2013-04-08",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-11__2013-05-06__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-11",
+    "date": "2013-05-06",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-11__2013-05-06",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-11",
+    "date": "2013-05-06",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-11__2013-04-29",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-11",
+    "date": "2013-04-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-11__2013-05-13",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-11",
+    "date": "2013-05-13",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-12__2013-05-27__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-12",
+    "date": "2013-05-27",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-12__2013-05-27",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-12",
+    "date": "2013-05-27",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-12__2013-05-20",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-12",
+    "date": "2013-05-20",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-12__2013-06-03",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-12",
+    "date": "2013-06-03",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-13__2013-08-26__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-13",
+    "date": "2013-08-26",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-13__2013-08-26",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-13",
+    "date": "2013-08-26",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-13__2013-08-19",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-13",
+    "date": "2013-08-19",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-13__2013-09-02",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-13",
+    "date": "2013-09-02",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-16__2013-03-29__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-16",
+    "date": "2013-03-29",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-16__2013-03-29",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-16",
+    "date": "2013-03-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-16__2013-03-22",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-16",
+    "date": "2013-03-22",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-16__2013-04-05",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-16",
+    "date": "2013-04-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-17__2013-04-01__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-17",
+    "date": "2013-04-01",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-17__2013-04-01",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-17",
+    "date": "2013-04-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-17__2013-03-25",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-17",
+    "date": "2013-03-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-17__2013-04-08",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-17",
+    "date": "2013-04-08",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-19__2013-05-06__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-19",
+    "date": "2013-05-06",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-19__2013-05-06",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-19",
+    "date": "2013-05-06",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-19__2013-04-29",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-19",
+    "date": "2013-04-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-19__2013-05-13",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-19",
+    "date": "2013-05-13",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-20__2013-05-27__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-20",
+    "date": "2013-05-27",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-20__2013-05-27",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-20",
+    "date": "2013-05-27",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-20__2013-05-20",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-20",
+    "date": "2013-05-20",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-20__2013-06-03",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-20",
+    "date": "2013-06-03",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-25__2013-08-26__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-25",
+    "date": "2013-08-26",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-25__2013-08-26",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-25",
+    "date": "2013-08-26",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-25__2013-08-19",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-25",
+    "date": "2013-08-19",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-25__2013-09-02",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-25",
+    "date": "2013-09-02",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-27__2013-03-29__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-27",
+    "date": "2013-03-29",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-27__2013-03-29",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-27",
+    "date": "2013-03-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-27__2013-03-22",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-27",
+    "date": "2013-03-22",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-27__2013-04-05",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-27",
+    "date": "2013-04-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-28__2013-04-01__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-28",
+    "date": "2013-04-01",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-28__2013-04-01",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-28",
+    "date": "2013-04-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-28__2013-03-25",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-28",
+    "date": "2013-03-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-28__2013-04-08",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-28",
+    "date": "2013-04-08",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-36__2013-05-06__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-36",
+    "date": "2013-05-06",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-36__2013-05-06",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-36",
+    "date": "2013-05-06",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-36__2013-04-29",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-36",
+    "date": "2013-04-29",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-36__2013-05-13",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-36",
+    "date": "2013-05-13",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-38__2013-05-27__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-38",
+    "date": "2013-05-27",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-38__2013-05-27",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-38",
+    "date": "2013-05-27",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-38__2013-05-20",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-38",
+    "date": "2013-05-20",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-38__2013-06-03",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-38",
+    "date": "2013-06-03",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-39__2013-08-26__hol",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-39",
+    "date": "2013-08-26",
+    "seed": 20241124,
+    "event": "holiday"
+  },
+  {
+    "id": "Ours__n1-39__2013-08-26",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-39",
+    "date": "2013-08-26",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-39__2013-08-19",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-39",
+    "date": "2013-08-19",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__n1-39__2013-09-02",
+    "exp": "T1",
+    "condition": "Ours",
+    "source": "LONDON",
+    "houseId": "n1-39",
+    "date": "2013-09-02",
+    "seed": 20241124
+  }
+]

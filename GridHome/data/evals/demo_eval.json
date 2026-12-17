@@ -1,0 +1,87 @@
+{
+  "generated": "demo-development-set",
+  "formal_results": false,
+  "fr_daily": {
+    "d": 3546.997666004524,
+    "noise": 91.2340357806008,
+    "fr": 38.878009019948735,
+    "boot": 200
+  },
+  "activity_jsd_sleep": 0.4803429560844302,
+  "c2st_auc": 0.4537037037037037,
+  "e8": {
+    "t1": {
+      "mae": 0.17821499224215426,
+      "n_train": 83,
+      "n_test": 36
+    },
+    "t2": {
+      "exact_match": 0.9454545454545454,
+      "per_appliance": {
+        "washer": 1.0,
+        "dishwasher": 0.9636363636363636,
+        "kettle": 0.9818181818181818
+      },
+      "n_train": 125,
+      "n_test": 55
+    },
+    "t3": {
+      "1": 0.3262672737850156,
+      "2": 0.24318440947800427,
+      "5": 0.1632789585960247,
+      "10": 0.1264923513406379,
+      "20": 0.09323384365376677
+    },
+    "usability_t1": 1.0
+  },
+  "conditions": [
+    {
+      "id": "Ours",
+      "a": 0.78,
+      "b": 0.74,
+      "cell": "sound"
+    },
+    {
+      "id": "B1",
+      "a": 0.31,
+      "b": 0.72,
+      "cell": "right_result_wrong_reasons"
+    },
+    {
+      "id": "B3",
+      "a": 0.55,
+      "b": 0.61,
+      "cell": "not_usable"
+    },
+    {
+      "id": "A1",
+      "a": 0.42,
+      "b": 0.83,
+      "cell": "right_result_wrong_reasons"
+    },
+    {
+      "id": "A3",
+      "a": 0.61,
+      "b": 0.52,
+      "cell": "not_usable"
+    }
+  ],
+  "intervention": {
+    "direction_agreement": 0.66,
+    "magnitude_ratio": 0.71,
+    "tost": {
+      "effect": 0.08,
+      "half_width": 0.25,
+      "equivalent": true
+    }
+  },
+  "hawthorne": {
+    "a_activity_shift": 0.03,
+    "b_kwh_shift": 0.05
+  },
+  "llm_bias": {
+    "wake_variance_ratio": 0.68,
+    "light_off_rate": 0.81,
+    "standby_minutes": 420
+  }
+}

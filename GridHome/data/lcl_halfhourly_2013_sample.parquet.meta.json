@@ -1,0 +1,11 @@
+{
+  "output": "lcl_halfhourly_2013_sample.parquet",
+  "inputs": {
+    "raw/lcl/Partitioned_LCL_Data.zip": "149a6a9c43c622fd0a14b7d11be055665317d3018d9fb7e1043bd51420bfaea5"
+  },
+  "params": {
+    "year": 2013,
+    "households": 300
+  },
+  "rows": 4980162
+}

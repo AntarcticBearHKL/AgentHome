@@ -1,0 +1,10 @@
+{
+  "output": "ons_london_household_composition.csv",
+  "inputs": {
+    "work/extract/census2021-ts003-rgn.csv": "25c8241c4ad0f7599a00c06a796d372d257e35c59fbbb978b0017db7b7da7888"
+  },
+  "params": {
+    "source": "Census 2021 TS003"
+  },
+  "rows": 22
+}

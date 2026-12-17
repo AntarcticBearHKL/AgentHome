@@ -1,0 +1,37 @@
+{
+  "id": "OneShot__t1-3__2013-05-06__hol",
+  "exp": "T13",
+  "condition": "OneShot",
+  "source": "LONDON",
+  "houseId": "t1-3",
+  "date": "2013-05-06",
+  "seed": 20241124,
+  "pairOf": "T1/Ours__t1-3__2013-05-06__hol",
+  "event": "holiday",
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 26,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time"
+    },
+    {
+      "id": "p2",
+      "age": 39,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 1,
+  "failedCalls": 0,
+  "tokens": 23988,
+  "allowanceUsd": 0.00818856,
+  "listCostUsd": 0.0136476,
+  "seconds": 124
+}

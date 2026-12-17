@@ -1,0 +1,31 @@
+{
+  "total": 4,
+  "done": [
+    "Ours__REFIT20__2014-12-31",
+    "Ours__REFIT20__2015-03-17",
+    "Ours__REFIT20__2015-06-07",
+    "Ours__REFIT20__2014-11-15"
+  ],
+  "failed": [],
+  "pending": [],
+  "usage": [
+    {
+      "weekly": 3,
+      "monthly": 1
+    },
+    {
+      "weekly": 23,
+      "monthly": 82
+    },
+    {
+      "weekly": 89,
+      "monthly": 94
+    },
+    {
+      "weekly": 94,
+      "monthly": 59
+    }
+  ],
+  "usageLog": [],
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113"
+}

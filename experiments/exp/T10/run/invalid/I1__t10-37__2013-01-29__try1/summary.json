@@ -1,0 +1,44 @@
+{
+  "id": "I1__t10-37__2013-01-29",
+  "exp": "T10",
+  "condition": "I1",
+  "source": "LONDON",
+  "houseId": "t10-37",
+  "date": "2013-01-29",
+  "seed": 20241124,
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": false,
+  "reasons": [
+    "p2 awake for 514 minutes without a wake-up"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 33,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "part_time"
+    },
+    {
+      "id": "p2",
+      "age": 32,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "part_time"
+    },
+    {
+      "id": "p3",
+      "age": 5,
+      "sex": "female",
+      "role": "child",
+      "employment": "student"
+    }
+  ],
+  "calls": 90,
+  "failedCalls": 0,
+  "tokens": 353942,
+  "allowanceUsd": 0.02877350000000001,
+  "listCostUsd": 0.04795564,
+  "seconds": 2494
+}

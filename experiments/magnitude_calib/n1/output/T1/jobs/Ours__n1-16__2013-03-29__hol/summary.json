@@ -1,0 +1,29 @@
+{
+  "id": "Ours__n1-16__2013-03-29__hol",
+  "exp": "T1",
+  "condition": "Ours",
+  "source": "LONDON",
+  "houseId": "n1-16",
+  "date": "2013-03-29",
+  "seed": 20241124,
+  "event": "holiday",
+  "commit": "f1c477360c71108615f51c486cd269c06f2857b6",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 74,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "retired"
+    }
+  ],
+  "calls": 72,
+  "failedCalls": 0,
+  "tokens": 248027,
+  "allowanceUsd": 0.020467140000000005,
+  "listCostUsd": 0.03411176999999999,
+  "seconds": 392
+}

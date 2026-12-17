@@ -1,0 +1,64 @@
+{
+  "id": "x1-adult",
+  "source": "ATUS",
+  "houseId": "ATUS-20240112230663",
+  "date": "2024-01-31",
+  "seconds": 3374,
+  "calls": 849,
+  "input": 2424214,
+  "output": 196767,
+  "usd": 0.3183720400000002,
+  "paused": false,
+  "replay": true,
+  "validity": {
+    "valid": true,
+    "reasons": [],
+    "metrics": {
+      "wakes": 225,
+      "uncommitted": 12,
+      "uncommittedRate": 0.05333333333333334,
+      "actions": 415,
+      "rejections": 50,
+      "rejectionRate": 0.12048192771084337,
+      "dropped": 0,
+      "wakesByPerson": {
+        "20240112230663_1": 34,
+        "20240112230663_2": 161,
+        "20240112230663_3": 30
+      },
+      "calls": 1037,
+      "devices": [
+        "fridge",
+        "light_bath",
+        "light_kitchen",
+        "hob",
+        "dishwasher",
+        "kettle",
+        "washer",
+        "tv"
+      ],
+      "cooks": 6,
+      "firstAwake": {
+        "20240112230663_1": 90,
+        "20240112230663_2": 210,
+        "20240112230663_3": 180
+      },
+      "outPeriods": {
+        "20240112230663_1": [
+          [
+            138,
+            618
+          ]
+        ],
+        "20240112230663_2": [],
+        "20240112230663_3": [
+          [
+            260,
+            695
+          ]
+        ]
+      }
+    }
+  },
+  "awakeWindows": true
+}

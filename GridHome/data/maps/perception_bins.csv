@@ -1,0 +1,35 @@
+kind,key,min,max,description
+stock,dishes_clean,0,0,no clean dishes
+stock,dishes_clean,1,2,a few clean dishes
+stock,dishes_clean,3,5,some clean dishes
+stock,dishes_clean,6,9999,plenty of clean dishes
+stock,dishes_dirty,0,0,no dirty dishes
+stock,dishes_dirty,1,2,a couple of dirty dishes
+stock,dishes_dirty,3,5,some dirty dishes in the sink
+stock,dishes_dirty,6,11,a lot of dirty dishes in the sink
+stock,dishes_dirty,12,9999,a very large pile of dirty dishes
+stock,clothes_clean,0,0,no clean clothes
+stock,clothes_clean,1,2,only a couple of clean outfits left
+stock,clothes_clean,3,5,a few clean outfits
+stock,clothes_clean,6,9999,plenty of clean clothes
+stock,clothes_dirty,0,0,no dirty clothes
+stock,clothes_dirty,1,2,a few dirty clothes
+stock,clothes_dirty,3,5,a pile of dirty clothes
+stock,clothes_dirty,6,9999,a large pile of dirty clothes
+stock,ingredients,0,0,no ingredients
+stock,ingredients,1,2,a few ingredients
+stock,ingredients,3,7,some ingredients
+stock,ingredients,8,9999,plenty of ingredients
+stock,ready,0,0,no ready food
+stock,ready,1,2,a little ready food
+stock,ready,3,5,some ready food
+stock,ready,6,9999,plenty of ready food
+stock,meals,0,0,no cooked meal
+stock,meals,1,1,"a cooked meal, enough for one"
+stock,meals,2,2,"a cooked meal, enough for two"
+stock,meals,3,4,cooked meals for a few people
+stock,meals,5,9999,plenty of cooked food
+daylight,light,0,0,dark
+daylight,light,1,1,dim
+daylight,light,2,2,bright enough
+daylight,light,3,3,bright

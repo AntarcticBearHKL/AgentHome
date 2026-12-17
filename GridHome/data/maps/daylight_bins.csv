@@ -1,0 +1,5 @@
+key,min,max,description
+sun_elevation_deg,-90,-6,dark
+sun_elevation_deg,-6,0,dim
+sun_elevation_deg,0,20,bright enough
+sun_elevation_deg,20,90,bright

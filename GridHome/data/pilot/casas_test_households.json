@@ -1,0 +1,506 @@
+[
+  {
+    "houseId": "hh101",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2012-07-20",
+    "endDate": "2012-09-17",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh102",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-08-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh103",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-08-11",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh105",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-08-14",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh106",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-08-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh107",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2012-07-20",
+    "endDate": "2012-08-20",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh108",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-09-01",
+    "endDate": "2011-10-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh109",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-08-14",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh111",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-08-14",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh114",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-07-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh115",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2012-04-29",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh117",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2012-05-25",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh118",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2011-06-15",
+    "endDate": "2011-07-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh119",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2012-01-28",
+    "endDate": "2012-02-27",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh121",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2012-03-01",
+    "endDate": "2012-03-11",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh122",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2013-04-01",
+    "endDate": "2013-04-30",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "hh130",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2014-06-19",
+    "endDate": "2014-07-18",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "ihs06",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2015-10-08",
+    "endDate": "2015-12-13",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "ihs07",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2015-10-04",
+    "endDate": "2015-12-13",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "ihs08",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2015-10-17",
+    "endDate": "2015-12-17",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "ihs09",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2015-10-11",
+    "endDate": "2015-12-17",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "ihs11",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2015-11-18",
+    "endDate": "2016-01-10",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mn50",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-03-21",
+    "endDate": "2019-04-05",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mn51",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-02-20",
+    "endDate": "2019-03-22",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mn61",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-05-03",
+    "endDate": "2019-06-03",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mn71",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-06-22",
+    "endDate": "2019-07-21",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mn77",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-08-16",
+    "endDate": "2019-09-16",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mn82",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-11-08",
+    "endDate": "2019-11-22",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mn83",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-10-30",
+    "endDate": "2020-01-02",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mva001",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-01-04",
+    "endDate": "2019-02-03",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mva002",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2018-12-19",
+    "endDate": "2019-02-18",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mva003",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-04-27",
+    "endDate": "2019-06-26",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "mva004",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-05-01",
+    "endDate": "2019-06-30",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "rw101",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2014-09-23",
+    "endDate": "2014-10-22",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "rw103",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2014-09-26",
+    "endDate": "2014-10-25",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "rw104",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2014-10-01",
+    "endDate": "2014-10-24",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "rw105",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2014-10-01",
+    "endDate": "2014-10-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "rw106",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2014-07-25",
+    "endDate": "2014-08-19",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "rw107",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2015-01-05",
+    "endDate": "2015-02-04",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "rw110",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2015-01-01",
+    "endDate": "2015-01-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm001",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2016-09-16",
+    "endDate": "2016-11-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm002",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2016-09-14",
+    "endDate": "2017-02-23",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm003",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2016-11-22",
+    "endDate": "2017-01-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm004",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2016-12-01",
+    "endDate": "2017-01-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm005",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2016-10-28",
+    "endDate": "2016-11-27",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm006",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2017-11-16",
+    "endDate": "2017-12-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm007",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2018-01-06",
+    "endDate": "2018-02-04",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm008",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2018-04-01",
+    "endDate": "2018-04-30",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm009",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2018-11-01",
+    "endDate": "2018-12-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm013",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-04-01",
+    "endDate": "2019-05-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm014",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-07-01",
+    "endDate": "2019-08-31",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm015",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-12-11",
+    "endDate": "2020-01-10",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm016",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-12-15",
+    "endDate": "2020-01-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm017",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2019-12-15",
+    "endDate": "2020-01-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm018",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2021-07-19",
+    "endDate": "2021-08-19",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm019",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2021-07-25",
+    "endDate": "2021-08-24",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm020",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2021-07-14",
+    "endDate": "2021-08-11",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm021",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2021-08-15",
+    "endDate": "2021-09-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm022",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2021-08-15",
+    "endDate": "2021-09-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm029",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2022-05-08",
+    "endDate": "2022-06-08",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm035",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2022-11-15",
+    "endDate": "2022-12-15",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm037",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2023-03-06",
+    "endDate": "2023-04-06",
+    "hasAnnotations": true
+  },
+  {
+    "houseId": "tm038",
+    "source": "CASAS",
+    "residents": 1,
+    "startDate": "2023-03-05",
+    "endDate": "2023-04-05",
+    "hasAnnotations": true
+  }
+]

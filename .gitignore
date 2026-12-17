@@ -1,0 +1,18 @@
+# dependencies, builds, caches
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+GridHome/out/
+GridHome/release/
+dist/
+*.log
+*.tsbuildinfo
+
+# keys
+.env
+.env.*
+GridHome/config/model.json
+
+# raw data sets and intermediate files
+/data/

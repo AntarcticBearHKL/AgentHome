@@ -1,0 +1,32 @@
+{
+  "id": "I3__t10-25__2013-12-15",
+  "exp": "T10",
+  "condition": "I3",
+  "source": "LONDON",
+  "houseId": "t10-25",
+  "date": "2013-12-15",
+  "seed": 20241124,
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": false,
+  "reasons": [
+    "event log does not end with day_end at 1440 (last run_paused at 289)",
+    "p1 timeline ends at 289, not 1440",
+    "audit hits: 1"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 68,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "retired"
+    }
+  ],
+  "calls": 15,
+  "failedCalls": 0,
+  "tokens": 48882,
+  "allowanceUsd": 0.00190173,
+  "listCostUsd": 0.0031695099999999995,
+  "seconds": 254
+}

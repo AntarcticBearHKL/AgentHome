@@ -1,0 +1,11 @@
+{
+  "output": "casas_homes.csv",
+  "inputs": {
+    "raw/casas/labeled_data.zip": "7d9e976308e1cb5bc91cb39937848bfe073fc7b44c8a33cf166de203014b0091",
+    "raw/casas/zenodo-15708568-metadata.json": "109726a157d6b0dad54b33efcf805c3f5ce9f30be5f7137b1f559cdd36aee224"
+  },
+  "params": {
+    "seed": 20241124
+  },
+  "rows": 80
+}

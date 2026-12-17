@@ -1,0 +1,238 @@
+{
+  "archive/pre-alignment-checksums.json": {
+    "bytes": 608,
+    "sha256": "b5a97e060042e86ff9c96a2bbbe227cd0788dce71b98ace9322df01c22373dfe"
+  },
+  "archive/python-aligned-diagnostic/code/eval/__init__.py": {
+    "bytes": 29,
+    "sha256": "7b24c283a332a539d20fec8fa9416bf6f40220a2159550d468f4f446f011f596"
+  },
+  "archive/python-aligned-diagnostic/code/eval/crest_full.py": {
+    "bytes": 11005,
+    "sha256": "9024742d0b9678ae72359c3721b1d42eb07d232899b6fed014c2b17e1ebb2231"
+  },
+  "archive/python-aligned-diagnostic/code/eval/crest_holiday.py": {
+    "bytes": 17849,
+    "sha256": "e0edcaf556f185fc6b0acf44231ff79b8d5f843ceb1e9af8a8c82f9e27b195c7"
+  },
+  "archive/python-aligned-diagnostic/code/eval/events_eval.py": {
+    "bytes": 23255,
+    "sha256": "5454e856e43f3c2f87f653e891701151c9e1465acb6c0bbe09d962bbf2692dcd"
+  },
+  "archive/python-aligned-diagnostic/code/eval/exp_eval.py": {
+    "bytes": 38279,
+    "sha256": "ae9fed291f04f0e8f1894f00f6f6ffcbe5b42e3a810cd196426165b7ce646da5"
+  },
+  "archive/python-aligned-diagnostic/code/eval/exp_report.py": {
+    "bytes": 14253,
+    "sha256": "afd714ac45384ed006fdf5ef5d0e2eee859016df2d865a1d41ae3c05215b9f62"
+  },
+  "archive/python-aligned-diagnostic/code/eval/explore_events.py": {
+    "bytes": 11424,
+    "sha256": "11d2064776cab7566588f2d1c63163af9436bb254e1291b28e27c2f65cd315d2"
+  },
+  "archive/python-aligned-diagnostic/code/eval/metrics.py": {
+    "bytes": 4794,
+    "sha256": "79c4ebf9d49b270557654591d9595d20ec857744d8428b54162f6286d8b03198"
+  },
+  "archive/python-aligned-diagnostic/code/eval/outings.py": {
+    "bytes": 2174,
+    "sha256": "dff1594edb84c95d99c7e9036a7e698c84f35d636e214e78b5d48057d6e1fdc3"
+  },
+  "archive/python-aligned-diagnostic/code/eval/paper_figs.py": {
+    "bytes": 18023,
+    "sha256": "0eba97fda22f84af341dc4cc83e8f32a37fa3d05c18054a07291b5b1ef07115a"
+  },
+  "archive/python-aligned-diagnostic/code/eval/paper_numbers.py": {
+    "bytes": 3321,
+    "sha256": "a80dbce82af82732dababa26a6a9b287c05ed59a6053290b61924fdd013c0178"
+  },
+  "archive/python-aligned-diagnostic/code/eval/policy_eval.py": {
+    "bytes": 5890,
+    "sha256": "d6c0fa8d5659c5dc4d350cbc5f619c34f184dbb7c463cc1ba9b215203757af59"
+  },
+  "archive/python-aligned-diagnostic/code/eval/refdata.py": {
+    "bytes": 9025,
+    "sha256": "c4765a571d2a49b1c225a27472cd31ef680f84867acdf4efe9ce67bf9bec3e06"
+  },
+  "archive/python-aligned-diagnostic/code/eval/stats_extra.py": {
+    "bytes": 2965,
+    "sha256": "90103c5b2102117db002a8c6ff0c8989875f0756e0dde8e82164806adfbe0f60"
+  },
+  "archive/python-aligned-diagnostic/code/eval/t13_eval.py": {
+    "bytes": 3753,
+    "sha256": "a7b388abb965189954a92f8aa9972494c7385b451e1ab483010510e7ca568a44"
+  },
+  "archive/python-aligned-diagnostic/code/eval/t6t7_eval.py": {
+    "bytes": 9775,
+    "sha256": "9fd1316af2041ac2d608150b2d38ea38cb17103541e145425bfc0d51af637a53"
+  },
+  "archive/python-aligned-diagnostic/code/eval/t8_eval.py": {
+    "bytes": 2882,
+    "sha256": "d7207fb3e413c42070dede2c233e460861bc83c0876b0c788f0945d95ed963d6"
+  },
+  "archive/python-aligned-diagnostic/code/eval/timeline.py": {
+    "bytes": 1592,
+    "sha256": "a767232895691c1d11a5492c0ee94810b3180a5a158dec18028159246fbc60e1"
+  },
+  "archive/python-aligned-diagnostic/code/tests/test_crest_holiday.py": {
+    "bytes": 1787,
+    "sha256": "85c26d7a33f640553edc9096e57cbc5daa2344431b30f1ae1d33f216da5b8ae3"
+  },
+  "archive/python-aligned-diagnostic/results/CREST.json": {
+    "bytes": 26069,
+    "sha256": "4dcb1f29f9e406ececf6accb6d27c868d6557ca8505ac49191dda7849f944bd8"
+  },
+  "archive/python-aligned-diagnostic/results/CREST.md": {
+    "bytes": 1740,
+    "sha256": "311be2baf7c1311eb1b01573aa230cb72e05cb0a00380a854bc49344bda41a70"
+  },
+  "archive/python-aligned-diagnostic/results/fig_crest_baseline.pdf": {
+    "bytes": 20588,
+    "sha256": "8992be05107b16802922441fd407f89ceef53d18c03882f01a074926ee651212"
+  },
+  "archive/python-aligned-diagnostic/results/fig_crest_baseline.png": {
+    "bytes": 84400,
+    "sha256": "5061eb9c2d00064645c3dea48d47c72d852903b6b9f9af99bc837feb26df6f7e"
+  },
+  "archive/python-paper-era/code/eval/crest_full.py": {
+    "bytes": 11005,
+    "sha256": "9024742d0b9678ae72359c3721b1d42eb07d232899b6fed014c2b17e1ebb2231"
+  },
+  "archive/python-paper-era/code/eval/crest_holiday.py": {
+    "bytes": 14904,
+    "sha256": "c6f28c516a8838ccf3bc870e5f5bbc1130f0ba25c99fb8ebf3dc096ad93851b9"
+  },
+  "archive/python-paper-era/code/tests/test_crest_holiday.py": {
+    "bytes": 1271,
+    "sha256": "5a8adb62a7acb3d0a174f72bc09d0b13f4fcba906cbe7ea4e4295c4287679763"
+  },
+  "archive/python-paper-era/paper/fig_crest_baseline.pdf": {
+    "bytes": 20588,
+    "sha256": "8992be05107b16802922441fd407f89ceef53d18c03882f01a074926ee651212"
+  },
+  "archive/python-paper-era/results/CREST.json": {
+    "bytes": 16982,
+    "sha256": "214954e820feabc77ec73de9242497a5f02cb498569e33fdace3f57fcf8d5116"
+  },
+  "archive/python-paper-era/results/CREST.md": {
+    "bytes": 1284,
+    "sha256": "4ec71cef0df5a4d85bbf6446a05471af8c03eb2f8cceef43c7f4793802dcebff"
+  },
+  "archive/python-paper-era/results/fig_crest_baseline.pdf": {
+    "bytes": 18568,
+    "sha256": "0bee35eb1a1bd33512302923518326659da69616120b4889d7fef71e3abdf27f"
+  },
+  "archive/python-paper-era/results/fig_crest_baseline.png": {
+    "bytes": 79181,
+    "sha256": "3856df654ffa6ba61d52b97f3c68019fd4b8fe9607b7877a252c5716b9064c70"
+  },
+  "archive/python-pilot/agenthome/profiles.json": {
+    "bytes": 1934658,
+    "sha256": "1a4068bcf7630d0eec2f95165898fb5a0c411c199ae7a72082bb1b3892952f73"
+  },
+  "archive/python-pilot/agenthome_crest/occupancy_inputs.json": {
+    "bytes": 176159,
+    "sha256": "e1fb846e0384fd3418de0eeb50cef2255a0890b9e628b977731045e94ec08f0e"
+  },
+  "archive/python-pilot/agenthome_crest/profiles.json": {
+    "bytes": 2497059,
+    "sha256": "c5aff441e76ecbfcaa08e7256a126e3e14450ac2fbb793a19507fe2e359ab175"
+  },
+  "archive/python-pilot/behavior_replay/replay_behavior.py": {
+    "bytes": 12362,
+    "sha256": "c66b412dc073213c1221d2d226f8112a62ae0427df819e10df6a899ff5dfb4d4"
+  },
+  "archive/python-pilot/crest_calendar/profiles.json": {
+    "bytes": 2508900,
+    "sha256": "dfa0b7d472bbaeeb89b2c93c6f577c24a455a2f2404f43a76f997a88f0c6092b"
+  },
+  "archive/python-pilot/crest_holiday_weekend/profiles.json": {
+    "bytes": 2508086,
+    "sha256": "69bdf67d07eca8242ccedbb5b6b5351ba73f564d28924dce96cd4562ff1731b7"
+  },
+  "archive/python-pilot/input_manifest.json": {
+    "bytes": 32330,
+    "sha256": "ca67c54376ad336506c7c22fac2075d847c3e82a6e61b7cffd48fcc19b8eb478"
+  },
+  "archive/python-pilot/plot_comparison.py": {
+    "bytes": 2758,
+    "sha256": "09a90542e16ba009dee648522919c61bc22b05c4f24cce87d38b606e28877622"
+  },
+  "archive/python-pilot/response_curves.html": {
+    "bytes": 3659681,
+    "sha256": "ebbe683edac71db6421a05f11f4a2fedae11d1210f1db9d08e623ab1926bbf47"
+  },
+  "archive/python-pilot/run_comparison.py": {
+    "bytes": 18328,
+    "sha256": "72b5a471edb421b6e5da91f603f61d060ff198922cf2f250076415a66cec0369"
+  },
+  "archive/python-pilot/summary.json": {
+    "bytes": 14441,
+    "sha256": "165859f3db6088a8f55a6b7d021726b03873dc9cc4f781da81eab44167cb611b"
+  },
+  "official-v2.3.3/CREST_Demand_Model_v2.3.3.xlsm": {
+    "bytes": 7230749,
+    "sha256": "1d5895d99ad280c5810c8eeb68a6b6856d5051abd0baedd99a7f526baae20525"
+  },
+  "official-v2.3.3/analyze_native.py": {
+    "bytes": 6500,
+    "sha256": "392f342db14a95092c41c0e64fc3a3b29be18ad7f8b530193c903a1d0a39c59e"
+  },
+  "official-v2.3.3/official_runner.py": {
+    "bytes": 7559,
+    "sha256": "03edbcbc89c390ac0fda64ea3d5c4e8360aab98ad202bc7618a77fa380bf504d"
+  },
+  "official-v2.3.3/results/2013-03-29-1p.npz": {
+    "bytes": 33676,
+    "sha256": "22def6cfcab024da5dc92e3f8443db0854f64932868cb22ad789954abfcb70c7"
+  },
+  "official-v2.3.3/results/2013-03-29-2p.npz": {
+    "bytes": 27665,
+    "sha256": "2d3f684c1c53d3fea834ad7e8c2f052fd0c273d7000a21c7717410d69e9b8608"
+  },
+  "official-v2.3.3/results/2013-04-01-1p.npz": {
+    "bytes": 34218,
+    "sha256": "e914720483c35a25a1fcaf40602c1c90a12f1d4afe4b1edd788609751b3a9067"
+  },
+  "official-v2.3.3/results/2013-04-01-2p.npz": {
+    "bytes": 28112,
+    "sha256": "9ed88646c9043d08ce418a81ff673abb67d5f2518014a0530f0743224d936920"
+  },
+  "official-v2.3.3/results/2013-05-06-1p.npz": {
+    "bytes": 34119,
+    "sha256": "258e12711568c78c22d13fd6c82e400a52f1535bcdff4f36e533f44db524bdf3"
+  },
+  "official-v2.3.3/results/2013-05-06-2p.npz": {
+    "bytes": 27091,
+    "sha256": "346f3234b7cc06c77b54ec8ee29c979fccb85957bef714af84478cb9378c8839"
+  },
+  "official-v2.3.3/results/2013-05-27-1p.npz": {
+    "bytes": 25352,
+    "sha256": "04551824eb0463df7aaf4a5a27768379e4522c744d79bcfd930e03cebaab2270"
+  },
+  "official-v2.3.3/results/2013-05-27-2p.npz": {
+    "bytes": 35758,
+    "sha256": "f4015b4bd0b4272014d706063961b052accd7c796bbde3f52a9a025e39b14991"
+  },
+  "official-v2.3.3/results/2013-08-26-1p.npz": {
+    "bytes": 33304,
+    "sha256": "106d5612fe06b7704bed409bb1aeb8817c7953c058bb49b9f8f419b931929715"
+  },
+  "official-v2.3.3/results/2013-08-26-2p.npz": {
+    "bytes": 27857,
+    "sha256": "de8156019850f41f0dcb3d39b021380c799ac80786f12b443d5ba5a6a50cfe5c"
+  },
+  "official-v2.3.3/results/CREST_official.json": {
+    "bytes": 11648,
+    "sha256": "03b71ba584625746e72283c62d22b5008de534a52d2084aa7aee452d410d0d11"
+  },
+  "official-v2.3.3/results/fig_crest_official.pdf": {
+    "bytes": 22207,
+    "sha256": "cdcbcd73e1dc481083745b8997affea73b2af53788a254cfaddab1e01d858f29"
+  },
+  "official-v2.3.3/results/fig_crest_official.png": {
+    "bytes": 86302,
+    "sha256": "afbdc47165baa68b6bb58e825881b8d20660d9971162d2001fc5ab559dde3dae"
+  }
+}

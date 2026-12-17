@@ -1,0 +1,12 @@
+{
+  "output": "demo_eval.json",
+  "inputs": {
+    "GridHome/data/lcl_daily_2013.parquet": "91ef7f6b824474becd325a0845aca7f0cc4c849e5c98db51bcd6fb15e0065996",
+    "GridHome/data/atus_grid_2024.parquet": "10575881af0e9641cf86abcf1039ca3485292b1c71b1e03ba4b1c46b305cbc06"
+  },
+  "params": {
+    "demo": true,
+    "boot": 200
+  },
+  "rows": 1
+}

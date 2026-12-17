@@ -1,0 +1,30 @@
+{
+  "total": 3,
+  "done": [
+    "Ours__t1-8__2013-05-06__hol",
+    "Ours__t1-11__2013-04-05",
+    "Ours__t1-18__2013-05-06"
+  ],
+  "failed": [],
+  "pending": [],
+  "usage": [
+    {
+      "weekly": 4,
+      "monthly": 2
+    },
+    {
+      "weekly": 24,
+      "monthly": 83
+    },
+    {
+      "weekly": 90,
+      "monthly": 95
+    },
+    {
+      "weekly": 95,
+      "monthly": 60
+    }
+  ],
+  "usageLog": [],
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113"
+}

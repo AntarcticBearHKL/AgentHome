@@ -1,0 +1,17 @@
+{"personId":"p1","activity":"sleep","start":0,"end":100,"roomId":"bedroom1","objectId":"bed1"}
+{"personId":"p1","activity":"personal_care","start":100,"end":120,"roomId":"bedroom1"}
+{"personId":"p1","activity":"walking","start":120,"end":121,"roomId":"bedroom1"}
+{"personId":"p1","activity":"eat","start":121,"end":129,"roomId":"kitchen"}
+{"personId":"p1","activity":"walking","start":129,"end":130,"roomId":"kitchen"}
+{"personId":"p1","activity":"out","start":130,"end":720,"roomId":"hall"}
+{"personId":"p1","activity":"walking","start":720,"end":721,"roomId":"hall"}
+{"personId":"p1","activity":"eat","start":721,"end":731,"roomId":"kitchen"}
+{"personId":"p1","activity":"cook","start":731,"end":756,"roomId":"kitchen","objectId":"hob"}
+{"personId":"p1","activity":"eat","start":756,"end":771,"roomId":"kitchen"}
+{"personId":"p1","activity":"kitchen_cleanup","start":771,"end":779,"roomId":"kitchen","objectId":"sink"}
+{"personId":"p1","activity":"walking","start":779,"end":781,"roomId":"kitchen"}
+{"personId":"p1","activity":"watch_tv","start":781,"end":871,"roomId":"living","objectId":"tv"}
+{"personId":"p1","activity":"walking","start":871,"end":873,"roomId":"living"}
+{"personId":"p1","activity":"eat","start":873,"end":888,"roomId":"kitchen"}
+{"personId":"p1","activity":"walking","start":888,"end":889,"roomId":"kitchen"}
+{"personId":"p1","activity":"sleep","start":889,"end":1440,"roomId":"bedroom1","objectId":"bed1"}

@@ -1,0 +1,42 @@
+{
+  "id": "Ours__ATUS-20240606242033__2024-06-30",
+  "exp": "T9",
+  "condition": "Ours",
+  "source": "ATUS",
+  "houseId": "ATUS-20240606242033",
+  "date": "2024-06-30",
+  "seed": 20241124,
+  "commit": "778bd7e98357f341bacc22a2484c127fe07aa4c7",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20240606242033_1",
+      "age": 38,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "part_time"
+    },
+    {
+      "id": "20240606242033_2",
+      "age": 13,
+      "sex": "female",
+      "role": "child",
+      "employment": "student"
+    },
+    {
+      "id": "20240606242033_3",
+      "age": 4,
+      "sex": "female",
+      "role": "child",
+      "employment": "student"
+    }
+  ],
+  "calls": 139,
+  "failedCalls": 0,
+  "tokens": 519572,
+  "allowanceUsd": 0.03300051,
+  "listCostUsd": 0.0550008,
+  "seconds": 712
+}

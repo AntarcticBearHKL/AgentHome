@@ -1,0 +1,29 @@
+{
+  "id": "Ours__t1-1__2013-03-29__holiday_public_only",
+  "exp": "T1",
+  "condition": "Ours",
+  "source": "LONDON",
+  "houseId": "t1-1",
+  "date": "2013-03-29",
+  "seed": 20241124,
+  "event": "holiday_public_only",
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 34,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 40,
+  "failedCalls": 0,
+  "tokens": 142016,
+  "allowanceUsd": 0.007337699999999999,
+  "listCostUsd": 0.012229439999999994,
+  "seconds": 563
+}

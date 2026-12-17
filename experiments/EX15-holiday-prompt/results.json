@@ -1,0 +1,1861 @@
+{
+  "n_complete_four_way_households": 24,
+  "n_per_arm": {
+    "none": 25,
+    "name": 25,
+    "public": 24,
+    "full": 25
+  },
+  "invalid": {
+    "Ours__t1-4__2013-05-27__holiday_public_only": [
+      "event log does not end with day_end at 1440 (last run_paused at 461)",
+      "p1 timeline ends at 461, not 1440",
+      "p2 timeline ends at 461, not 1440",
+      "audit hits: 1"
+    ]
+  },
+  "arm_means_complete_households": {
+    "none": {
+      "daytime_kwh": 1.167406541666667,
+      "daily_kwh": 5.775013361111111,
+      "work_away_min": 740.125,
+      "nonwork_away_min": 4.375,
+      "all_away_min": 744.5,
+      "work_home_min": 0.0,
+      "any_work_away": 0.9166666666666666,
+      "no_outings": 0.0
+    },
+    "name": {
+      "daytime_kwh": 3.9790707777777783,
+      "daily_kwh": 9.785863861111114,
+      "work_away_min": 0.0,
+      "nonwork_away_min": 139.66666666666666,
+      "all_away_min": 139.66666666666666,
+      "work_home_min": 0.0,
+      "any_work_away": 0.0,
+      "no_outings": 0.16666666666666666
+    },
+    "public": {
+      "daytime_kwh": 3.541104590277778,
+      "daily_kwh": 9.540979743055557,
+      "work_away_min": 0.0,
+      "nonwork_away_min": 40.708333333333336,
+      "all_away_min": 40.708333333333336,
+      "work_home_min": 0.0,
+      "any_work_away": 0.0,
+      "no_outings": 0.4166666666666667
+    },
+    "full": {
+      "daytime_kwh": 3.5402228263888893,
+      "daily_kwh": 8.948349333333335,
+      "work_away_min": 0.0,
+      "nonwork_away_min": 80.45833333333333,
+      "all_away_min": 80.45833333333333,
+      "work_home_min": 0.0,
+      "any_work_away": 0.0,
+      "no_outings": 0.4583333333333333
+    }
+  },
+  "paired_effects_complete_households": {
+    "name_minus_none": {
+      "daytime_kwh": {
+        "mean": 2.811664236111112,
+        "ci95": [
+          1.9072797057291668,
+          3.6611782956597225
+        ],
+        "n_above_zero": 23,
+        "n_below_zero": 1
+      },
+      "daily_kwh": {
+        "mean": 4.010850500000001,
+        "ci95": [
+          2.4201391795138893,
+          5.792249189062499
+        ],
+        "n_above_zero": 22,
+        "n_below_zero": 2
+      },
+      "work_away_min": {
+        "mean": -740.125,
+        "ci95": [
+          -869.1354166666666,
+          -600.6645833333333
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 22
+      },
+      "nonwork_away_min": {
+        "mean": 135.29166666666666,
+        "ci95": [
+          60.831250000000004,
+          234.0104166666666
+        ],
+        "n_above_zero": 20,
+        "n_below_zero": 1
+      },
+      "all_away_min": {
+        "mean": -604.8333333333334,
+        "ci95": [
+          -726.4697916666667,
+          -481.76041666666686
+        ],
+        "n_above_zero": 1,
+        "n_below_zero": 23
+      },
+      "work_home_min": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "any_work_away": {
+        "mean": -0.9166666666666666,
+        "ci95": [
+          -1.0,
+          -0.7916666666666666
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 22
+      },
+      "no_outings": {
+        "mean": 0.16666666666666666,
+        "ci95": [
+          0.041666666666666664,
+          0.3333333333333333
+        ],
+        "n_above_zero": 4,
+        "n_below_zero": 0
+      }
+    },
+    "public_minus_name": {
+      "daytime_kwh": {
+        "mean": -0.43796618750000005,
+        "ci95": [
+          -1.253775038541667,
+          0.3610980380208319
+        ],
+        "n_above_zero": 11,
+        "n_below_zero": 13
+      },
+      "daily_kwh": {
+        "mean": -0.2448841180555562,
+        "ci95": [
+          -2.3988547223958347,
+          2.0353115680555547
+        ],
+        "n_above_zero": 11,
+        "n_below_zero": 13
+      },
+      "work_away_min": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "nonwork_away_min": {
+        "mean": -98.95833333333333,
+        "ci95": [
+          -205.75,
+          -19.288541666666685
+        ],
+        "n_above_zero": 7,
+        "n_below_zero": 13
+      },
+      "all_away_min": {
+        "mean": -98.95833333333333,
+        "ci95": [
+          -205.75,
+          -19.288541666666685
+        ],
+        "n_above_zero": 7,
+        "n_below_zero": 13
+      },
+      "work_home_min": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "any_work_away": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "no_outings": {
+        "mean": 0.25,
+        "ci95": [
+          0.041666666666666664,
+          0.4583333333333333
+        ],
+        "n_above_zero": 7,
+        "n_below_zero": 1
+      }
+    },
+    "full_minus_public": {
+      "daytime_kwh": {
+        "mean": -0.0008817638888890164,
+        "ci95": [
+          -0.7622182503472222,
+          0.8283961874999998
+        ],
+        "n_above_zero": 13,
+        "n_below_zero": 11
+      },
+      "daily_kwh": {
+        "mean": -0.5926304097222216,
+        "ci95": [
+          -2.747900719444446,
+          1.2216797322916675
+        ],
+        "n_above_zero": 12,
+        "n_below_zero": 12
+      },
+      "work_away_min": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "nonwork_away_min": {
+        "mean": 39.75,
+        "ci95": [
+          -11.128125,
+          93.5489583333333
+        ],
+        "n_above_zero": 10,
+        "n_below_zero": 10
+      },
+      "all_away_min": {
+        "mean": 39.75,
+        "ci95": [
+          -11.128125,
+          93.5489583333333
+        ],
+        "n_above_zero": 10,
+        "n_below_zero": 10
+      },
+      "work_home_min": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "any_work_away": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "no_outings": {
+        "mean": 0.041666666666666664,
+        "ci95": [
+          -0.25,
+          0.3333333333333333
+        ],
+        "n_above_zero": 7,
+        "n_below_zero": 6
+      }
+    },
+    "full_minus_none": {
+      "daytime_kwh": {
+        "mean": 2.3728162847222225,
+        "ci95": [
+          1.6373988350694442,
+          3.1541018081597225
+        ],
+        "n_above_zero": 22,
+        "n_below_zero": 2
+      },
+      "daily_kwh": {
+        "mean": 3.173335972222224,
+        "ci95": [
+          2.0973113614583343,
+          4.249788846875001
+        ],
+        "n_above_zero": 21,
+        "n_below_zero": 3
+      },
+      "work_away_min": {
+        "mean": -740.125,
+        "ci95": [
+          -869.1354166666666,
+          -600.6645833333333
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 22
+      },
+      "nonwork_away_min": {
+        "mean": 76.08333333333333,
+        "ci95": [
+          31.952083333333334,
+          123.46354166666663
+        ],
+        "n_above_zero": 13,
+        "n_below_zero": 1
+      },
+      "all_away_min": {
+        "mean": -664.0416666666666,
+        "ci95": [
+          -779.525,
+          -547.8312500000001
+        ],
+        "n_above_zero": 1,
+        "n_below_zero": 23
+      },
+      "work_home_min": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "any_work_away": {
+        "mean": -0.9166666666666666,
+        "ci95": [
+          -1.0,
+          -0.7916666666666666
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 22
+      },
+      "no_outings": {
+        "mean": 0.4583333333333333,
+        "ci95": [
+          0.25,
+          0.6666666666666666
+        ],
+        "n_above_zero": 11,
+        "n_below_zero": 0
+      }
+    }
+  },
+  "paired_effects_all_available": {
+    "name_minus_none": {
+      "n": 25,
+      "outcomes": {
+        "daytime_kwh": {
+          "mean": 2.8348864733333334,
+          "ci95": [
+            1.951754507500001,
+            3.685677190499999
+          ],
+          "n_above_zero": 24,
+          "n_below_zero": 1
+        },
+        "daily_kwh": {
+          "mean": 3.8147747066666677,
+          "ci95": [
+            2.254008069,
+            5.650553675833335
+          ],
+          "n_above_zero": 22,
+          "n_below_zero": 3
+        },
+        "work_away_min": {
+          "mean": -754.92,
+          "ci95": [
+            -891.808,
+            -606.0190000000001
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 23
+        },
+        "nonwork_away_min": {
+          "mean": 139.48,
+          "ci95": [
+            68.30199999999999,
+            232.48999999999972
+          ],
+          "n_above_zero": 21,
+          "n_below_zero": 1
+        },
+        "all_away_min": {
+          "mean": -615.44,
+          "ci95": [
+            -737.725,
+            -491.92800000000017
+          ],
+          "n_above_zero": 1,
+          "n_below_zero": 24
+        },
+        "work_home_min": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "any_work_away": {
+          "mean": -0.92,
+          "ci95": [
+            -1.0,
+            -0.8
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 23
+        },
+        "no_outings": {
+          "mean": 0.16,
+          "ci95": [
+            0.04,
+            0.32
+          ],
+          "n_above_zero": 4,
+          "n_below_zero": 0
+        }
+      }
+    },
+    "public_minus_name": {
+      "n": 24,
+      "outcomes": {
+        "daytime_kwh": {
+          "mean": -0.43796618750000005,
+          "ci95": [
+            -1.277318611111111,
+            0.3391200305555554
+          ],
+          "n_above_zero": 11,
+          "n_below_zero": 13
+        },
+        "daily_kwh": {
+          "mean": -0.24488411805555618,
+          "ci95": [
+            -2.661532122048612,
+            2.0288057265624975
+          ],
+          "n_above_zero": 11,
+          "n_below_zero": 13
+        },
+        "work_away_min": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "nonwork_away_min": {
+          "mean": -98.95833333333333,
+          "ci95": [
+            -207.02291666666667,
+            -22.662500000000023
+          ],
+          "n_above_zero": 7,
+          "n_below_zero": 13
+        },
+        "all_away_min": {
+          "mean": -98.95833333333333,
+          "ci95": [
+            -207.02291666666667,
+            -22.662500000000023
+          ],
+          "n_above_zero": 7,
+          "n_below_zero": 13
+        },
+        "work_home_min": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "any_work_away": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "no_outings": {
+          "mean": 0.25,
+          "ci95": [
+            0.041666666666666664,
+            0.4583333333333333
+          ],
+          "n_above_zero": 7,
+          "n_below_zero": 1
+        }
+      }
+    },
+    "full_minus_public": {
+      "n": 24,
+      "outcomes": {
+        "daytime_kwh": {
+          "mean": -0.0008817638888889608,
+          "ci95": [
+            -0.7987134939236112,
+            0.8499316994791658
+          ],
+          "n_above_zero": 13,
+          "n_below_zero": 11
+        },
+        "daily_kwh": {
+          "mean": -0.5926304097222216,
+          "ci95": [
+            -2.8133604295138874,
+            1.2098545491319441
+          ],
+          "n_above_zero": 12,
+          "n_below_zero": 12
+        },
+        "work_away_min": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "nonwork_away_min": {
+          "mean": 39.75,
+          "ci95": [
+            -9.765625,
+            97.25729166666663
+          ],
+          "n_above_zero": 10,
+          "n_below_zero": 10
+        },
+        "all_away_min": {
+          "mean": 39.75,
+          "ci95": [
+            -9.765625,
+            97.25729166666663
+          ],
+          "n_above_zero": 10,
+          "n_below_zero": 10
+        },
+        "work_home_min": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "any_work_away": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "no_outings": {
+          "mean": 0.041666666666666664,
+          "ci95": [
+            -0.25,
+            0.3333333333333333
+          ],
+          "n_above_zero": 7,
+          "n_below_zero": 6
+        }
+      }
+    },
+    "full_minus_none": {
+      "n": 25,
+      "outcomes": {
+        "daytime_kwh": {
+          "mean": 2.4377212333333333,
+          "ci95": [
+            1.6485993623333335,
+            3.125865410666667
+          ],
+          "n_above_zero": 23,
+          "n_below_zero": 2
+        },
+        "daily_kwh": {
+          "mean": 3.0434699000000007,
+          "ci95": [
+            1.959500296833334,
+            4.0329798855
+          ],
+          "n_above_zero": 21,
+          "n_below_zero": 4
+        },
+        "work_away_min": {
+          "mean": -754.92,
+          "ci95": [
+            -891.808,
+            -606.0190000000001
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 23
+        },
+        "nonwork_away_min": {
+          "mean": 78.4,
+          "ci95": [
+            38.111999999999995,
+            124.16999999999994
+          ],
+          "n_above_zero": 14,
+          "n_below_zero": 1
+        },
+        "all_away_min": {
+          "mean": -676.52,
+          "ci95": [
+            -793.709,
+            -548.912
+          ],
+          "n_above_zero": 1,
+          "n_below_zero": 24
+        },
+        "work_home_min": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 0
+        },
+        "any_work_away": {
+          "mean": -0.92,
+          "ci95": [
+            -1.0,
+            -0.8
+          ],
+          "n_above_zero": 0,
+          "n_below_zero": 23
+        },
+        "no_outings": {
+          "mean": 0.44,
+          "ci95": [
+            0.24,
+            0.64
+          ],
+          "n_above_zero": 11,
+          "n_below_zero": 0
+        }
+      }
+    }
+  },
+  "good_friday_and_easter_monday_without_category_in_name": {
+    "n": 10,
+    "name_minus_none": {
+      "daytime_kwh": {
+        "mean": 3.396196266666667,
+        "ci95": [
+          2.12014384875,
+          4.96027140375
+        ],
+        "n_above_zero": 10,
+        "n_below_zero": 0
+      },
+      "daily_kwh": {
+        "mean": 4.385111716666668,
+        "ci95": [
+          2.4774519600000002,
+          6.439164202916666
+        ],
+        "n_above_zero": 9,
+        "n_below_zero": 1
+      },
+      "work_away_min": {
+        "mean": -693.3,
+        "ci95": [
+          -879.105,
+          -487.0975
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 9
+      },
+      "nonwork_away_min": {
+        "mean": 92.4,
+        "ci95": [
+          48.4,
+          142.42749999999987
+        ],
+        "n_above_zero": 9,
+        "n_below_zero": 0
+      },
+      "all_away_min": {
+        "mean": -600.9,
+        "ci95": [
+          -759.9,
+          -399.85000000000025
+        ],
+        "n_above_zero": 1,
+        "n_below_zero": 9
+      },
+      "work_home_min": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 0
+      },
+      "any_work_away": {
+        "mean": -0.9,
+        "ci95": [
+          -1.0,
+          -0.7
+        ],
+        "n_above_zero": 0,
+        "n_below_zero": 9
+      },
+      "no_outings": {
+        "mean": 0.1,
+        "ci95": [
+          0.0,
+          0.3
+        ],
+        "n_above_zero": 1,
+        "n_below_zero": 0
+      }
+    }
+  },
+  "per_household": {
+    "t1-1": {
+      "date": "2013-03-29",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 4.7311415000000006,
+          "work_away_min": 633,
+          "nonwork_away_min": 0,
+          "all_away_min": 633,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 5.097005,
+          "daily_kwh": 9.823110166666668,
+          "work_away_min": 0,
+          "nonwork_away_min": 49,
+          "all_away_min": 49,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 1.4060998333333339,
+          "daily_kwh": 4.6393665,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 1.8390696666666673,
+          "daily_kwh": 6.064662833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-2": {
+      "date": "2013-04-01",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.4580083333333336,
+          "daily_kwh": 6.698640166666667,
+          "work_away_min": 1026,
+          "nonwork_away_min": 0,
+          "all_away_min": 1026,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 10.071474833333333,
+          "daily_kwh": 18.097448000000004,
+          "work_away_min": 0,
+          "nonwork_away_min": 85,
+          "all_away_min": 85,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 4.262112166666667,
+          "daily_kwh": 12.995004333333338,
+          "work_away_min": 0,
+          "nonwork_away_min": 47,
+          "all_away_min": 47,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 2.4970666666666674,
+          "daily_kwh": 10.813931000000002,
+          "work_away_min": 0,
+          "nonwork_away_min": 295,
+          "all_away_min": 295,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-3": {
+      "date": "2013-05-06",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 6.5193945000000015,
+          "work_away_min": 1136,
+          "nonwork_away_min": 0,
+          "all_away_min": 1136,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 6.387675666666668,
+          "daily_kwh": 11.45107466666667,
+          "work_away_min": 0,
+          "nonwork_away_min": 223,
+          "all_away_min": 223,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.465939666666667,
+          "daily_kwh": 10.11195316666667,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 3.893741833333334,
+          "daily_kwh": 9.81727,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-4": {
+      "date": "2013-05-27",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.7442250000000006,
+          "daily_kwh": 11.819616166666671,
+          "work_away_min": 1110,
+          "nonwork_away_min": 0,
+          "all_away_min": 1110,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 5.136445166666667,
+          "daily_kwh": 10.928571833333336,
+          "work_away_min": 0,
+          "nonwork_away_min": 240,
+          "all_away_min": 240,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 5.7396650000000005,
+          "daily_kwh": 11.746300333333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 134,
+          "all_away_min": 134,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-5": {
+      "date": "2013-08-26",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.324341666666667,
+          "daily_kwh": 3.7991416666666673,
+          "work_away_min": 516,
+          "nonwork_away_min": 0,
+          "all_away_min": 516,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 2.5598520000000002,
+          "daily_kwh": 5.603209666666667,
+          "work_away_min": 0,
+          "nonwork_away_min": 34,
+          "all_away_min": 34,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.9391120000000006,
+          "daily_kwh": 9.3831025,
+          "work_away_min": 0,
+          "nonwork_away_min": 64,
+          "all_away_min": 64,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 1.8563798333333335,
+          "daily_kwh": 5.480738166666669,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-6": {
+      "date": "2013-03-29",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.3446333333333334,
+          "daily_kwh": 2.5252249999999994,
+          "work_away_min": 723,
+          "nonwork_away_min": 0,
+          "all_away_min": 723,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 2.565110666666667,
+          "daily_kwh": 7.654765000000002,
+          "work_away_min": 0,
+          "nonwork_away_min": 47,
+          "all_away_min": 47,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.958340666666668,
+          "daily_kwh": 9.507750833333333,
+          "work_away_min": 0,
+          "nonwork_away_min": 47,
+          "all_away_min": 47,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 2.2602130000000002,
+          "daily_kwh": 7.170352499999999,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-7": {
+      "date": "2013-04-01",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 2.3673,
+          "daily_kwh": 8.337311499999998,
+          "work_away_min": 1029,
+          "nonwork_away_min": 0,
+          "all_away_min": 1029,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.1060176666666672,
+          "daily_kwh": 8.874463833333333,
+          "work_away_min": 0,
+          "nonwork_away_min": 206,
+          "all_away_min": 206,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.7928816666666667,
+          "daily_kwh": 9.122201666666669,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 8.779293166666667,
+          "daily_kwh": 13.7272775,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-8": {
+      "date": "2013-05-06",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 5.219720166666668,
+          "daily_kwh": 9.1725935,
+          "work_away_min": 0,
+          "nonwork_away_min": 61,
+          "all_away_min": 61,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 1.8466350000000002,
+          "daily_kwh": 6.075304833333332,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "public": {
+          "daytime_kwh": 2.5589115000000007,
+          "daily_kwh": 5.341671833333332,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 3.326042833333334,
+          "daily_kwh": 7.018567833333336,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-9": {
+      "date": "2013-05-27",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 2.299558333333334,
+          "work_away_min": 659,
+          "nonwork_away_min": 0,
+          "all_away_min": 659,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.8097918333333336,
+          "daily_kwh": 6.284591833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 35,
+          "all_away_min": 35,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 2.074110333333334,
+          "daily_kwh": 6.054487833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 61,
+          "all_away_min": 61,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 3.7936553333333336,
+          "daily_kwh": 5.3183636666666665,
+          "work_away_min": 0,
+          "nonwork_away_min": 72,
+          "all_away_min": 72,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-10": {
+      "date": "2013-08-26",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.3446333333333334,
+          "daily_kwh": 5.439084,
+          "work_away_min": 598,
+          "nonwork_away_min": 0,
+          "all_away_min": 598,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.109980166666667,
+          "daily_kwh": 5.6273385,
+          "work_away_min": 0,
+          "nonwork_away_min": 35,
+          "all_away_min": 35,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 4.2394601666666665,
+          "daily_kwh": 10.384251833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 62,
+          "all_away_min": 62,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 3.0783765,
+          "daily_kwh": 6.112459833333333,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-11": {
+      "date": "2013-03-29",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.3446333333333334,
+          "daily_kwh": 3.100397833333333,
+          "work_away_min": 696,
+          "nonwork_away_min": 0,
+          "all_away_min": 696,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 4.161388333333334,
+          "daily_kwh": 8.847388333333335,
+          "work_away_min": 0,
+          "nonwork_away_min": 63,
+          "all_away_min": 63,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 2.926944333333334,
+          "daily_kwh": 7.332514333333332,
+          "work_away_min": 0,
+          "nonwork_away_min": 52,
+          "all_away_min": 52,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 2.9396433333333336,
+          "daily_kwh": 6.662443333333332,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-12": {
+      "date": "2013-04-01",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.0244250000000004,
+          "daily_kwh": 6.462172166666665,
+          "work_away_min": 510,
+          "nonwork_away_min": 0,
+          "all_away_min": 510,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 5.737712500000001,
+          "daily_kwh": 10.019607333333333,
+          "work_away_min": 0,
+          "nonwork_away_min": 37,
+          "all_away_min": 37,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.9613750000000003,
+          "daily_kwh": 12.2738425,
+          "work_away_min": 0,
+          "nonwork_away_min": 30,
+          "all_away_min": 30,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 1.6848801666666668,
+          "daily_kwh": 3.731221833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 146,
+          "all_away_min": 146,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-13": {
+      "date": "2013-05-06",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 5.043571666666669,
+          "work_away_min": 563,
+          "nonwork_away_min": 0,
+          "all_away_min": 563,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 1.3979696666666668,
+          "daily_kwh": 5.306920166666666,
+          "work_away_min": 0,
+          "nonwork_away_min": 78,
+          "all_away_min": 78,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.5697900000000002,
+          "daily_kwh": 6.304023333333336,
+          "work_away_min": 0,
+          "nonwork_away_min": 97,
+          "all_away_min": 97,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 3.774085,
+          "daily_kwh": 5.880564833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 46,
+          "all_away_min": 46,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-14": {
+      "date": "2013-05-27",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.5392488333333336,
+          "daily_kwh": 4.032718666666667,
+          "work_away_min": 517,
+          "nonwork_away_min": 0,
+          "all_away_min": 517,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.8979678333333343,
+          "daily_kwh": 7.578882833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 63,
+          "all_away_min": 63,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 2.417173,
+          "daily_kwh": 7.103630833333335,
+          "work_away_min": 0,
+          "nonwork_away_min": 52,
+          "all_away_min": 52,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 5.087744166666668,
+          "daily_kwh": 10.346476666666668,
+          "work_away_min": 0,
+          "nonwork_away_min": 97,
+          "all_away_min": 97,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-15": {
+      "date": "2013-08-26",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.4520083333333336,
+          "daily_kwh": 4.7995083333333355,
+          "work_away_min": 540,
+          "nonwork_away_min": 0,
+          "all_away_min": 540,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.631369833333334,
+          "daily_kwh": 7.979991333333338,
+          "work_away_min": 0,
+          "nonwork_away_min": 50,
+          "all_away_min": 50,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 2.7579666666666673,
+          "daily_kwh": 4.2214333333333345,
+          "work_away_min": 0,
+          "nonwork_away_min": 60,
+          "all_away_min": 60,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 1.6456305000000004,
+          "daily_kwh": 4.440888833333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-16": {
+      "date": "2013-03-29",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 3.4155291666666674,
+          "daily_kwh": 11.069734500000004,
+          "work_away_min": 0,
+          "nonwork_away_min": 44,
+          "all_away_min": 44,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.7212125,
+          "daily_kwh": 10.140138666666667,
+          "work_away_min": 0,
+          "nonwork_away_min": 201,
+          "all_away_min": 201,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 4.408215166666667,
+          "daily_kwh": 12.308959333333332,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 2.258763666666667,
+          "daily_kwh": 19.408974166666678,
+          "work_away_min": 0,
+          "nonwork_away_min": 58,
+          "all_away_min": 58,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-17": {
+      "date": "2013-04-01",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 2.973897666666667,
+          "work_away_min": 608,
+          "nonwork_away_min": 0,
+          "all_away_min": 608,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.1268148333333348,
+          "daily_kwh": 9.063618166666668,
+          "work_away_min": 0,
+          "nonwork_away_min": 40,
+          "all_away_min": 40,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 6.351589166666669,
+          "daily_kwh": 26.505933833333344,
+          "work_away_min": 0,
+          "nonwork_away_min": 91,
+          "all_away_min": 91,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 3.0115935000000014,
+          "daily_kwh": 7.216410333333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 41,
+          "all_away_min": 41,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-18": {
+      "date": "2013-05-06",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.4110431666666672,
+          "daily_kwh": 3.3349625,
+          "work_away_min": 529,
+          "nonwork_away_min": 0,
+          "all_away_min": 529,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.4648681666666676,
+          "daily_kwh": 23.074018166666672,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "public": {
+          "daytime_kwh": 2.4521770000000003,
+          "daily_kwh": 5.568032166666666,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 3.4740113333333342,
+          "daily_kwh": 8.454466333333334,
+          "work_away_min": 0,
+          "nonwork_away_min": 78,
+          "all_away_min": 78,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-19": {
+      "date": "2013-05-27",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 7.093459166666666,
+          "work_away_min": 1242,
+          "nonwork_away_min": 0,
+          "all_away_min": 1242,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.851677666666667,
+          "daily_kwh": 10.811392833333338,
+          "work_away_min": 0,
+          "nonwork_away_min": 76,
+          "all_away_min": 76,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.6940385000000004,
+          "daily_kwh": 9.582340333333336,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 2.0809811666666667,
+          "daily_kwh": 12.688385000000002,
+          "work_away_min": 0,
+          "nonwork_away_min": 267,
+          "all_away_min": 267,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-20": {
+      "date": "2013-08-26",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.4832616666666671,
+          "daily_kwh": 5.146867333333335,
+          "work_away_min": 1173,
+          "nonwork_away_min": 0,
+          "all_away_min": 1173,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 4.069035333333334,
+          "daily_kwh": 8.652389333333335,
+          "work_away_min": 0,
+          "nonwork_away_min": 220,
+          "all_away_min": 220,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 2.986301166666667,
+          "daily_kwh": 7.131878166666667,
+          "work_away_min": 0,
+          "nonwork_away_min": 177,
+          "all_away_min": 177,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 4.749729666666666,
+          "daily_kwh": 10.020227833333335,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-21": {
+      "date": "2013-03-29",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 7.031411999999999,
+          "work_away_min": 1195,
+          "nonwork_away_min": 0,
+          "all_away_min": 1195,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 4.454935333333334,
+          "daily_kwh": 12.1246595,
+          "work_away_min": 0,
+          "nonwork_away_min": 240,
+          "all_away_min": 240,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.0758696666666667,
+          "daily_kwh": 13.763383000000001,
+          "work_away_min": 0,
+          "nonwork_away_min": 26,
+          "all_away_min": 26,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 4.2227060000000005,
+          "daily_kwh": 8.988236000000002,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        }
+      }
+    },
+    "t1-22": {
+      "date": "2013-04-01",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 1.2398873333333336,
+          "daily_kwh": 3.877153666666667,
+          "work_away_min": 513,
+          "nonwork_away_min": 0,
+          "all_away_min": 513,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 2.9386075000000007,
+          "daily_kwh": 6.0130041666666685,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "public": {
+          "daytime_kwh": 2.998540833333334,
+          "daily_kwh": 8.698551,
+          "work_away_min": 0,
+          "nonwork_away_min": 111,
+          "all_away_min": 111,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "full": {
+          "daytime_kwh": 5.155104333333333,
+          "daily_kwh": 10.781341833333338,
+          "work_away_min": 0,
+          "nonwork_away_min": 53,
+          "all_away_min": 53,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-23": {
+      "date": "2013-05-06",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 2.507383333333333,
+          "daily_kwh": 8.273357333333333,
+          "work_away_min": 1028,
+          "nonwork_away_min": 0,
+          "all_away_min": 1028,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 4.532893833333334,
+          "daily_kwh": 13.828917500000006,
+          "work_away_min": 0,
+          "nonwork_away_min": 635,
+          "all_away_min": 635,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 5.061321333333334,
+          "daily_kwh": 7.7473155,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 3.483838666666667,
+          "daily_kwh": 10.5973795,
+          "work_away_min": 0,
+          "nonwork_away_min": 176,
+          "all_away_min": 176,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-24": {
+      "date": "2013-05-27",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.2746333333333334,
+          "daily_kwh": 7.167844166666669,
+          "work_away_min": 1121,
+          "nonwork_away_min": 0,
+          "all_away_min": 1121,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 4.810116833333335,
+          "daily_kwh": 11.182823333333337,
+          "work_away_min": 0,
+          "nonwork_away_min": 935,
+          "all_away_min": 935,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        },
+        "public": {
+          "daytime_kwh": 3.029354833333334,
+          "daily_kwh": 10.807747666666668,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 6.385791500000002,
+          "daily_kwh": 10.739325000000006,
+          "work_away_min": 0,
+          "nonwork_away_min": 202,
+          "all_away_min": 202,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    },
+    "t1-25": {
+      "date": "2013-08-26",
+      "arm_outcomes": {
+        "none": {
+          "daytime_kwh": 0.3446333333333334,
+          "daily_kwh": 9.671173500000004,
+          "work_away_min": 1208,
+          "nonwork_away_min": 0,
+          "all_away_min": 1208,
+          "work_home_min": 0,
+          "any_work_away": 1,
+          "no_outings": 0
+        },
+        "name": {
+          "daytime_kwh": 3.1475856666666666,
+          "daily_kwh": 10.745674500000002,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "public": {
+          "daytime_kwh": 5.598885500000001,
+          "daily_kwh": 12.094138000000003,
+          "work_away_min": 0,
+          "nonwork_away_min": 0,
+          "all_away_min": 0,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 1
+        },
+        "full": {
+          "daytime_kwh": 3.687006,
+          "daily_kwh": 13.28041916666667,
+          "work_away_min": 0,
+          "nonwork_away_min": 400,
+          "all_away_min": 400,
+          "work_home_min": 0,
+          "any_work_away": 0,
+          "no_outings": 0
+        }
+      }
+    }
+  }
+}

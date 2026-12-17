@@ -1,0 +1,9 @@
+node_modules
+out
+release
+dist
+.env
+.env.*
+config/model.json
+*.log
+.DS_Store

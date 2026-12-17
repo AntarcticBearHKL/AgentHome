@@ -1,0 +1,34 @@
+{
+  "id": "Ours__t1-1__2013-03-29__t1",
+  "exp": "T5",
+  "condition": "Ours",
+  "source": "LONDON",
+  "houseId": "t1-1",
+  "date": "2013-03-29",
+  "seed": 20241124,
+  "pairOf": "T1/Ours__t1-1__2013-03-29__hol",
+  "temperature": 1,
+  "commit": "c97ed491b31225ab371f19692e3da42aecf4e4a9",
+  "valid": false,
+  "reasons": [
+    "event log does not end with day_end at 1440 (last run_paused at 927)",
+    "p1 timeline ends at 927, not 1440",
+    "audit hits: 1"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 34,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 15,
+  "failedCalls": 0,
+  "tokens": 51796,
+  "allowanceUsd": 0.00296231,
+  "listCostUsd": 0.0049371499999999995,
+  "seconds": 98
+}

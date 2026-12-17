@@ -1,0 +1,33 @@
+{
+  "valid": true,
+  "reasons": [],
+  "metrics": {
+    "wakes": 11,
+    "uncommitted": 0,
+    "uncommittedRate": 0,
+    "actions": 25,
+    "rejections": 0,
+    "rejectionRate": 0,
+    "dropped": 0,
+    "wakesByPerson": {
+      "p1": 11
+    },
+    "calls": 11,
+    "devices": [
+      "fridge",
+      "hob"
+    ],
+    "cooks": 2,
+    "firstAwake": {
+      "p1": 40
+    },
+    "outPeriods": {
+      "p1": [
+        [
+          64,
+          600
+        ]
+      ]
+    }
+  }
+}

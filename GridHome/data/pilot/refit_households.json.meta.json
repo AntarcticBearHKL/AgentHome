@@ -1,0 +1,10 @@
+{
+  "output": "refit_households.json",
+  "inputs": {
+    "GridHome/data/refit_households.csv": "638430d4a650644e7e658486e008af0e53b570f6daec7eb31d4efffca43a7be3"
+  },
+  "params": {
+    "n": 20
+  },
+  "rows": null
+}

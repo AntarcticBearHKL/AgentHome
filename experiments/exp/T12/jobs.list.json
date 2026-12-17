@@ -1,0 +1,551 @@
+[
+  {
+    "id": "Ours__REFIT20__2014-12-31",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2014-12-31",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT20__2015-03-17",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2015-03-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT20__2015-06-07",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2015-06-07",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT20__2014-11-15",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT20",
+    "date": "2014-11-15",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT11__2014-12-18",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT11",
+    "date": "2014-12-18",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT11__2015-03-19",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT11",
+    "date": "2015-03-19",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT11__2015-06-01",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT11",
+    "date": "2015-06-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT06__2014-12-30",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT06",
+    "date": "2014-12-30",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT06__2015-03-30",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT06",
+    "date": "2015-03-30",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT06__2015-06-07",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT06",
+    "date": "2015-06-07",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT06__2014-09-21",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT06",
+    "date": "2014-09-21",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT10__2014-12-01",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT10",
+    "date": "2014-12-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT10__2015-04-01",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT10",
+    "date": "2015-04-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT10__2015-06-14",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT10",
+    "date": "2015-06-14",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT10__2014-09-21",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT10",
+    "date": "2014-09-21",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT19__2014-12-12",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT19",
+    "date": "2014-12-12",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT19__2015-03-17",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT19",
+    "date": "2015-03-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT19__2015-06-04",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT19",
+    "date": "2015-06-04",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT19__2014-11-09",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT19",
+    "date": "2014-11-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT16__2015-01-08",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT16",
+    "date": "2015-01-08",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT16__2015-03-01",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT16",
+    "date": "2015-03-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT16__2015-06-09",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT16",
+    "date": "2015-06-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT16__2014-10-25",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT16",
+    "date": "2014-10-25",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT12__2014-12-01",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT12",
+    "date": "2014-12-01",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT12__2015-03-24",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT12",
+    "date": "2015-03-24",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT12__2015-06-06",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT12",
+    "date": "2015-06-06",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT12__2014-11-18",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT12",
+    "date": "2014-11-18",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT17__2014-12-05",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT17",
+    "date": "2014-12-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT17__2015-04-09",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT17",
+    "date": "2015-04-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT17__2015-06-02",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT17",
+    "date": "2015-06-02",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT17__2014-11-04",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT17",
+    "date": "2014-11-04",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT13__2014-12-05",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT13",
+    "date": "2014-12-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT13__2015-03-13",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT13",
+    "date": "2015-03-13",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT13__2014-09-24",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT13",
+    "date": "2014-09-24",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT15__2014-12-09",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT15",
+    "date": "2014-12-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT15__2015-03-17",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT15",
+    "date": "2015-03-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT15__2015-06-16",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT15",
+    "date": "2015-06-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT15__2014-10-21",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT15",
+    "date": "2014-10-21",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT01__2014-12-27",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT01",
+    "date": "2014-12-27",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT01__2015-03-02",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT01",
+    "date": "2015-03-02",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT01__2015-06-14",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT01",
+    "date": "2015-06-14",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT01__2014-09-20",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT01",
+    "date": "2014-09-20",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT18__2015-01-10",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT18",
+    "date": "2015-01-10",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT18__2015-03-17",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT18",
+    "date": "2015-03-17",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT18__2014-10-22",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT18",
+    "date": "2014-10-22",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT05__2014-12-07",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT05",
+    "date": "2014-12-07",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT05__2015-03-21",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT05",
+    "date": "2015-03-21",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT05__2015-06-09",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT05",
+    "date": "2015-06-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT05__2014-09-02",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT05",
+    "date": "2014-09-02",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT02__2015-01-06",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT02",
+    "date": "2015-01-06",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT02__2015-04-09",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT02",
+    "date": "2015-04-09",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT02__2014-07-31",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT02",
+    "date": "2014-07-31",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT02__2014-10-16",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT02",
+    "date": "2014-10-16",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT09__2015-01-12",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT09",
+    "date": "2015-01-12",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT09__2015-04-08",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT09",
+    "date": "2015-04-08",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT09__2015-06-12",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT09",
+    "date": "2015-06-12",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT09__2014-10-12",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT09",
+    "date": "2014-10-12",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT03__2014-12-15",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT03",
+    "date": "2014-12-15",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT03__2015-04-15",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT03",
+    "date": "2015-04-15",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT03__2014-08-05",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT03",
+    "date": "2014-08-05",
+    "seed": 20241124
+  },
+  {
+    "id": "Ours__REFIT03__2014-10-05",
+    "exp": "T12",
+    "condition": "Ours",
+    "source": "REFIT",
+    "houseId": "REFIT03",
+    "date": "2014-10-05",
+    "seed": 20241124
+  }
+]

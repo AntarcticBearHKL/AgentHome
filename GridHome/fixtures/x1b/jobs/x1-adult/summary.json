@@ -1,0 +1,126 @@
+{
+  "id": "x1-adult",
+  "source": "ATUS",
+  "houseId": "ATUS-20240112230663",
+  "date": "2024-01-31",
+  "seconds": 3590,
+  "calls": 281,
+  "input": 938710,
+  "output": 102030,
+  "usd": 0.08735965,
+  "paused": false,
+  "tokenCap": false,
+  "replay": true,
+  "validity": {
+    "valid": true,
+    "reasons": [],
+    "metrics": {
+      "wakes": 128,
+      "uncommitted": 4,
+      "uncommittedRate": 0.03125,
+      "actions": 273,
+      "rejections": 20,
+      "rejectionRate": 0.07326007326007326,
+      "dropped": 0,
+      "wakesByPerson": {
+        "20240112230663_1": 53,
+        "20240112230663_2": 55,
+        "20240112230663_3": 20
+      },
+      "calls": 315,
+      "devices": [
+        "fridge",
+        "light_bath",
+        "hair_dryer",
+        "light_kitchen",
+        "hob",
+        "dishwasher",
+        "washer"
+      ],
+      "cooks": 7,
+      "firstAwake": {
+        "20240112230663_1": 75,
+        "20240112230663_2": 180,
+        "20240112230663_3": 240
+      },
+      "outPeriods": {
+        "20240112230663_1": [
+          [
+            104,
+            480
+          ],
+          [
+            786,
+            1440
+          ]
+        ],
+        "20240112230663_2": [
+          [
+            480,
+            1260
+          ]
+        ],
+        "20240112230663_3": [
+          [
+            263,
+            460
+          ],
+          [
+            475,
+            1435
+          ]
+        ]
+      }
+    }
+  },
+  "awakeWindows": true,
+  "diagnostics": {
+    "perPerson": {
+      "20240112230663_1": {
+        "wakes": 53,
+        "calls": 96,
+        "walkingMinutes": 9,
+        "walkingSegments": 8,
+        "awakeMinutes": 283,
+        "walkingShare": 0.03180212014134275,
+        "backAndForth": 1
+      },
+      "20240112230663_2": {
+        "wakes": 55,
+        "calls": 141,
+        "walkingMinutes": 54,
+        "walkingSegments": 28,
+        "awakeMinutes": 321,
+        "walkingShare": 0.16822429906542055,
+        "backAndForth": 10
+      },
+      "20240112230663_3": {
+        "wakes": 20,
+        "calls": 40,
+        "walkingMinutes": 5,
+        "walkingSegments": 3,
+        "awakeMinutes": 43,
+        "walkingShare": 0.11627906976744186,
+        "backAndForth": 0
+      }
+    },
+    "plan": {
+      "submitted": 82,
+      "averageSteps": 3.1219512195121952,
+      "interrupted": 53,
+      "interruptedShare": 0.6463414634146342,
+      "stepRejected": 12
+    },
+    "compressions": 4
+  },
+  "tools": {
+    "plan": 85,
+    "do": 80,
+    "go_out": 20,
+    "go_to": 16,
+    "use": 38,
+    "say": 34
+  },
+  "durationMedian": 10,
+  "ruleChildSleep": true
+}

@@ -1,0 +1,10 @@
+{
+  "output": "refit_households.csv",
+  "inputs": {
+    "raw/refit/MetaData_Tables.xlsx": "3d071013b178409e543d558e837ef806f1f2b108f665ab78e015a4411519fccb"
+  },
+  "params": {
+    "houses": 20
+  },
+  "rows": 200
+}

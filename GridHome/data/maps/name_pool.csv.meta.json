@@ -1,0 +1,37 @@
+{
+  "output": "name_pool.csv",
+  "inputs": {},
+  "params": {
+    "seed": 20241128,
+    "per_country_sex": 200,
+    "locales": {
+      "US": "en_US",
+      "UK": "en_GB"
+    },
+    "banned_removed": [
+      "bill",
+      "carbon",
+      "consumption",
+      "eco",
+      "electric",
+      "electrical",
+      "electricity",
+      "energy",
+      "environment",
+      "environmental",
+      "experiment",
+      "kwh",
+      "observe",
+      "observed",
+      "power",
+      "price",
+      "research",
+      "simulated",
+      "simulation",
+      "tariff",
+      "watt",
+      "watts"
+    ]
+  },
+  "rows": 800
+}

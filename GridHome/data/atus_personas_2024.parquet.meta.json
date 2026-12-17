@@ -1,0 +1,17 @@
+{
+  "output": "atus_personas_2024.parquet",
+  "inputs": {
+    "work/extract/atusresp_0324.dat": "15c7b9b272a5611c455e6292feafebe19f8403837d68d38111554f7f7bc5ebe2",
+    "work/extract/atusrost_0324.dat": "fae8ea7ee130956ec639081399864f53e25531093224faf69d4af9c37abc28f2",
+    "work/extract/atusact_0324.dat": "c26e983f6222df55c5b74a70113b6552545a8fe59f8e9fdd5f4725be37a4998e",
+    "work/extract/atuswho_0324.dat": "ee8d749d0348d01a15bf537ae9b7fb996118153963beed097710ea46627012f3",
+    "work/extract/atuscps_0324.dat": "74c21d184a9015318da9339b20ea1daa7aaa7265a8dc8d990762e62251fa27e9"
+  },
+  "params": {
+    "year": 2024,
+    "holiday": 0,
+    "dev_fraction": 0.3,
+    "seed": 20241124
+  },
+  "rows": 7536
+}

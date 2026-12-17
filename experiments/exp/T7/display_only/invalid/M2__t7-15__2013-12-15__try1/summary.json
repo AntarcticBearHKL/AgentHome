@@ -1,0 +1,30 @@
+{
+  "id": "M2__t7-15__2013-12-15",
+  "exp": "T7",
+  "condition": "M1",
+  "source": "LONDON",
+  "houseId": "t7-15",
+  "date": "2013-12-15",
+  "seed": 20241124,
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113",
+  "valid": false,
+  "reasons": [
+    "p1 awake for 122 minutes without a wake-up"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 31,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 52,
+  "failedCalls": 0,
+  "tokens": 193900,
+  "allowanceUsd": 0.011711299999999994,
+  "listCostUsd": 0.019518779999999996,
+  "seconds": 1085
+}

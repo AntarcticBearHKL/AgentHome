@@ -1,0 +1,46 @@
+{
+  "runId": "e3f6d010e51f",
+  "kernelVersion": "0.5.1-activity-furniture",
+  "houseId": "ATUS-20241110242134",
+  "date": "2024-11-16",
+  "seed": 20241124,
+  "startMinute": 0,
+  "configHash": "ca86192597d69d4a",
+  "traceLibraryHash": "d0a67ed1056f2031e49ca7604805c44eda1ff7e839140ecdf85ee4d3d9d5e7a1",
+  "traceLibraryFullHash": "7257007130fcf56c1e387e93d4bcaca8fa153f9363d0b0e80af9458c1f4d8b8c",
+  "frozenHashes": {
+    "catalog": "ea484dc751b4c334",
+    "powerModel": "adb4766e95e406e6"
+  },
+  "createdAt": "2024-11-16T04:00:00Z",
+  "conditions": "Ours",
+  "agentKinds": {
+    "20241110242134_1": "llm",
+    "20241110242134_2": "llm"
+  },
+  "controller": {
+    "model": "deepseek-v4.1-flash",
+    "temperature": 0.7,
+    "maxCalls": 8,
+    "promptHash": "aac0b8ee26e04f2c894f178817be6921163bba004d1ba359060cdf0889ac2d8a",
+    "toolsHash": "7aab1b9085343b4a4e509b332c1e58fba8d016ff6701aa10705cce645e004269"
+  },
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "frozenFiles": {
+    "data/maps/atus_map.csv": "907b4240d13213a9463598e164b10ecf5b20a7545f48d7241cf43d5eec4286b7",
+    "data/maps/casas_map.csv": "31f43a2f5e383723ac47e4c8fb886d6a46f97ca67b71b2321e2607bd653e6c69",
+    "data/maps/cycle_params.csv": "f57d888d633fc8ab74ed88c12b76e426a10a4cd14e5ca83693ca39d0305ec21e",
+    "data/maps/perception_bins.csv": "3f823726a5d396c51952881c591f1267fb68c8fc3be94cb5dfa23aa07ff61492",
+    "data/maps/daylight_bins.csv": "7566057e2ca2acc06f38bd1797ce2c37735a961dcc46434b12f8ac79f4b84c55",
+    "data/maps/appliance_map.csv": "a4aa5aa11fc8b6d85fadda013a062437de726b0f2f781d878c57f319b9576205",
+    "data/maps/split_params.csv": "807f68508dc2b9957948cdbc0a69dc2fb06d5e4b0436d90272a120aa3368fc20",
+    "data/maps/name_pool.csv": "da185e158a3481b482a336f407eef774b2740bfb31626f2049844bdd15aac01e",
+    "data/maps/g1_activity_devices.csv": "5958835bb2ff04fac57f306b9437ce76fb34d085afaa0e6e80272e6080fe7ff3",
+    "data/splits/atus_split.csv": "8b7ef73b0d07ffdd539a842da95d3389bf2d41f7ef9c4f45fd02b14c08a2a391",
+    "data/splits/refit_split.csv": "259354a098d1adbe52037c7a7bcbd970c34dbf17ec006b3d386d3c63794b8acc",
+    "data/splits/lcl_split.csv": "7c2410c6a05f6b6e162b3281dee447319547c06d45115a1be925e5591910d270",
+    "data/traces/trace_library.json": "d0a67ed1056f2031e49ca7604805c44eda1ff7e839140ecdf85ee4d3d9d5e7a1",
+    "data/traces/trace_library.manifest.json": "2f1a12b50e46ff10ae7098eb23a266d9e9bc798394692ff6531f704f6bdf300b",
+    "data/work_start_distribution.csv": "f21dae6cda4b47f47f07ee8382243779dde48e43c0bf10ad33961590b7f90097"
+  }
+}

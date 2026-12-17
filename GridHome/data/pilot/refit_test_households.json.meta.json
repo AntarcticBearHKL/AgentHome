@@ -1,0 +1,12 @@
+{
+  "output": "refit_test_households.json",
+  "inputs": {
+    "GridHome/data/refit_households.csv": "638430d4a650644e7e658486e008af0e53b570f6daec7eb31d4efffca43a7be3",
+    "GridHome/data/splits/refit_split.csv": "259354a098d1adbe52037c7a7bcbd970c34dbf17ec006b3d386d3c63794b8acc"
+  },
+  "params": {
+    "split": "test",
+    "households": 16
+  },
+  "rows": 16
+}

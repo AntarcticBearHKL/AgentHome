@@ -1,0 +1,1829 @@
+{
+  "holiday_dates": [
+    "2013-03-29",
+    "2013-04-01",
+    "2013-05-06",
+    "2013-05-27",
+    "2013-08-26",
+    "2014-04-18",
+    "2014-04-21",
+    "2014-05-05",
+    "2014-05-26",
+    "2014-08-25",
+    "2015-04-03",
+    "2015-04-06",
+    "2015-05-04",
+    "2015-05-25",
+    "2015-08-31"
+  ],
+  "criteria": {
+    "days_used_pct": [
+      "at least one use (%)",
+      10,
+      0,
+      "days"
+    ],
+    "starts_per_day": [
+      "starts per device-day",
+      0.25,
+      0.2,
+      "days"
+    ],
+    "median_start_minute": [
+      "median clock time of a start",
+      60,
+      0,
+      "events"
+    ],
+    "median_first_start_minute": [
+      "median clock time of the first start of a day",
+      60,
+      0,
+      "events"
+    ],
+    "starts_before_12_pct": [
+      "starts before 12:00 (%)",
+      10,
+      0,
+      "events"
+    ],
+    "starts_after_17_pct": [
+      "starts after 17:00 (%)",
+      10,
+      0,
+      "events"
+    ],
+    "median_duration_min": [
+      "median on-session duration (minutes)",
+      15,
+      0.2,
+      "events"
+    ],
+    "median_daily_active_min": [
+      "median daily active time (minutes)",
+      15,
+      0.2,
+      "events"
+    ],
+    "median_gap_between_starts_min": [
+      "median interval between starts (minutes)",
+      30,
+      0.2,
+      "gaps"
+    ]
+  },
+  "simulation_audit": {
+    "household_days": 25,
+    "people_15_or_over": 36,
+    "successful_tools": {
+      "bed.sleep_in": 5,
+      "board.read": 14,
+      "board.write": 12,
+      "dishwasher.load": 32,
+      "dishwasher.start": 32,
+      "dishwasher.unload": 21,
+      "dryer.load": 29,
+      "dryer.start": 29,
+      "dryer.unload": 28,
+      "fridge.close": 63,
+      "fridge.open": 89,
+      "fridge.put": 27,
+      "fridge.take": 115,
+      "hair_dryer.dry": 2,
+      "hob.off": 116,
+      "hob.on": 115,
+      "kettle.boil": 71,
+      "light.off": 19,
+      "light.on": 40,
+      "monitor.look_at": 11,
+      "oven.off": 4,
+      "oven.on": 5,
+      "shower.shower": 4,
+      "sink.wash_dishes": 133,
+      "sofa.sit": 51,
+      "table.use": 7,
+      "toilet.use": 3,
+      "tv.off": 33,
+      "tv.on": 52,
+      "washer.load": 30,
+      "washer.start": 32,
+      "washer.stop": 2,
+      "washer.unload": 30
+    },
+    "resident_linked_device_starts": {
+      "dishwasher": {
+        "total": 32,
+        "with_successful_action": 32
+      },
+      "dryer": {
+        "total": 29,
+        "with_successful_action": 29
+      },
+      "hair_dryer": {
+        "total": 2,
+        "with_successful_action": 2
+      },
+      "hob": {
+        "total": 115,
+        "with_successful_action": 115
+      },
+      "kettle": {
+        "total": 71,
+        "with_successful_action": 71
+      },
+      "light": {
+        "total": 39,
+        "with_successful_action": 39
+      },
+      "oven": {
+        "total": 5,
+        "with_successful_action": 5
+      },
+      "tv": {
+        "total": 44,
+        "with_successful_action": 44
+      },
+      "washer": {
+        "total": 32,
+        "with_successful_action": 32
+      }
+    },
+    "activity_person_minutes": {
+      "awake": 0,
+      "cleaning": 438,
+      "cook": 2351,
+      "eat": 3001,
+      "exercise_or_hobby": 60,
+      "kitchen_cleanup": 2166,
+      "laundry": 980,
+      "other": 197,
+      "out": 2065,
+      "personal_care": 1022,
+      "read_or_rest": 4031,
+      "sleep": 22790,
+      "socialise_at_home": 4745,
+      "walking": 1085,
+      "watch_tv": 6909
+    }
+  },
+  "device_statistics": {
+    "tv": {
+      "reference": "REFIT",
+      "agent_controls_duration": true,
+      "off_gap_min": 10,
+      "min_session_min": 5,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 14,
+              "device_days": 93,
+              "bounded_episodes": 167,
+              "repeat_intervals": 101,
+              "days_used_pct": 80.64516129032258,
+              "starts_per_day": 1.967741935483871,
+              "median_start_minute": 652.0,
+              "median_first_start_minute": 437.0,
+              "starts_before_12_pct": 33.532934131736525,
+              "starts_after_17_pct": 42.51497005988024,
+              "median_duration_min": 80.0,
+              "median_daily_active_min": 321.0,
+              "median_gap_between_starts_min": 211.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 33,
+              "repeat_intervals": 13,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.76,
+              "median_start_minute": 605.0,
+              "median_first_start_minute": 517.0,
+              "starts_before_12_pct": 24.242424242424242,
+              "starts_after_17_pct": 30.303030303030305,
+              "median_duration_min": 76.0,
+              "median_daily_active_min": 509.0,
+              "median_gap_between_starts_min": 196.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 14,
+              "device_days": 93,
+              "bounded_episodes": 153,
+              "repeat_intervals": 87,
+              "days_used_pct": 78.49462365591397,
+              "starts_per_day": 1.7526881720430108,
+              "median_start_minute": 755.0,
+              "median_first_start_minute": 540.0,
+              "starts_before_12_pct": 27.450980392156865,
+              "starts_after_17_pct": 47.712418300653596,
+              "median_duration_min": 103.0,
+              "median_daily_active_min": 288.0,
+              "median_gap_between_starts_min": 221.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 33,
+              "repeat_intervals": 13,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.76,
+              "median_start_minute": 605.0,
+              "median_first_start_minute": 517.0,
+              "starts_before_12_pct": 24.242424242424242,
+              "starts_after_17_pct": 30.303030303030305,
+              "median_duration_min": 76.0,
+              "median_daily_active_min": 509.0,
+              "median_gap_between_starts_min": 196.0
+            }
+          }
+        ],
+        "small_households": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 7,
+              "device_days": 45,
+              "bounded_episodes": 117,
+              "repeat_intervals": 77,
+              "days_used_pct": 93.33333333333333,
+              "starts_per_day": 2.8,
+              "median_start_minute": 710.0,
+              "median_first_start_minute": 530.5,
+              "starts_before_12_pct": 29.914529914529915,
+              "starts_after_17_pct": 44.44444444444444,
+              "median_duration_min": 75.0,
+              "median_daily_active_min": 360.0,
+              "median_gap_between_starts_min": 203.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 33,
+              "repeat_intervals": 13,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.76,
+              "median_start_minute": 605.0,
+              "median_first_start_minute": 517.0,
+              "starts_before_12_pct": 24.242424242424242,
+              "starts_after_17_pct": 30.303030303030305,
+              "median_duration_min": 76.0,
+              "median_daily_active_min": 509.0,
+              "median_gap_between_starts_min": 196.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 7,
+              "device_days": 45,
+              "bounded_episodes": 102,
+              "repeat_intervals": 61,
+              "days_used_pct": 91.11111111111111,
+              "starts_per_day": 2.3333333333333335,
+              "median_start_minute": 800.5,
+              "median_first_start_minute": 591.0,
+              "starts_before_12_pct": 22.54901960784314,
+              "starts_after_17_pct": 50.98039215686274,
+              "median_duration_min": 117.0,
+              "median_daily_active_min": 358.0,
+              "median_gap_between_starts_min": 231.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 33,
+              "repeat_intervals": 13,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.76,
+              "median_start_minute": 605.0,
+              "median_first_start_minute": 517.0,
+              "starts_before_12_pct": 24.242424242424242,
+              "starts_after_17_pct": 30.303030303030305,
+              "median_duration_min": 76.0,
+              "median_daily_active_min": 509.0,
+              "median_gap_between_starts_min": 196.0
+            }
+          }
+        ]
+      }
+    },
+    "kettle": {
+      "reference": "REFIT",
+      "agent_controls_duration": false,
+      "off_gap_min": 2,
+      "min_session_min": 1,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 11,
+              "device_days": 70,
+              "bounded_episodes": 382,
+              "repeat_intervals": 322,
+              "days_used_pct": 85.71428571428571,
+              "starts_per_day": 5.457142857142857,
+              "median_start_minute": 540.5,
+              "median_first_start_minute": 229.0,
+              "starts_before_12_pct": 45.287958115183244,
+              "starts_after_17_pct": 31.151832460732987,
+              "median_duration_min": 3.0,
+              "median_daily_active_min": 14.5,
+              "median_gap_between_starts_min": 74.5
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 70,
+              "repeat_intervals": 57,
+              "days_used_pct": 52.0,
+              "starts_per_day": 2.8,
+              "median_start_minute": 626.5,
+              "median_first_start_minute": 267.0,
+              "starts_before_12_pct": 31.428571428571427,
+              "starts_after_17_pct": 28.57142857142857,
+              "median_duration_min": 2.0,
+              "median_daily_active_min": 3.0,
+              "median_gap_between_starts_min": 52.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 11,
+              "device_days": 70,
+              "bounded_episodes": 377,
+              "repeat_intervals": 317,
+              "days_used_pct": 85.71428571428571,
+              "starts_per_day": 5.385714285714286,
+              "median_start_minute": 548.0,
+              "median_first_start_minute": 229.0,
+              "starts_before_12_pct": 45.09283819628647,
+              "starts_after_17_pct": 31.29973474801061,
+              "median_duration_min": 3.0,
+              "median_daily_active_min": 14.5,
+              "median_gap_between_starts_min": 74.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 70,
+              "repeat_intervals": 57,
+              "days_used_pct": 52.0,
+              "starts_per_day": 2.8,
+              "median_start_minute": 626.5,
+              "median_first_start_minute": 267.0,
+              "starts_before_12_pct": 31.428571428571427,
+              "starts_after_17_pct": 28.57142857142857,
+              "median_duration_min": 2.0,
+              "median_daily_active_min": 3.0,
+              "median_gap_between_starts_min": 52.0
+            }
+          }
+        ],
+        "small_households": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 5,
+              "device_days": 29,
+              "bounded_episodes": 200,
+              "repeat_intervals": 174,
+              "days_used_pct": 89.65517241379311,
+              "starts_per_day": 6.896551724137931,
+              "median_start_minute": 609.5,
+              "median_first_start_minute": 239.5,
+              "starts_before_12_pct": 39.0,
+              "starts_after_17_pct": 37.0,
+              "median_duration_min": 3.0,
+              "median_daily_active_min": 23.0,
+              "median_gap_between_starts_min": 75.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 70,
+              "repeat_intervals": 57,
+              "days_used_pct": 52.0,
+              "starts_per_day": 2.8,
+              "median_start_minute": 626.5,
+              "median_first_start_minute": 267.0,
+              "starts_before_12_pct": 31.428571428571427,
+              "starts_after_17_pct": 28.57142857142857,
+              "median_duration_min": 2.0,
+              "median_daily_active_min": 3.0,
+              "median_gap_between_starts_min": 52.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 5,
+              "device_days": 29,
+              "bounded_episodes": 200,
+              "repeat_intervals": 174,
+              "days_used_pct": 89.65517241379311,
+              "starts_per_day": 6.896551724137931,
+              "median_start_minute": 609.5,
+              "median_first_start_minute": 239.5,
+              "starts_before_12_pct": 39.0,
+              "starts_after_17_pct": 37.0,
+              "median_duration_min": 3.0,
+              "median_daily_active_min": 22.0,
+              "median_gap_between_starts_min": 75.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 70,
+              "repeat_intervals": 57,
+              "days_used_pct": 52.0,
+              "starts_per_day": 2.8,
+              "median_start_minute": 626.5,
+              "median_first_start_minute": 267.0,
+              "starts_before_12_pct": 31.428571428571427,
+              "starts_after_17_pct": 28.57142857142857,
+              "median_duration_min": 2.0,
+              "median_daily_active_min": 3.0,
+              "median_gap_between_starts_min": 52.0
+            }
+          }
+        ]
+      }
+    },
+    "washer": {
+      "reference": "REFIT",
+      "agent_controls_duration": false,
+      "off_gap_min": 30,
+      "min_session_min": 10,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 12,
+              "device_days": 79,
+              "bounded_episodes": 70,
+              "repeat_intervals": 28,
+              "days_used_pct": 53.16455696202531,
+              "starts_per_day": 0.8860759493670886,
+              "median_start_minute": 565.0,
+              "median_first_start_minute": 412.5,
+              "starts_before_12_pct": 42.857142857142854,
+              "starts_after_17_pct": 27.142857142857142,
+              "median_duration_min": 76.0,
+              "median_daily_active_min": 25.0,
+              "median_gap_between_starts_min": 206.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 4,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 305.0,
+              "median_first_start_minute": 300.0,
+              "starts_before_12_pct": 82.75862068965517,
+              "starts_after_17_pct": 3.4482758620689653,
+              "median_duration_min": 68.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 153.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 12,
+              "device_days": 79,
+              "bounded_episodes": 70,
+              "repeat_intervals": 28,
+              "days_used_pct": 53.16455696202531,
+              "starts_per_day": 0.8860759493670886,
+              "median_start_minute": 565.0,
+              "median_first_start_minute": 412.5,
+              "starts_before_12_pct": 42.857142857142854,
+              "starts_after_17_pct": 27.142857142857142,
+              "median_duration_min": 75.5,
+              "median_daily_active_min": 25.0,
+              "median_gap_between_starts_min": 206.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 4,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 305.0,
+              "median_first_start_minute": 300.0,
+              "starts_before_12_pct": 82.75862068965517,
+              "starts_after_17_pct": 3.4482758620689653,
+              "median_duration_min": 68.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 152.5
+            }
+          }
+        ],
+        "small_households": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 5,
+              "device_days": 31,
+              "bounded_episodes": 25,
+              "repeat_intervals": 8,
+              "days_used_pct": 54.83870967741935,
+              "starts_per_day": 0.8064516129032258,
+              "median_start_minute": 481.0,
+              "median_first_start_minute": 422.0,
+              "starts_before_12_pct": 48.0,
+              "starts_after_17_pct": 16.0,
+              "median_duration_min": 66.0,
+              "median_daily_active_min": 23.0,
+              "median_gap_between_starts_min": 229.5
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 4,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 305.0,
+              "median_first_start_minute": 300.0,
+              "starts_before_12_pct": 82.75862068965517,
+              "starts_after_17_pct": 3.4482758620689653,
+              "median_duration_min": 68.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 153.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 5,
+              "device_days": 31,
+              "bounded_episodes": 25,
+              "repeat_intervals": 8,
+              "days_used_pct": 54.83870967741935,
+              "starts_per_day": 0.8064516129032258,
+              "median_start_minute": 482.0,
+              "median_first_start_minute": 422.0,
+              "starts_before_12_pct": 48.0,
+              "starts_after_17_pct": 16.0,
+              "median_duration_min": 66.0,
+              "median_daily_active_min": 23.0,
+              "median_gap_between_starts_min": 229.5
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 4,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 305.0,
+              "median_first_start_minute": 300.0,
+              "starts_before_12_pct": 82.75862068965517,
+              "starts_after_17_pct": 3.4482758620689653,
+              "median_duration_min": 68.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 152.5
+            }
+          }
+        ]
+      }
+    },
+    "dishwasher": {
+      "reference": "REFIT",
+      "agent_controls_duration": false,
+      "off_gap_min": 30,
+      "min_session_min": 10,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 13,
+              "device_days": 82,
+              "bounded_episodes": 53,
+              "repeat_intervals": 11,
+              "days_used_pct": 52.4390243902439,
+              "starts_per_day": 0.7317073170731707,
+              "median_start_minute": 735.0,
+              "median_first_start_minute": 664.0,
+              "starts_before_12_pct": 22.641509433962266,
+              "starts_after_17_pct": 43.39622641509434,
+              "median_duration_min": 80.0,
+              "median_daily_active_min": 33.5,
+              "median_gap_between_starts_min": 416.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 16,
+              "days_used_pct": 52.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 775.0,
+              "median_first_start_minute": 613.0,
+              "starts_before_12_pct": 17.24137931034483,
+              "starts_after_17_pct": 48.275862068965516,
+              "median_duration_min": 79.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 230.5
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 13,
+              "device_days": 82,
+              "bounded_episodes": 57,
+              "repeat_intervals": 15,
+              "days_used_pct": 52.4390243902439,
+              "starts_per_day": 0.7682926829268293,
+              "median_start_minute": 741.0,
+              "median_first_start_minute": 664.0,
+              "starts_before_12_pct": 22.807017543859647,
+              "starts_after_17_pct": 45.614035087719294,
+              "median_duration_min": 73.0,
+              "median_daily_active_min": 33.0,
+              "median_gap_between_starts_min": 386.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 16,
+              "days_used_pct": 52.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 775.0,
+              "median_first_start_minute": 613.0,
+              "starts_before_12_pct": 17.24137931034483,
+              "starts_after_17_pct": 48.275862068965516,
+              "median_duration_min": 78.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 230.5
+            }
+          }
+        ],
+        "small_households": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 8,
+              "device_days": 48,
+              "bounded_episodes": 22,
+              "repeat_intervals": 2,
+              "days_used_pct": 41.66666666666667,
+              "starts_per_day": 0.4583333333333333,
+              "median_start_minute": 709.0,
+              "median_first_start_minute": 683.5,
+              "starts_before_12_pct": 22.727272727272727,
+              "starts_after_17_pct": 45.45454545454545,
+              "median_duration_min": 77.5,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 155.5
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 16,
+              "days_used_pct": 52.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 775.0,
+              "median_first_start_minute": 613.0,
+              "starts_before_12_pct": 17.24137931034483,
+              "starts_after_17_pct": 48.275862068965516,
+              "median_duration_min": 79.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 230.5
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 8,
+              "device_days": 48,
+              "bounded_episodes": 22,
+              "repeat_intervals": 2,
+              "days_used_pct": 41.66666666666667,
+              "starts_per_day": 0.4583333333333333,
+              "median_start_minute": 709.0,
+              "median_first_start_minute": 683.5,
+              "starts_before_12_pct": 22.727272727272727,
+              "starts_after_17_pct": 45.45454545454545,
+              "median_duration_min": 75.5,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 155.5
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 29,
+              "repeat_intervals": 16,
+              "days_used_pct": 52.0,
+              "starts_per_day": 1.16,
+              "median_start_minute": 775.0,
+              "median_first_start_minute": 613.0,
+              "starts_before_12_pct": 17.24137931034483,
+              "starts_after_17_pct": 48.275862068965516,
+              "median_duration_min": 78.0,
+              "median_daily_active_min": 77.0,
+              "median_gap_between_starts_min": 230.5
+            }
+          }
+        ]
+      }
+    },
+    "dryer": {
+      "reference": "REFIT",
+      "agent_controls_duration": false,
+      "off_gap_min": 10,
+      "min_session_min": 10,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 5,
+              "device_days": 31,
+              "bounded_episodes": 23,
+              "repeat_intervals": 13,
+              "days_used_pct": 32.25806451612903,
+              "starts_per_day": 0.7419354838709677,
+              "median_start_minute": 611.0,
+              "median_first_start_minute": 418.0,
+              "starts_before_12_pct": 34.78260869565217,
+              "starts_after_17_pct": 26.08695652173913,
+              "median_duration_min": 72.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 131.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 23,
+              "repeat_intervals": 4,
+              "days_used_pct": 76.0,
+              "starts_per_day": 0.92,
+              "median_start_minute": 427.0,
+              "median_first_start_minute": 421.0,
+              "starts_before_12_pct": 56.52173913043478,
+              "starts_after_17_pct": 4.3478260869565215,
+              "median_duration_min": 55.0,
+              "median_daily_active_min": 54.0,
+              "median_gap_between_starts_min": 129.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 5,
+              "device_days": 31,
+              "bounded_episodes": 23,
+              "repeat_intervals": 13,
+              "days_used_pct": 32.25806451612903,
+              "starts_per_day": 0.7419354838709677,
+              "median_start_minute": 611.0,
+              "median_first_start_minute": 418.0,
+              "starts_before_12_pct": 34.78260869565217,
+              "starts_after_17_pct": 26.08695652173913,
+              "median_duration_min": 69.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 131.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 23,
+              "repeat_intervals": 4,
+              "days_used_pct": 76.0,
+              "starts_per_day": 0.92,
+              "median_start_minute": 427.0,
+              "median_first_start_minute": 421.0,
+              "starts_before_12_pct": 56.52173913043478,
+              "starts_after_17_pct": 4.3478260869565215,
+              "median_duration_min": 55.0,
+              "median_daily_active_min": 54.0,
+              "median_gap_between_starts_min": 129.0
+            }
+          }
+        ],
+        "small_households": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 3,
+              "device_days": 17,
+              "bounded_episodes": 6,
+              "repeat_intervals": 0,
+              "days_used_pct": 35.294117647058826,
+              "starts_per_day": 0.35294117647058826,
+              "median_start_minute": 436.5,
+              "median_first_start_minute": 436.5,
+              "starts_before_12_pct": 66.66666666666666,
+              "starts_after_17_pct": 16.666666666666664,
+              "median_duration_min": 67.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 23,
+              "repeat_intervals": 4,
+              "days_used_pct": 76.0,
+              "starts_per_day": 0.92,
+              "median_start_minute": 427.0,
+              "median_first_start_minute": 421.0,
+              "starts_before_12_pct": 56.52173913043478,
+              "starts_after_17_pct": 4.3478260869565215,
+              "median_duration_min": 55.0,
+              "median_daily_active_min": 54.0,
+              "median_gap_between_starts_min": 129.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 3,
+              "device_days": 17,
+              "bounded_episodes": 6,
+              "repeat_intervals": 0,
+              "days_used_pct": 35.294117647058826,
+              "starts_per_day": 0.35294117647058826,
+              "median_start_minute": 436.5,
+              "median_first_start_minute": 436.5,
+              "starts_before_12_pct": 66.66666666666666,
+              "starts_after_17_pct": 16.666666666666664,
+              "median_duration_min": 62.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 23,
+              "repeat_intervals": 4,
+              "days_used_pct": 76.0,
+              "starts_per_day": 0.92,
+              "median_start_minute": 427.0,
+              "median_first_start_minute": 421.0,
+              "starts_before_12_pct": 56.52173913043478,
+              "starts_after_17_pct": 4.3478260869565215,
+              "median_duration_min": 55.0,
+              "median_daily_active_min": 54.0,
+              "median_gap_between_starts_min": 129.0
+            }
+          }
+        ]
+      }
+    },
+    "hob": {
+      "reference": "UK-DALE",
+      "agent_controls_duration": true,
+      "off_gap_min": 5,
+      "min_session_min": 5,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 1,
+              "bounded_episodes": 2,
+              "repeat_intervals": 1,
+              "days_used_pct": 100.0,
+              "starts_per_day": 2.0,
+              "median_start_minute": 585.5,
+              "median_first_start_minute": 431.0,
+              "starts_before_12_pct": 50.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 105.5,
+              "median_daily_active_min": 211.0,
+              "median_gap_between_starts_min": 309.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 98,
+              "repeat_intervals": 73,
+              "days_used_pct": 100.0,
+              "starts_per_day": 3.96,
+              "median_start_minute": 576.0,
+              "median_first_start_minute": 256.0,
+              "starts_before_12_pct": 37.755102040816325,
+              "starts_after_17_pct": 24.489795918367346,
+              "median_duration_min": 25.0,
+              "median_daily_active_min": 121.0,
+              "median_gap_between_starts_min": 198.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 1,
+              "bounded_episodes": 2,
+              "repeat_intervals": 1,
+              "days_used_pct": 100.0,
+              "starts_per_day": 2.0,
+              "median_start_minute": 585.5,
+              "median_first_start_minute": 431.0,
+              "starts_before_12_pct": 50.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 105.5,
+              "median_daily_active_min": 211.0,
+              "median_gap_between_starts_min": 309.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 98,
+              "repeat_intervals": 73,
+              "days_used_pct": 100.0,
+              "starts_per_day": 3.96,
+              "median_start_minute": 576.0,
+              "median_first_start_minute": 256.0,
+              "starts_before_12_pct": 37.755102040816325,
+              "starts_after_17_pct": 24.489795918367346,
+              "median_duration_min": 25.0,
+              "median_daily_active_min": 121.0,
+              "median_gap_between_starts_min": 198.0
+            }
+          }
+        ]
+      }
+    },
+    "oven": {
+      "reference": "UK-DALE",
+      "agent_controls_duration": true,
+      "off_gap_min": 10,
+      "min_session_min": 5,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 1,
+              "bounded_episodes": 1,
+              "repeat_intervals": 0,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.0,
+              "median_start_minute": 435.0,
+              "median_first_start_minute": 435.0,
+              "starts_before_12_pct": 100.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 6.0,
+              "median_daily_active_min": 6.0,
+              "median_gap_between_starts_min": null
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 4,
+              "repeat_intervals": 1,
+              "days_used_pct": 12.0,
+              "starts_per_day": 0.16,
+              "median_start_minute": 408.5,
+              "median_first_start_minute": 321.0,
+              "starts_before_12_pct": 50.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 36.5,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 386.0
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 1,
+              "bounded_episodes": 1,
+              "repeat_intervals": 0,
+              "days_used_pct": 100.0,
+              "starts_per_day": 1.0,
+              "median_start_minute": 435.0,
+              "median_first_start_minute": 435.0,
+              "starts_before_12_pct": 100.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 6.0,
+              "median_daily_active_min": 6.0,
+              "median_gap_between_starts_min": null
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 4,
+              "repeat_intervals": 1,
+              "days_used_pct": 12.0,
+              "starts_per_day": 0.16,
+              "median_start_minute": 408.5,
+              "median_first_start_minute": 321.0,
+              "starts_before_12_pct": 50.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 36.5,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 386.0
+            }
+          }
+        ]
+      }
+    },
+    "hair_dryer": {
+      "reference": "UK-DALE",
+      "agent_controls_duration": false,
+      "off_gap_min": 2,
+      "min_session_min": 1,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 20,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 1,
+              "bounded_episodes": 0,
+              "repeat_intervals": 0,
+              "days_used_pct": 0.0,
+              "starts_per_day": 0.0,
+              "median_start_minute": null,
+              "median_first_start_minute": null,
+              "starts_before_12_pct": null,
+              "starts_after_17_pct": null,
+              "median_duration_min": null,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 2,
+              "repeat_intervals": 0,
+              "days_used_pct": 8.0,
+              "starts_per_day": 0.08,
+              "median_start_minute": 293.0,
+              "median_first_start_minute": 293.0,
+              "starts_before_12_pct": 100.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 5.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            }
+          },
+          {
+            "threshold_w": 30,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 1,
+              "bounded_episodes": 0,
+              "repeat_intervals": 0,
+              "days_used_pct": 0.0,
+              "starts_per_day": 0.0,
+              "median_start_minute": null,
+              "median_first_start_minute": null,
+              "starts_before_12_pct": null,
+              "starts_after_17_pct": null,
+              "median_duration_min": null,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 2,
+              "repeat_intervals": 0,
+              "days_used_pct": 8.0,
+              "starts_per_day": 0.08,
+              "median_start_minute": 293.0,
+              "median_first_start_minute": 293.0,
+              "starts_before_12_pct": 100.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 5.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            }
+          }
+        ]
+      }
+    },
+    "light_kitchen": {
+      "reference": "UK-DALE",
+      "agent_controls_duration": true,
+      "off_gap_min": 5,
+      "min_session_min": 2,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 3,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 15,
+              "bounded_episodes": 58,
+              "repeat_intervals": 49,
+              "days_used_pct": 86.66666666666667,
+              "starts_per_day": 4.2,
+              "median_start_minute": 883.0,
+              "median_first_start_minute": 184.0,
+              "starts_before_12_pct": 27.586206896551722,
+              "starts_after_17_pct": 60.3448275862069,
+              "median_duration_min": 7.0,
+              "median_daily_active_min": 157.0,
+              "median_gap_between_starts_min": 59.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 11,
+              "repeat_intervals": 2,
+              "days_used_pct": 72.0,
+              "starts_per_day": 0.8,
+              "median_start_minute": 939.0,
+              "median_first_start_minute": 470.0,
+              "starts_before_12_pct": 45.45454545454545,
+              "starts_after_17_pct": 54.54545454545454,
+              "median_duration_min": 48.0,
+              "median_daily_active_min": 48.0,
+              "median_gap_between_starts_min": 404.0
+            }
+          },
+          {
+            "threshold_w": 5,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 15,
+              "bounded_episodes": 118,
+              "repeat_intervals": 107,
+              "days_used_pct": 86.66666666666667,
+              "starts_per_day": 8.133333333333333,
+              "median_start_minute": 841.0,
+              "median_first_start_minute": 177.0,
+              "starts_before_12_pct": 26.27118644067797,
+              "starts_after_17_pct": 53.38983050847458,
+              "median_duration_min": 11.0,
+              "median_daily_active_min": 157.0,
+              "median_gap_between_starts_min": 45.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 11,
+              "repeat_intervals": 2,
+              "days_used_pct": 72.0,
+              "starts_per_day": 0.8,
+              "median_start_minute": 939.0,
+              "median_first_start_minute": 470.0,
+              "starts_before_12_pct": 45.45454545454545,
+              "starts_after_17_pct": 54.54545454545454,
+              "median_duration_min": 48.0,
+              "median_daily_active_min": 48.0,
+              "median_gap_between_starts_min": 404.0
+            }
+          }
+        ]
+      }
+    },
+    "light_living": {
+      "reference": "UK-DALE",
+      "agent_controls_duration": true,
+      "off_gap_min": 5,
+      "min_session_min": 2,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 3,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 15,
+              "bounded_episodes": 82,
+              "repeat_intervals": 68,
+              "days_used_pct": 93.33333333333333,
+              "starts_per_day": 5.466666666666667,
+              "median_start_minute": 775.0,
+              "median_first_start_minute": 216.5,
+              "starts_before_12_pct": 31.70731707317073,
+              "starts_after_17_pct": 48.78048780487805,
+              "median_duration_min": 50.5,
+              "median_daily_active_min": 387.0,
+              "median_gap_between_starts_min": 91.5
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 5,
+              "repeat_intervals": 0,
+              "days_used_pct": 52.0,
+              "starts_per_day": 0.56,
+              "median_start_minute": 532.0,
+              "median_first_start_minute": 472.0,
+              "starts_before_12_pct": 40.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 216.0,
+              "median_daily_active_min": 177.0,
+              "median_gap_between_starts_min": null
+            }
+          },
+          {
+            "threshold_w": 5,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 15,
+              "bounded_episodes": 82,
+              "repeat_intervals": 68,
+              "days_used_pct": 93.33333333333333,
+              "starts_per_day": 5.466666666666667,
+              "median_start_minute": 775.0,
+              "median_first_start_minute": 216.5,
+              "starts_before_12_pct": 31.70731707317073,
+              "starts_after_17_pct": 48.78048780487805,
+              "median_duration_min": 50.0,
+              "median_daily_active_min": 384.0,
+              "median_gap_between_starts_min": 92.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 5,
+              "repeat_intervals": 0,
+              "days_used_pct": 52.0,
+              "starts_per_day": 0.56,
+              "median_start_minute": 532.0,
+              "median_first_start_minute": 472.0,
+              "starts_before_12_pct": 40.0,
+              "starts_after_17_pct": 0.0,
+              "median_duration_min": 216.0,
+              "median_daily_active_min": 177.0,
+              "median_gap_between_starts_min": null
+            }
+          }
+        ]
+      }
+    },
+    "light_bed1": {
+      "reference": "UK-DALE",
+      "agent_controls_duration": true,
+      "off_gap_min": 5,
+      "min_session_min": 2,
+      "comparison": {
+        "all": [
+          {
+            "threshold_w": 3,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 15,
+              "bounded_episodes": 13,
+              "repeat_intervals": 9,
+              "days_used_pct": 26.666666666666668,
+              "starts_per_day": 0.9333333333333333,
+              "median_start_minute": 1158.0,
+              "median_first_start_minute": 108.0,
+              "starts_before_12_pct": 23.076923076923077,
+              "starts_after_17_pct": 76.92307692307693,
+              "median_duration_min": 18.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 149.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 0,
+              "repeat_intervals": 0,
+              "days_used_pct": 4.0,
+              "starts_per_day": 0.04,
+              "median_start_minute": null,
+              "median_first_start_minute": 240.0,
+              "starts_before_12_pct": null,
+              "starts_after_17_pct": null,
+              "median_duration_min": null,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            }
+          },
+          {
+            "threshold_w": 5,
+            "real": {
+              "measured_homes": 1,
+              "device_days": 15,
+              "bounded_episodes": 13,
+              "repeat_intervals": 9,
+              "days_used_pct": 26.666666666666668,
+              "starts_per_day": 0.9333333333333333,
+              "median_start_minute": 1158.0,
+              "median_first_start_minute": 108.0,
+              "starts_before_12_pct": 23.076923076923077,
+              "starts_after_17_pct": 76.92307692307693,
+              "median_duration_min": 18.0,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": 149.0
+            },
+            "sim": {
+              "measured_homes": 25,
+              "device_days": 25,
+              "bounded_episodes": 0,
+              "repeat_intervals": 0,
+              "days_used_pct": 4.0,
+              "starts_per_day": 0.04,
+              "median_start_minute": null,
+              "median_first_start_minute": 240.0,
+              "starts_before_12_pct": null,
+              "starts_after_17_pct": null,
+              "median_duration_min": null,
+              "median_daily_active_min": 0.0,
+              "median_gap_between_starts_min": null
+            }
+          }
+        ]
+      }
+    }
+  },
+  "close_metrics": [
+    {
+      "device": "tv",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "days_used_pct",
+      "metric_label": "at least one use (%)",
+      "reference_homes": 7,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 93.33333333333333,
+          "sim": 100.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 91.11111111111111,
+          "sim": 100.0
+        }
+      ]
+    },
+    {
+      "device": "tv",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "starts_per_day",
+      "metric_label": "starts per device-day",
+      "reference_homes": 14,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 1.967741935483871,
+          "sim": 1.76
+        },
+        {
+          "threshold_w": 30,
+          "real": 1.7526881720430108,
+          "sim": 1.76
+        }
+      ]
+    },
+    {
+      "device": "tv",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "starts_before_12_pct",
+      "metric_label": "starts before 12:00 (%)",
+      "reference_homes": 14,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 33.532934131736525,
+          "sim": 24.242424242424242
+        },
+        {
+          "threshold_w": 30,
+          "real": 27.450980392156865,
+          "sim": 24.242424242424242
+        }
+      ]
+    },
+    {
+      "device": "tv",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "starts_before_12_pct",
+      "metric_label": "starts before 12:00 (%)",
+      "reference_homes": 7,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 29.914529914529915,
+          "sim": 24.242424242424242
+        },
+        {
+          "threshold_w": 30,
+          "real": 22.54901960784314,
+          "sim": 24.242424242424242
+        }
+      ]
+    },
+    {
+      "device": "tv",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "median_gap_between_starts_min",
+      "metric_label": "median interval between starts (minutes)",
+      "reference_homes": 14,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 211.0,
+          "sim": 196.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 221.0,
+          "sim": 196.0
+        }
+      ]
+    },
+    {
+      "device": "tv",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "median_gap_between_starts_min",
+      "metric_label": "median interval between starts (minutes)",
+      "reference_homes": 7,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 203.0,
+          "sim": 196.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 231.0,
+          "sim": 196.0
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "median_start_minute",
+      "metric_label": "median clock time of a start",
+      "reference_homes": 5,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 609.5,
+          "sim": 626.5
+        },
+        {
+          "threshold_w": 30,
+          "real": 609.5,
+          "sim": 626.5
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "median_first_start_minute",
+      "metric_label": "median clock time of the first start of a day",
+      "reference_homes": 11,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 229.0,
+          "sim": 267.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 229.0,
+          "sim": 267.0
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "median_first_start_minute",
+      "metric_label": "median clock time of the first start of a day",
+      "reference_homes": 5,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 239.5,
+          "sim": 267.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 239.5,
+          "sim": 267.0
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "starts_before_12_pct",
+      "metric_label": "starts before 12:00 (%)",
+      "reference_homes": 5,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 39.0,
+          "sim": 31.428571428571427
+        },
+        {
+          "threshold_w": 30,
+          "real": 39.0,
+          "sim": 31.428571428571427
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "starts_after_17_pct",
+      "metric_label": "starts after 17:00 (%)",
+      "reference_homes": 11,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 31.151832460732987,
+          "sim": 28.57142857142857
+        },
+        {
+          "threshold_w": 30,
+          "real": 31.29973474801061,
+          "sim": 28.57142857142857
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "starts_after_17_pct",
+      "metric_label": "starts after 17:00 (%)",
+      "reference_homes": 5,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 37.0,
+          "sim": 28.57142857142857
+        },
+        {
+          "threshold_w": 30,
+          "real": 37.0,
+          "sim": 28.57142857142857
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "median_gap_between_starts_min",
+      "metric_label": "median interval between starts (minutes)",
+      "reference_homes": 11,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 74.5,
+          "sim": 52.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 74.0,
+          "sim": 52.0
+        }
+      ]
+    },
+    {
+      "device": "kettle",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "median_gap_between_starts_min",
+      "metric_label": "median interval between starts (minutes)",
+      "reference_homes": 5,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 75.0,
+          "sim": 52.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 75.0,
+          "sim": 52.0
+        }
+      ]
+    },
+    {
+      "device": "dishwasher",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "days_used_pct",
+      "metric_label": "at least one use (%)",
+      "reference_homes": 13,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 52.4390243902439,
+          "sim": 52.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 52.4390243902439,
+          "sim": 52.0
+        }
+      ]
+    },
+    {
+      "device": "dishwasher",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "median_start_minute",
+      "metric_label": "median clock time of a start",
+      "reference_homes": 13,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 735.0,
+          "sim": 775.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 741.0,
+          "sim": 775.0
+        }
+      ]
+    },
+    {
+      "device": "dishwasher",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "median_first_start_minute",
+      "metric_label": "median clock time of the first start of a day",
+      "reference_homes": 13,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 664.0,
+          "sim": 613.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 664.0,
+          "sim": 613.0
+        }
+      ]
+    },
+    {
+      "device": "dishwasher",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "starts_before_12_pct",
+      "metric_label": "starts before 12:00 (%)",
+      "reference_homes": 13,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 22.641509433962266,
+          "sim": 17.24137931034483
+        },
+        {
+          "threshold_w": 30,
+          "real": 22.807017543859647,
+          "sim": 17.24137931034483
+        }
+      ]
+    },
+    {
+      "device": "dishwasher",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "starts_before_12_pct",
+      "metric_label": "starts before 12:00 (%)",
+      "reference_homes": 8,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 22.727272727272727,
+          "sim": 17.24137931034483
+        },
+        {
+          "threshold_w": 30,
+          "real": 22.727272727272727,
+          "sim": 17.24137931034483
+        }
+      ]
+    },
+    {
+      "device": "dishwasher",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "starts_after_17_pct",
+      "metric_label": "starts after 17:00 (%)",
+      "reference_homes": 13,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 43.39622641509434,
+          "sim": 48.275862068965516
+        },
+        {
+          "threshold_w": 30,
+          "real": 45.614035087719294,
+          "sim": 48.275862068965516
+        }
+      ]
+    },
+    {
+      "device": "dishwasher",
+      "reference": "REFIT",
+      "subset": "small_households",
+      "metric": "starts_after_17_pct",
+      "metric_label": "starts after 17:00 (%)",
+      "reference_homes": 8,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 45.45454545454545,
+          "sim": 48.275862068965516
+        },
+        {
+          "threshold_w": 30,
+          "real": 45.45454545454545,
+          "sim": 48.275862068965516
+        }
+      ]
+    },
+    {
+      "device": "dryer",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "starts_per_day",
+      "metric_label": "starts per device-day",
+      "reference_homes": 5,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 0.7419354838709677,
+          "sim": 0.92
+        },
+        {
+          "threshold_w": 30,
+          "real": 0.7419354838709677,
+          "sim": 0.92
+        }
+      ]
+    },
+    {
+      "device": "dryer",
+      "reference": "REFIT",
+      "subset": "all",
+      "metric": "median_first_start_minute",
+      "metric_label": "median clock time of the first start of a day",
+      "reference_homes": 5,
+      "values": [
+        {
+          "threshold_w": 20,
+          "real": 418.0,
+          "sim": 421.0
+        },
+        {
+          "threshold_w": 30,
+          "real": 418.0,
+          "sim": 421.0
+        }
+      ]
+    },
+    {
+      "device": "light_kitchen",
+      "reference": "UK-DALE",
+      "subset": "all",
+      "metric": "starts_after_17_pct",
+      "metric_label": "starts after 17:00 (%)",
+      "reference_homes": 1,
+      "values": [
+        {
+          "threshold_w": 3,
+          "real": 60.3448275862069,
+          "sim": 54.54545454545454
+        },
+        {
+          "threshold_w": 5,
+          "real": 53.38983050847458,
+          "sim": 54.54545454545454
+        }
+      ]
+    }
+  ]
+}

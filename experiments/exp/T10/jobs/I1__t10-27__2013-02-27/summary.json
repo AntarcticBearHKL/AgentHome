@@ -1,0 +1,28 @@
+{
+  "id": "I1__t10-27__2013-02-27",
+  "exp": "T10",
+  "condition": "I1",
+  "source": "LONDON",
+  "houseId": "t10-27",
+  "date": "2013-02-27",
+  "seed": 20241124,
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 35,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "part_time"
+    }
+  ],
+  "calls": 17,
+  "failedCalls": 0,
+  "tokens": 57186,
+  "allowanceUsd": 0.0032125599999999993,
+  "listCostUsd": 0.0053542500000000005,
+  "seconds": 356
+}

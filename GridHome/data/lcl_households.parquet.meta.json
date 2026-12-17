@@ -1,0 +1,15 @@
+{
+  "output": "lcl_households.parquet",
+  "inputs": {
+    "raw/lcl/Partitioned_LCL_Data.zip": "149a6a9c43c622fd0a14b7d11be055665317d3018d9fb7e1043bd51420bfaea5"
+  },
+  "params": {
+    "source": "LCL",
+    "households": 5566,
+    "groups": {
+      "Std": 4443,
+      "ToU": 1123
+    }
+  },
+  "rows": 5566
+}

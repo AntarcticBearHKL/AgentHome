@@ -1,0 +1,12 @@
+{
+  "output": "casas_dev_households.json",
+  "inputs": {
+    "GridHome/data/casas_homes.csv": "ae62288f8d57bf12fb70be72c650879dd3e9c265d341ef63da006d55a6169366",
+    "GridHome/data/splits/casas_split.csv": "11699827cb0701ca37075f670e27cc14b0ffa2463570007d9d8599b7e6b06228"
+  },
+  "params": {
+    "split": "dev",
+    "households": 17
+  },
+  "rows": 17
+}

@@ -1,0 +1,41 @@
+{
+  "id": "Ours__t1-4__2013-05-27__holiday_public_only",
+  "exp": "T1",
+  "condition": "Ours",
+  "source": "LONDON",
+  "houseId": "t1-4",
+  "date": "2013-05-27",
+  "seed": 20241124,
+  "event": "holiday_public_only",
+  "commit": "788583e4fb37b415c33b71c430ccb7bfc443e113",
+  "valid": false,
+  "reasons": [
+    "event log does not end with day_end at 1440 (last run_paused at 461)",
+    "p1 timeline ends at 461, not 1440",
+    "p2 timeline ends at 461, not 1440",
+    "audit hits: 1"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 26,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "part_time"
+    },
+    {
+      "id": "p2",
+      "age": 39,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 34,
+  "failedCalls": 0,
+  "tokens": 114724,
+  "allowanceUsd": 0.00502084,
+  "listCostUsd": 0.008367959999999999,
+  "seconds": 517
+}

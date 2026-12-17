@@ -1,0 +1,29 @@
+{
+  "id": "A6__ATUS-20240303242338__2024-03-24",
+  "exp": "T11",
+  "condition": "A6",
+  "source": "ATUS",
+  "houseId": "ATUS-20240303242338",
+  "date": "2024-03-24",
+  "seed": 20241124,
+  "pairOf": "T9/Ours__ATUS-20240303242338__2024-03-24",
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20240303242338_1",
+      "age": 69,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "retired"
+    }
+  ],
+  "calls": 47,
+  "failedCalls": 0,
+  "tokens": 159927,
+  "allowanceUsd": 0.00860684,
+  "listCostUsd": 0.014344689999999998,
+  "seconds": 142
+}

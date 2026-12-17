@@ -1,0 +1,37 @@
+{
+  "id": "I1__t10-14__2013-12-15",
+  "exp": "T10",
+  "condition": "I1",
+  "source": "LONDON",
+  "houseId": "t10-14",
+  "date": "2013-12-15",
+  "seed": 20241124,
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": false,
+  "reasons": [
+    "p2 awake for 122 minutes without a wake-up"
+  ],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 72,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "retired"
+    },
+    {
+      "id": "p2",
+      "age": 70,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "retired"
+    }
+  ],
+  "calls": 166,
+  "failedCalls": 0,
+  "tokens": 642391,
+  "allowanceUsd": 0.03856303000000001,
+  "listCostUsd": 0.06427171999999998,
+  "seconds": 4620
+}

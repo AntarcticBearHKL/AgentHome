@@ -1,0 +1,4 @@
+# 10-minute activity strips
+
+- 20240101241692_1: `...............>peOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOe.........err??rrrr>>>>k>dk>rr>kk>>>>dd>OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO`
+- 20240101241692_2: `............>eeekkeece>?>rr>hhxxrrree......pcceekrrrrrrrrkrrrr>rrr>rrrrrrrccOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO`

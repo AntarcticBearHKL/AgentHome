@@ -1,0 +1,10 @@
+{
+  "output": "london_2013.json",
+  "inputs": {
+    "raw/openmeteo/london_2013.json": "61bf82c0a762a490187438af604d009ba4b6a56067cfe7a73fba20d68145d4e9"
+  },
+  "params": {
+    "source": "Open-Meteo historical weather, CC BY 4.0"
+  },
+  "rows": null
+}

@@ -1,0 +1,11 @@
+{
+  "output": "appliance_map.csv",
+  "inputs": {
+    "raw/refit/MetaData_Tables.xlsx": "3d071013b178409e543d558e837ef806f1f2b108f665ab78e015a4411519fccb",
+    "raw/ukdale/ukdale.zip": "1998f4787c58ab0cd105524f4c3e6796ca961f64cafd42c289b87b7a925a26db"
+  },
+  "params": {
+    "source": "REFIT MetaData_Tables.xlsx + UK-DALE labels.dat"
+  },
+  "rows": 79
+}

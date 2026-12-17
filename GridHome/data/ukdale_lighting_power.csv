@@ -1,0 +1,16 @@
+house,channel,label,median_on_w,p90_on_w,samples_on
+UKDALE1,8,kitchen_lights,133.0,219.0,3091519
+UKDALE1,19,livingroom_s_lamp,16.0,18.0,3012973
+UKDALE1,23,kitchen_dt_lamp,41.0,42.0,286848
+UKDALE1,24,bedroom_ds_lamp,23.0,35.0,120273
+UKDALE1,25,lighting_circuit,64.0,163.0,6845536
+UKDALE1,26,livingroom_s_lamp2,8.0,10.0,1982269
+UKDALE1,29,livingroom_lamp_tv,25.0,27.0,1035
+UKDALE1,31,kitchen_lamp2,18.0,19.0,2466610
+UKDALE1,33,utilityrm_lamp,44.0,45.0,33086
+UKDALE1,35,bedroom_d_lamp,26.0,60.0,165703
+UKDALE1,44,childs_table_lamp,14.0,14.0,14458
+UKDALE1,45,childs_ds_lamp,8.0,10.0,529767
+UKDALE1,48,office_lamp1,14.0,14.0,636984
+UKDALE1,49,office_lamp2,11.0,12.0,1412801
+UKDALE1,50,office_lamp3,7.0,7.0,1163210

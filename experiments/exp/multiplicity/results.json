@@ -1,0 +1,640 @@
+{
+ "seed": 20241124,
+ "draws": 2000,
+ "families": {
+  "EX1": {
+   "family": "EX1 holiday",
+   "n": 25,
+   "draws": 2000,
+   "critical_t_simultaneous": 1.8415523952667974,
+   "contrasts": {
+    "daytime H - C": {
+     "mean": 2.2456539700000007,
+     "se": 0.5147806928744258,
+     "ci95": [
+      1.2540171865833334,
+      3.1434805124166667
+     ],
+     "ci95_simultaneous": [
+      1.297658352,
+      3.1936495880000013
+     ],
+     "expected_sign": 1,
+     "p_one_sided": 0.0,
+     "n_negative": 4,
+     "n_positive": 21
+    }
+   }
+  },
+  "EX5": {
+   "family": "EX5 price with feedback",
+   "n": 24,
+   "draws": 2000,
+   "critical_t_simultaneous": 2.2714633305209335,
+   "contrasts": {
+    "M1 E - N (money tight)": {
+     "mean": -0.4425392430555557,
+     "se": 0.11108497876898833,
+     "ci95": [
+      -0.6613752993055557,
+      -0.24248211250000054
+     ],
+     "ci95_simultaneous": [
+      -0.6948646989010091,
+      -0.1902137872101023
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 19,
+     "n_positive": 5
+    },
+    "M2 E - N (feedback only)": {
+     "mean": -1.151649513888889,
+     "se": 0.24239423137638264,
+     "ci95": [
+      -1.6323843348958338,
+      -0.6790337111111118
+     ],
+     "ci95_simultaneous": [
+      -1.7022391219901487,
+      -0.601059905787629
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 21,
+     "n_positive": 3
+    },
+    "M2 - M1": {
+     "mean": -0.7091102708333334,
+     "se": 0.2822580869405722,
+     "ci95": [
+      -1.2767528887152777,
+      -0.15179074288194458
+     ],
+     "ci95_simultaneous": [
+      -1.350249165061833,
+      -0.0679713766048341
+     ],
+     "expected_sign": 0,
+     "p_one_sided": null,
+     "n_negative": 16,
+     "n_positive": 8
+    }
+   }
+  },
+  "EX6": {
+   "family": "EX6 messages vs ordinary day",
+   "n": 47,
+   "draws": 2000,
+   "critical_t_simultaneous": 2.443459533848829,
+   "contrasts": {
+    "standard - ordinary": {
+     "mean": -0.3263617996453904,
+     "se": 0.35993081697083473,
+     "ci95": [
+      -1.1098271533244688,
+      0.3175794289007081
+     ],
+     "ci95_simultaneous": [
+      -1.2058381858987743,
+      0.5531145866079936
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.178,
+     "n_negative": 27,
+     "n_positive": 19
+    },
+    "placebo - ordinary": {
+     "mean": 0.22190372340425532,
+     "se": 0.2858220851402965,
+     "ci95": [
+      -0.3056165072695036,
+      0.8256258182180848
+     ],
+     "ci95_simultaneous": [
+      -0.4764909755163539,
+      0.9202984223248646
+     ],
+     "expected_sign": 0,
+     "p_one_sided": null,
+     "n_negative": 23,
+     "n_positive": 24
+    },
+    "stronger - ordinary": {
+     "mean": -0.8283867411347522,
+     "se": 0.2500136899121627,
+     "ci95": [
+      -1.2939021699911357,
+      -0.3425039939273066
+     ],
+     "ci95_simultaneous": [
+      -1.439285075343351,
+      -0.21748840692615345
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.002,
+     "n_negative": 35,
+     "n_positive": 12
+    }
+   }
+  },
+  "EX6 between": {
+   "family": "EX6 between messages",
+   "n": 47,
+   "draws": 2000,
+   "critical_t_simultaneous": 2.312421523658155,
+   "contrasts": {
+    "stronger - placebo": {
+     "mean": -1.050290464539007,
+     "se": 0.4180044412007937,
+     "ci95": [
+      -1.9197743527482276,
+      -0.28352590008865247
+     ],
+     "ci95_simultaneous": [
+      -2.016892931356422,
+      -0.08368799772159186
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0035,
+     "n_negative": 28,
+     "n_positive": 19
+    },
+    "standard - placebo": {
+     "mean": -0.5482655230496457,
+     "se": 0.44935003701573445,
+     "ci95": [
+      -1.490325911968086,
+      0.2786350844414894
+     ],
+     "ci95_simultaneous": [
+      -1.587352220301419,
+      0.49082117420212745
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.1035,
+     "n_negative": 23,
+     "n_positive": 24
+    },
+    "stronger - standard": {
+     "mean": -0.5020249414893616,
+     "se": 0.4035361892110297,
+     "ci95": [
+      -1.24920539893617,
+      0.2868145395390073
+     ],
+     "ci95_simultaneous": [
+      -1.4351707109959364,
+      0.4311208280172132
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.1105,
+     "n_negative": 29,
+     "n_positive": 18
+    }
+   }
+  },
+  "EX7": {
+   "family": "EX7 instruments vs control",
+   "n": 24,
+   "draws": 2000,
+   "critical_t_simultaneous": 2.1429184316941785,
+   "contrasts": {
+    "appeal - control": {
+     "mean": -0.6614939861111114,
+     "se": 0.3069981499366834,
+     "ci95": [
+      -1.3265485972222226,
+      -0.12465861857638919
+     ],
+     "ci95_simultaneous": [
+      -1.3193659801064432,
+      -0.0036219921157796264
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0045,
+     "n_negative": 16,
+     "n_positive": 8
+    },
+    "high price - control": {
+     "mean": -1.50124582638889,
+     "se": 0.2763625577233806,
+     "ci95": [
+      -2.0488776866319456,
+      -1.02267650138889
+     ],
+     "ci95_simultaneous": [
+      -2.0934682451644684,
+      -0.9090234076133114
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 23,
+     "n_positive": 1
+    },
+    "reward - control": {
+     "mean": -1.4080462569444452,
+     "se": 0.24268565373410395,
+     "ci95": [
+      -1.9087893526041675,
+      -0.9967957883680562
+     ],
+     "ci95_simultaneous": [
+      -1.9281018174390077,
+      -0.8879906964498827
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 24,
+     "n_positive": 0
+    }
+   }
+  },
+  "EX7 between": {
+   "family": "EX7 between instruments",
+   "n": 24,
+   "draws": 2000,
+   "critical_t_simultaneous": 2.213404215751876,
+   "contrasts": {
+    "high price - appeal": {
+     "mean": -0.8397518402777782,
+     "se": 0.23113755397866254,
+     "ci95": [
+      -1.342014427083334,
+      -0.4593912413194448
+     ],
+     "ci95_simultaneous": [
+      -1.3513526766727266,
+      -0.3281510038828297
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 22,
+     "n_positive": 1
+    },
+    "reward - appeal": {
+     "mean": -0.7465522708333339,
+     "se": 0.24415948281515115,
+     "ci95": [
+      -1.2703003621527786,
+      -0.3382859486111113
+     ],
+     "ci95_simultaneous": [
+      -1.2869758994121872,
+      -0.20612864225448058
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 20,
+     "n_positive": 3
+    },
+    "high price - reward": {
+     "mean": -0.09319956944444456,
+     "se": 0.08317140924941101,
+     "ci95": [
+      -0.2591207376736113,
+      0.050532409027777656
+     ],
+     "ci95_simultaneous": [
+      -0.2772915173071155,
+      0.09089237841822635
+     ],
+     "expected_sign": 0,
+     "p_one_sided": null,
+     "n_negative": 12,
+     "n_positive": 12
+    }
+   }
+  },
+  "EX12 GF/EM": {
+   "family": "EX12 name only (Good Friday, Easter Monday)",
+   "n": 10,
+   "draws": 2000,
+   "critical_t_simultaneous": 1.8446021514290902,
+   "contrasts": {
+    "daytime kWh name - none": {
+     "mean": 3.396196266666667,
+     "se": 0.7670539645837146,
+     "ci95": [
+      2.0743013779166675,
+      4.95579716
+     ],
+     "ci95_simultaneous": [
+      1.9812868733333342,
+      4.81110566
+     ],
+     "expected_sign": 1,
+     "p_one_sided": 0.0,
+     "n_negative": 0,
+     "n_positive": 10
+    }
+   }
+  },
+  "EX12 full": {
+   "family": "EX12 full - public",
+   "n": 24,
+   "draws": 2000,
+   "critical_t_simultaneous": 1.8734996762316862,
+   "contrasts": {
+    "daytime kWh full - public": {
+     "mean": -0.0008817638888890164,
+     "se": 0.4255547491344359,
+     "ci95": [
+      -0.7622182503472223,
+      0.8283961875
+     ],
+     "ci95_simultaneous": [
+      -0.7981584486111112,
+      0.7963949208333331
+     ],
+     "expected_sign": 0,
+     "p_one_sided": null,
+     "n_negative": 11,
+     "n_positive": 13
+    }
+   }
+  },
+  "EX4": {
+   "family": "EX4 ash cloud",
+   "n": 24,
+   "draws": 2000,
+   "critical_t_simultaneous": 2.3200564778055077,
+   "contrasts": {
+    "work trips A - S": {
+     "mean": 527.5416666666666,
+     "se": 23.658039290432182,
+     "ci95": [
+      477.0395833333333,
+      559.5833333333334
+     ],
+     "ci95_simultaneous": [
+      472.65367935872223,
+      582.429653974611
+     ],
+     "expected_sign": 1,
+     "p_one_sided": 0.0,
+     "n_negative": 0,
+     "n_positive": 23
+    },
+    "work at home A - S": {
+     "mean": -359.4166666666667,
+     "se": 22.447274508283662,
+     "ci95": [
+      -400.12708333333336,
+      -313.328125
+     ],
+     "ci95_simultaneous": [
+      -411.49561129868863,
+      -307.33772203464474
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 24,
+     "n_positive": 0
+    },
+    "other outings A - O": {
+     "mean": -246.8159722222222,
+     "se": 26.687868034004698,
+     "ci95": [
+      -296.9574652777778,
+      -196.43289930555554
+     ],
+     "ci95_simultaneous": [
+      -308.73333333333335,
+      -184.89861111111105
+     ],
+     "expected_sign": -1,
+     "p_one_sided": 0.0,
+     "n_negative": 23,
+     "n_positive": 0
+    }
+   }
+  },
+  "EX2": {
+   "family": "EX2 employed time at home",
+   "n": 19,
+   "draws": 2000,
+   "critical_t_simultaneous": 1.901459519576817,
+   "contrasts": {
+    "home minutes S - O (employed)": {
+     "mean": 167.89473684210526,
+     "se": 56.203363759442986,
+     "ci95": [
+      69.98684210526316,
+      284.22368421052624
+     ],
+     "ci95_simultaneous": [
+      61.02631578947371,
+      274.7631578947368
+     ],
+     "expected_sign": 1,
+     "p_one_sided": 0.001,
+     "n_negative": 2,
+     "n_positive": 12
+    }
+   }
+  }
+ },
+ "main_comparisons": {
+  "k": 11,
+  "alpha_each": 0.004545454545454546,
+  "rows": [
+   {
+    "family": "EX1",
+    "contrast": "daytime H - C",
+    "mean": 2.2456539700000007,
+    "ci95": [
+     1.2540171865833334,
+     3.1434805124166667
+    ],
+    "ci_bonferroni": [
+     0.6986716899318179,
+     3.5003661736666665
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX2",
+    "contrast": "home minutes S - O (employed)",
+    "mean": 167.89473684210526,
+    "ci95": [
+     69.98684210526316,
+     284.22368421052624
+    ],
+    "ci_bonferroni": [
+     24.470095693779914,
+     333.2165071770331
+    ],
+    "p_one_sided": 0.001,
+    "p_bonferroni": 0.011,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX4",
+    "contrast": "work trips A - S",
+    "mean": 527.5416666666666,
+    "ci95": [
+     477.0395833333333,
+     559.5833333333334
+    ],
+    "ci_bonferroni": [
+     435.95729166666666,
+     566.8724431818181
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX4",
+    "contrast": "work at home A - S",
+    "mean": -359.4166666666667,
+    "ci95": [
+     -400.12708333333336,
+     -313.328125
+    ],
+    "ci_bonferroni": [
+     -411.50625,
+     -291.22405303030365
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX4",
+    "contrast": "other outings A - O",
+    "mean": -246.8159722222222,
+    "ci95": [
+     -296.9574652777778,
+     -196.43289930555554
+    ],
+    "ci_bonferroni": [
+     -319.55713383838383,
+     -171.73829703282829
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX5",
+    "contrast": "M1 E - N (money tight)",
+    "mean": -0.4425392430555557,
+    "ci95": [
+     -0.6613752993055557,
+     -0.24248211250000054
+    ],
+    "ci_bonferroni": [
+     -0.7697841340119953,
+     -0.14527453066603588
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX6",
+    "contrast": "stronger - ordinary",
+    "mean": -0.8283867411347522,
+    "ci95": [
+     -1.2939021699911357,
+     -0.3425039939273066
+    ],
+    "ci_bonferroni": [
+     -1.5367253995164414,
+     -0.08008949028852523
+    ],
+    "p_one_sided": 0.002,
+    "p_bonferroni": 0.022,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX7",
+    "contrast": "appeal - control",
+    "mean": -0.6614939861111114,
+    "ci95": [
+     -1.3265485972222226,
+     -0.12465861857638919
+    ],
+    "ci_bonferroni": [
+     -1.690543430303031,
+     0.08707820576073251
+    ],
+    "p_one_sided": 0.0045,
+    "p_bonferroni": 0.049499999999999995,
+    "excludes_zero_after_adjustment": false
+   },
+   {
+    "family": "EX7",
+    "contrast": "high price - control",
+    "mean": -1.50124582638889,
+    "ci95": [
+     -2.0488776866319456,
+     -1.02267650138889
+    ],
+    "ci_bonferroni": [
+     -2.464415503156567,
+     -0.8768714135416681
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX7",
+    "contrast": "reward - control",
+    "mean": -1.4080462569444452,
+    "ci95": [
+     -1.9087893526041675,
+     -0.9967957883680562
+    ],
+    "ci_bonferroni": [
+     -2.2826486826862387,
+     -0.8359954200599763
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   },
+   {
+    "family": "EX12 GF/EM",
+    "contrast": "daytime kWh name - none",
+    "mean": 3.396196266666667,
+    "ci95": [
+     2.0743013779166675,
+     4.95579716
+    ],
+    "ci_bonferroni": [
+     1.5925101517045457,
+     5.728076640643937
+    ],
+    "p_one_sided": 0.0,
+    "p_bonferroni": 0,
+    "excludes_zero_after_adjustment": true
+   }
+  ]
+ },
+ "sign_tests": {
+  "EX1 activities, all": {
+   "agree": 9,
+   "n": 10,
+   "p_one_sided": 0.0107421875,
+   "p_bonferroni": 0.1181640625
+  },
+  "EX1 activities, employed": {
+   "agree": 12,
+   "n": 13,
+   "p_one_sided": 0.001708984375,
+   "p_bonferroni": 0.018798828125
+  },
+  "EX2 activities": {
+   "agree": 9,
+   "n": 11,
+   "p_one_sided": 0.03271484375,
+   "p_bonferroni": 0.35986328125
+  }
+ }
+}

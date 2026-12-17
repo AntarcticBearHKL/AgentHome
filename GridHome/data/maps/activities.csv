@@ -1,0 +1,17 @@
+code,name
+A01,sleep
+A02,personal_care
+A03,eat
+A04,cook
+A05,kitchen_cleanup
+A06,laundry
+A07,cleaning
+A08,exercise_or_hobby
+A09,watch_tv
+A10,screen_leisure
+A11,read_or_rest
+A12,socialise_at_home
+A13,childcare
+A14,work_or_study_at_home
+A15,out
+A16,other

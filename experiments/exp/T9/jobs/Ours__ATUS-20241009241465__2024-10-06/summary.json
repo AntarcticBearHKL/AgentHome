@@ -1,0 +1,28 @@
+{
+  "id": "Ours__ATUS-20241009241465__2024-10-06",
+  "exp": "T9",
+  "condition": "Ours",
+  "source": "ATUS",
+  "houseId": "ATUS-20241009241465",
+  "date": "2024-10-06",
+  "seed": 20241124,
+  "commit": "778bd7e98357f341bacc22a2484c127fe07aa4c7",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20241009241465_1",
+      "age": 80,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "part_time"
+    }
+  ],
+  "calls": 74,
+  "failedCalls": 0,
+  "tokens": 258601,
+  "allowanceUsd": 0.015225600000000004,
+  "listCostUsd": 0.02537593000000001,
+  "seconds": 309
+}

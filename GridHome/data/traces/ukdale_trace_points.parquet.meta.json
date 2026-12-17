@@ -1,0 +1,10 @@
+{
+  "output": "ukdale_trace_points.parquet",
+  "inputs": {
+    "raw/ukdale/ukdale.zip": "1998f4787c58ab0cd105524f4c3e6796ca961f64cafd42c289b87b7a925a26db"
+  },
+  "params": {
+    "max_traces_per_channel": null
+  },
+  "rows": 9540352
+}

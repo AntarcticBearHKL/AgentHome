@@ -1,0 +1,50 @@
+{
+  "id": "A6__ATUS-20241008241213__2024-10-25",
+  "exp": "T11",
+  "condition": "A6",
+  "source": "ATUS",
+  "houseId": "ATUS-20241008241213",
+  "date": "2024-10-25",
+  "seed": 20241124,
+  "pairOf": "T9/Ours__ATUS-20241008241213__2024-10-25",
+  "commit": "19996a53b032854a7364a17b30ac5ac73bfbff55",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20241008241213_1",
+      "age": 46,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "not_working"
+    },
+    {
+      "id": "20241008241213_2",
+      "age": 45,
+      "sex": "male",
+      "role": "spouse",
+      "employment": "not_working"
+    },
+    {
+      "id": "20241008241213_3",
+      "age": 5,
+      "sex": "male",
+      "role": "child",
+      "employment": "student"
+    },
+    {
+      "id": "20241008241213_4",
+      "age": 4,
+      "sex": "female",
+      "role": "child",
+      "employment": "student"
+    }
+  ],
+  "calls": 189,
+  "failedCalls": 0,
+  "tokens": 754201,
+  "allowanceUsd": 0.050112370000000024,
+  "listCostUsd": 0.08352064999999996,
+  "seconds": 860
+}

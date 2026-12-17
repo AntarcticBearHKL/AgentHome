@@ -1,0 +1,9 @@
+{
+  "output": "g1_activity_devices.csv",
+  "inputs": {},
+  "params": {
+    "rules": 13,
+    "source": "D-60"
+  },
+  "rows": 13
+}

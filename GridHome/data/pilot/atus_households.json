@@ -1,0 +1,312 @@
+[
+  {
+    "houseId": "ATUS-20240101240107",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 2,
+    "people": [
+      {
+        "id": "20240101240107_1",
+        "name": "Member1",
+        "age": 23,
+        "sex": "female",
+        "role": "respondent",
+        "employment": "student",
+        "usualHours": 41.0,
+        "workplace": "home"
+      },
+      {
+        "id": "20240101240107_2",
+        "name": "Member2",
+        "age": 23,
+        "sex": "male",
+        "role": "spouse",
+        "employment": "not_working",
+        "usualHours": 41.0,
+        "workplace": "home"
+      }
+    ],
+    "region": 1,
+    "diaryDay": 1
+  },
+  {
+    "houseId": "ATUS-20240101240295",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 3,
+    "people": [
+      {
+        "id": "20240101240295_1",
+        "name": "Member1",
+        "age": 24,
+        "sex": "male",
+        "role": "respondent",
+        "employment": "full_time",
+        "usualHours": 40.0,
+        "workplace": "mixed"
+      },
+      {
+        "id": "20240101240295_2",
+        "name": "Member2",
+        "age": 28,
+        "sex": "male",
+        "role": "other",
+        "employment": "not_working",
+        "usualHours": 40.0,
+        "workplace": "mixed"
+      },
+      {
+        "id": "20240101240295_3",
+        "name": "Member3",
+        "age": 24,
+        "sex": "female",
+        "role": "child",
+        "employment": "student",
+        "usualHours": 40.0,
+        "workplace": "mixed"
+      }
+    ],
+    "region": 4,
+    "diaryDay": 2
+  },
+  {
+    "houseId": "ATUS-20240101240541",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 3,
+    "people": [
+      {
+        "id": "20240101240541_1",
+        "name": "Member1",
+        "age": 25,
+        "sex": "male",
+        "role": "respondent",
+        "employment": "full_time",
+        "usualHours": 45.0,
+        "workplace": "mixed"
+      },
+      {
+        "id": "20240101240541_2",
+        "name": "Member2",
+        "age": 55,
+        "sex": "female",
+        "role": "other",
+        "employment": "not_working",
+        "usualHours": 45.0,
+        "workplace": "mixed"
+      },
+      {
+        "id": "20240101240541_3",
+        "name": "Member3",
+        "age": 21,
+        "sex": "female",
+        "role": "other",
+        "employment": "not_working",
+        "usualHours": 45.0,
+        "workplace": "mixed"
+      }
+    ],
+    "region": 1,
+    "diaryDay": 3
+  },
+  {
+    "houseId": "ATUS-20240101240573",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 2,
+    "people": [
+      {
+        "id": "20240101240573_1",
+        "name": "Member1",
+        "age": 60,
+        "sex": "male",
+        "role": "respondent",
+        "employment": "not_working",
+        "usualHours": -1.0,
+        "workplace": "home"
+      },
+      {
+        "id": "20240101240573_2",
+        "name": "Member2",
+        "age": 60,
+        "sex": "female",
+        "role": "spouse",
+        "employment": "not_working",
+        "usualHours": -1.0,
+        "workplace": "home"
+      }
+    ],
+    "region": 2,
+    "diaryDay": 1
+  },
+  {
+    "houseId": "ATUS-20240101240660",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 2,
+    "people": [
+      {
+        "id": "20240101240660_1",
+        "name": "Member1",
+        "age": 85,
+        "sex": "male",
+        "role": "respondent",
+        "employment": "retired",
+        "usualHours": -1.0,
+        "workplace": "home"
+      },
+      {
+        "id": "20240101240660_2",
+        "name": "Member2",
+        "age": 78,
+        "sex": "female",
+        "role": "spouse",
+        "employment": "not_working",
+        "usualHours": -1.0,
+        "workplace": "home"
+      }
+    ],
+    "region": 1,
+    "diaryDay": 1
+  },
+  {
+    "houseId": "ATUS-20240101240724",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 1,
+    "people": [
+      {
+        "id": "20240101240724_1",
+        "name": "Member1",
+        "age": 47,
+        "sex": "male",
+        "role": "respondent",
+        "employment": "full_time",
+        "usualHours": 40.0,
+        "workplace": "mixed"
+      }
+    ],
+    "region": 3,
+    "diaryDay": 7
+  },
+  {
+    "houseId": "ATUS-20240101240750",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 2,
+    "people": [
+      {
+        "id": "20240101240750_1",
+        "name": "Member1",
+        "age": 50,
+        "sex": "female",
+        "role": "respondent",
+        "employment": "full_time",
+        "usualHours": 48.0,
+        "workplace": "mixed"
+      },
+      {
+        "id": "20240101240750_2",
+        "name": "Member2",
+        "age": 51,
+        "sex": "male",
+        "role": "spouse",
+        "employment": "not_working",
+        "usualHours": 48.0,
+        "workplace": "mixed"
+      }
+    ],
+    "region": 2,
+    "diaryDay": 3
+  },
+  {
+    "houseId": "ATUS-20240101240865",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 1,
+    "people": [
+      {
+        "id": "20240101240865_1",
+        "name": "Member1",
+        "age": 61,
+        "sex": "male",
+        "role": "respondent",
+        "employment": "full_time",
+        "usualHours": 40.0,
+        "workplace": "mixed"
+      }
+    ],
+    "region": 3,
+    "diaryDay": 1
+  },
+  {
+    "houseId": "ATUS-20240101240875",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 2,
+    "people": [
+      {
+        "id": "20240101240875_1",
+        "name": "Member1",
+        "age": 45,
+        "sex": "female",
+        "role": "respondent",
+        "employment": "full_time",
+        "usualHours": 35.0,
+        "workplace": "mixed"
+      },
+      {
+        "id": "20240101240875_2",
+        "name": "Member2",
+        "age": 17,
+        "sex": "male",
+        "role": "child",
+        "employment": "student",
+        "usualHours": 35.0,
+        "workplace": "mixed"
+      }
+    ],
+    "region": 3,
+    "diaryDay": 7
+  },
+  {
+    "houseId": "ATUS-20240101240880",
+    "source": "ATUS",
+    "date": "2024-03-11",
+    "seed": 20241124,
+    "occupancy": 2,
+    "people": [
+      {
+        "id": "20240101240880_1",
+        "name": "Member1",
+        "age": 78,
+        "sex": "male",
+        "role": "respondent",
+        "employment": "retired",
+        "usualHours": -1.0,
+        "workplace": "home"
+      },
+      {
+        "id": "20240101240880_2",
+        "name": "Member2",
+        "age": 74,
+        "sex": "female",
+        "role": "spouse",
+        "employment": "not_working",
+        "usualHours": -1.0,
+        "workplace": "home"
+      }
+    ],
+    "region": 2,
+    "diaryDay": 4
+  }
+]

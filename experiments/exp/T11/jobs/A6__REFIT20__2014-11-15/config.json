@@ -1,0 +1,449 @@
+{
+  "houseId": "REFIT20",
+  "date": "2014-11-15",
+  "timezone": "Europe/London",
+  "country": "UK",
+  "seed": 20241124,
+  "startMinute": 0,
+  "rooms": [
+    {
+      "id": "hall",
+      "name": "hall",
+      "x": 0,
+      "y": 0,
+      "w": 4,
+      "h": 3
+    },
+    {
+      "id": "living",
+      "name": "living room",
+      "x": 4,
+      "y": 0,
+      "w": 6,
+      "h": 5
+    },
+    {
+      "id": "kitchen",
+      "name": "kitchen",
+      "x": 0,
+      "y": 3,
+      "w": 4,
+      "h": 5
+    },
+    {
+      "id": "bathroom",
+      "name": "bathroom",
+      "x": 4,
+      "y": 5,
+      "w": 3,
+      "h": 3
+    },
+    {
+      "id": "bedroom1",
+      "name": "bedroom 1",
+      "x": 0,
+      "y": 8,
+      "w": 5,
+      "h": 5
+    },
+    {
+      "id": "bedroom2",
+      "name": "bedroom 2",
+      "x": 5,
+      "y": 8,
+      "w": 5,
+      "h": 5
+    }
+  ],
+  "doors": [
+    {
+      "a": "hall",
+      "b": "living",
+      "x": 4,
+      "y": 1
+    },
+    {
+      "a": "hall",
+      "b": "kitchen",
+      "x": 2,
+      "y": 3
+    },
+    {
+      "a": "kitchen",
+      "b": "bathroom",
+      "x": 4,
+      "y": 6
+    },
+    {
+      "a": "living",
+      "b": "bathroom",
+      "x": 5,
+      "y": 5
+    },
+    {
+      "a": "kitchen",
+      "b": "bedroom1",
+      "x": 2,
+      "y": 8
+    },
+    {
+      "a": "bedroom1",
+      "b": "bedroom2",
+      "x": 5,
+      "y": 10
+    }
+  ],
+  "objects": [
+    {
+      "id": "fridge",
+      "type": "fridge",
+      "roomId": "kitchen",
+      "x": 0,
+      "y": 3,
+      "w": 1,
+      "h": 2,
+      "state": {
+        "open": false
+      }
+    },
+    {
+      "id": "hob",
+      "type": "hob",
+      "roomId": "kitchen",
+      "x": 1,
+      "y": 3,
+      "w": 2,
+      "h": 1,
+      "state": {
+        "on": false,
+        "level": "off"
+      }
+    },
+    {
+      "id": "oven",
+      "type": "oven",
+      "roomId": "kitchen",
+      "x": 0,
+      "y": 6,
+      "w": 2,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "kettle",
+      "type": "kettle",
+      "roomId": "kitchen",
+      "x": 3,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "sink",
+      "type": "sink",
+      "roomId": "kitchen",
+      "x": 3,
+      "y": 3,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "dishwasher",
+      "type": "dishwasher",
+      "roomId": "kitchen",
+      "x": 1,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "running": false
+      }
+    },
+    {
+      "id": "washer",
+      "type": "washer",
+      "roomId": "kitchen",
+      "x": 2,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "running": false
+      }
+    },
+    {
+      "id": "dryer",
+      "type": "dryer",
+      "roomId": "kitchen",
+      "x": 3,
+      "y": 5,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "board",
+      "type": "board",
+      "roomId": "kitchen",
+      "x": 0,
+      "y": 5,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "sofa",
+      "type": "sofa",
+      "roomId": "living",
+      "x": 4,
+      "y": 0,
+      "w": 3,
+      "h": 2,
+      "state": {}
+    },
+    {
+      "id": "tv",
+      "type": "tv",
+      "roomId": "living",
+      "x": 7,
+      "y": 0,
+      "w": 2,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "table",
+      "type": "table",
+      "roomId": "living",
+      "x": 6,
+      "y": 2,
+      "w": 2,
+      "h": 2,
+      "state": {}
+    },
+    {
+      "id": "chair1",
+      "type": "chair",
+      "roomId": "living",
+      "x": 6,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "light_living",
+      "type": "light",
+      "roomId": "living",
+      "x": 9,
+      "y": 4,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "light_kitchen",
+      "type": "light",
+      "roomId": "kitchen",
+      "x": 3,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "light_hall",
+      "type": "light",
+      "roomId": "hall",
+      "x": 3,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "light_bath",
+      "type": "light",
+      "roomId": "bathroom",
+      "x": 6,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "light_bed1",
+      "type": "light",
+      "roomId": "bedroom1",
+      "x": 0,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "light_bed2",
+      "type": "light",
+      "roomId": "bedroom2",
+      "x": 9,
+      "y": 12,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "toilet",
+      "type": "toilet",
+      "roomId": "bathroom",
+      "x": 4,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "shower",
+      "type": "shower",
+      "roomId": "bathroom",
+      "x": 5,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "hair_dryer",
+      "type": "hair_dryer",
+      "roomId": "bathroom",
+      "x": 6,
+      "y": 5,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "bed1",
+      "type": "bed",
+      "roomId": "bedroom1",
+      "x": 0,
+      "y": 8,
+      "w": 2,
+      "h": 3,
+      "state": {}
+    },
+    {
+      "id": "bed2",
+      "type": "bed",
+      "roomId": "bedroom2",
+      "x": 5,
+      "y": 8,
+      "w": 2,
+      "h": 3,
+      "state": {}
+    },
+    {
+      "id": "front_door",
+      "type": "front_door",
+      "roomId": "hall",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "monitor",
+      "type": "monitor",
+      "roomId": "kitchen",
+      "x": 2,
+      "y": 7,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    },
+    {
+      "id": "computer",
+      "type": "computer",
+      "roomId": "living",
+      "x": 9,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "state": {
+        "on": false
+      }
+    },
+    {
+      "id": "microwave",
+      "type": "microwave",
+      "roomId": "kitchen",
+      "x": 1,
+      "y": 5,
+      "w": 1,
+      "h": 1,
+      "state": {}
+    }
+  ],
+  "people": [
+    {
+      "id": "p1",
+      "name": "Angela",
+      "age": 32,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time",
+      "usualHours": 37,
+      "workplace": "away"
+    },
+    {
+      "id": "p2",
+      "name": "Tracy",
+      "age": 45,
+      "sex": "female",
+      "role": "spouse",
+      "employment": "full_time",
+      "usualHours": 37,
+      "workplace": "away"
+    }
+  ],
+  "stocks": {
+    "dishesClean": 12,
+    "dishesDirty": 0,
+    "clothesClean": 10,
+    "clothesDirty": 0,
+    "ingredients": 8,
+    "ready": 6,
+    "meals": 0,
+    "dishwasherLoad": 0,
+    "washerLoad": 0
+  },
+  "positions": {
+    "p1": "bedroom1",
+    "p2": "bedroom1",
+    "p3": "bedroom2"
+  },
+  "bedrooms": {
+    "p1": "bedroom1",
+    "p2": "bedroom1"
+  }
+}

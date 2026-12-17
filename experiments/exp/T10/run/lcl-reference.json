@@ -1,0 +1,210 @@
+{
+  "provenance": {
+    "source_commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+    "original_job_list_sha256": "41b41bc40d08f164d4849f6ae72b414d3926c7eb9b1224013cdbd43bde81a784",
+    "tariff_events_sha256": "3a71d38f6ccece32301ee64eeb049223bd0bd6b2848f688af7b08408a9840d90",
+    "patched_prices_source_sha256": "f631229663056ba62c1eb5d21a20b30d65834e7432fe30b958e7be32578c0ea0",
+    "original_normal_day_pairings_preserved": true
+  },
+  "verified_simulator_runs": 0,
+  "reference_only": true,
+  "validation_issues": {},
+  "primary": {
+    "simulator_event_normal_pairs_planned": 80,
+    "simulator": {
+      "I1": {
+        "n": 0
+      },
+      "I2": {
+        "n": 0
+      },
+      "I3": {
+        "n": 0
+      }
+    },
+    "same_household_prompt_contrasts": {
+      "I1_minus_I2": {
+        "n": 0
+      },
+      "I3_minus_I2": {
+        "n": 0
+      },
+      "I3_minus_I1": {
+        "n": 0
+      }
+    },
+    "lcl_event_normal_pairs_available": 6155,
+    "lcl": {
+      "n": 79,
+      "mean_kwh": -0.10678989491817513,
+      "ci95_kwh": [
+        -0.22160378227936398,
+        -0.009330769468937846
+      ]
+    }
+  },
+  "sensitivity_observed_portion_of_all_windows": {
+    "simulator_event_normal_pairs_planned": 96,
+    "simulator": {
+      "I1": {
+        "n": 0
+      },
+      "I2": {
+        "n": 0
+      },
+      "I3": {
+        "n": 0
+      }
+    },
+    "same_household_prompt_contrasts": {
+      "I1_minus_I2": {
+        "n": 0
+      },
+      "I3_minus_I2": {
+        "n": 0
+      },
+      "I3_minus_I1": {
+        "n": 0
+      }
+    },
+    "lcl_event_normal_pairs_available": 7377,
+    "lcl": {
+      "n": 79,
+      "mean_kwh": -0.0941118988989465,
+      "ci95_kwh": [
+        -0.1967613206687702,
+        -0.004712751112608903
+      ]
+    }
+  },
+  "early_events_clipped_in_sensitivity": [
+    {
+      "houseId": "t10-1",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-4",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-6",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-10",
+      "event": "2013-09-16",
+      "normal": "2013-09-09",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-13",
+      "event": "2013-02-17",
+      "normal": "2013-02-10",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-15",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-18",
+      "event": "2013-09-29",
+      "normal": "2013-09-22",
+      "start_slot": 26,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-28",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-32",
+      "event": "2013-09-29",
+      "normal": "2013-09-22",
+      "start_slot": 26,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-38",
+      "event": "2013-02-17",
+      "normal": "2013-02-10",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-40",
+      "event": "2013-06-07",
+      "normal": "2013-05-31",
+      "start_slot": 26,
+      "end_slot": 48,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-40",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-41",
+      "event": "2013-04-11",
+      "normal": "2013-04-04",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-42",
+      "event": "2013-09-04",
+      "normal": "2013-08-28",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-44",
+      "event": "2013-10-31",
+      "normal": "2013-10-24",
+      "start_slot": 0,
+      "end_slot": 2,
+      "full_window": false
+    },
+    {
+      "houseId": "t10-45",
+      "event": "2013-02-17",
+      "normal": "2013-02-10",
+      "start_slot": 38,
+      "end_slot": 48,
+      "full_window": false
+    }
+  ]
+}

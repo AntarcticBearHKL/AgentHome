@@ -1,0 +1,7 @@
+{
+  "source_commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "original_job_list_sha256": "41b41bc40d08f164d4849f6ae72b414d3926c7eb9b1224013cdbd43bde81a784",
+  "tariff_events_sha256": "3a71d38f6ccece32301ee64eeb049223bd0bd6b2848f688af7b08408a9840d90",
+  "patched_prices_source_sha256": "f631229663056ba62c1eb5d21a20b30d65834e7432fe30b958e7be32578c0ea0",
+  "original_normal_day_pairings_preserved": true
+}

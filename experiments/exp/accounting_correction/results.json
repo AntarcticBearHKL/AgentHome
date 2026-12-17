@@ -1,0 +1,873 @@
+{
+ "ownership": {
+  "hob": 0.4,
+  "oven": 0.7,
+  "kettle": 0.97,
+  "washer": 0.97,
+  "dryer": 0.58,
+  "dishwasher": 0.41
+ },
+ "sensitivity": {
+  "hob=0.30": {
+   "hob": 0.3
+  },
+  "hob=0.55": {
+   "hob": 0.55
+  },
+  "dryer=0.62": {
+   "dryer": 0.62
+  }
+ },
+ "effects": {
+  "EX1 holiday daytime": {
+   "n": 25,
+   "raw": 2.2456539700000007,
+   "corrected": 1.3701842866333336,
+   "corrected_ci95": [
+    0.6822930629166665,
+    2.0527214085
+   ],
+   "share_lower_raw": 0.16,
+   "devices": [
+    "bed1",
+    "bed2",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX5 display + money (M1)": {
+   "n": 24,
+   "raw": -0.4425392430555557,
+   "corrected": -0.1997302322222223,
+   "corrected_ci95": [
+    -0.3718089927083335,
+    -0.04669751006944454
+   ],
+   "share_lower_raw": 0.7916666666666666,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX5 display only (M2)": {
+   "n": 24,
+   "raw": -1.1516495138888891,
+   "corrected": -0.5961679428472224,
+   "corrected_ci95": [
+    -0.9755677940972223,
+    -0.26919754392361145
+   ],
+   "share_lower_raw": 0.875,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX5 M2 - M1": {
+   "n": 24,
+   "raw": -0.7091102708333334,
+   "corrected": -0.39643771062500005,
+   "corrected_ci95": [
+    -0.8051105461805557,
+    -0.00935448576388897
+   ],
+   "share_lower_raw": 0.6666666666666666,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX6 standard (I1)": {
+   "n": 47,
+   "raw": -0.32636179964539047,
+   "corrected": -0.16153354340425546,
+   "corrected_ci95": [
+    -0.6166757452127662,
+    0.24394814188829797
+   ],
+   "share_lower_raw": 0.574468085106383,
+   "devices": [
+    "bed1",
+    "bed2",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX6 placebo (I2)": {
+   "n": 47,
+   "raw": 0.22190372340425546,
+   "corrected": 0.11985002789007101,
+   "corrected_ci95": [
+    -0.19286530593971632,
+    0.4975626883421981
+   ],
+   "share_lower_raw": 0.48936170212765956,
+   "devices": [
+    "bed1",
+    "bed2",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX6 stronger (I3)": {
+   "n": 47,
+   "raw": -0.8283867411347522,
+   "corrected": -0.42660201253546104,
+   "corrected_ci95": [
+    -0.7503874969858157,
+    -0.1397109275709224
+   ],
+   "share_lower_raw": 0.7446808510638298,
+   "devices": [
+    "bed1",
+    "bed2",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX6 I3 - I2": {
+   "n": 47,
+   "raw": -1.0502904645390072,
+   "corrected": -0.5464520404255323,
+   "corrected_ci95": [
+    -1.0871517304964542,
+    -0.08824743191489359
+   ],
+   "share_lower_raw": 0.5957446808510638,
+   "devices": [
+    "bed1",
+    "bed2",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX6 I3 - I1": {
+   "n": 47,
+   "raw": -0.5020249414893615,
+   "corrected": -0.26506846913120563,
+   "corrected_ci95": [
+    -0.7509202305407804,
+    0.22180898337765964
+   ],
+   "share_lower_raw": 0.6170212765957447,
+   "devices": [
+    "bed1",
+    "bed2",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX6 I1 - I2": {
+   "n": 47,
+   "raw": -0.5482655230496458,
+   "corrected": -0.2813835712943265,
+   "corrected_ci95": [
+    -0.8539336296542557,
+    0.2258484977836879
+   ],
+   "share_lower_raw": 0.48936170212765956,
+   "devices": [
+    "bed1",
+    "bed2",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX7 appeal - control": {
+   "n": 24,
+   "raw": -0.6614939861111112,
+   "corrected": -0.3237840315972223,
+   "corrected_ci95": [
+    -0.771495720138889,
+    0.04376652517361119
+   ],
+   "share_lower_raw": 0.6666666666666666,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX7 price - control": {
+   "n": 24,
+   "raw": -1.5012458263888895,
+   "corrected": -0.7787913131944446,
+   "corrected_ci95": [
+    -1.1956935894097227,
+    -0.4412663819444446
+   ],
+   "share_lower_raw": 0.9583333333333334,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX7 reward - control": {
+   "n": 24,
+   "raw": -1.408046256944445,
+   "corrected": -0.7418579730555558,
+   "corrected_ci95": [
+    -1.126565722743056,
+    -0.42630500173611124
+   ],
+   "share_lower_raw": 1.0,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX7 price - appeal": {
+   "n": 24,
+   "raw": -0.8397518402777783,
+   "corrected": -0.4550072815972224,
+   "corrected_ci95": [
+    -0.8421956710069449,
+    -0.22666039930555568
+   ],
+   "share_lower_raw": 0.9166666666666666,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX7 reward - appeal": {
+   "n": 24,
+   "raw": -0.7465522708333338,
+   "corrected": -0.4180739414583335,
+   "corrected_ci95": [
+    -0.8097270378472228,
+    -0.17166595625000033
+   ],
+   "share_lower_raw": 0.8333333333333334,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  },
+  "EX7 price - reward": {
+   "n": 24,
+   "raw": -0.09319956944444456,
+   "corrected": -0.036933340138888944,
+   "corrected_ci95": [
+    -0.14534488784722233,
+    0.04768701822916662
+   ],
+   "share_lower_raw": 0.5,
+   "devices": [
+    "bed1",
+    "bed2",
+    "bed_bedroom3",
+    "board",
+    "chair1",
+    "dishwasher",
+    "dryer",
+    "fridge",
+    "front_door",
+    "hair_dryer",
+    "hob",
+    "kettle",
+    "light_bath",
+    "light_bed1",
+    "light_bed2",
+    "light_bedroom3",
+    "light_hall",
+    "light_kitchen",
+    "light_living",
+    "monitor",
+    "oven",
+    "shower",
+    "sink",
+    "sofa",
+    "table",
+    "toilet",
+    "tv",
+    "washer"
+   ]
+  }
+ },
+ "sensitivity_effects": {
+  "hob=0.30": {
+   "EX1 holiday daytime": 1.3049224199666667,
+   "EX5 display + money (M1)": -0.1558674197222223,
+   "EX5 display only (M2)": -0.5468066581250001,
+   "EX5 M2 - M1": -0.39093923840277783,
+   "EX6 standard (I1)": -0.1260221338297873,
+   "EX6 placebo (I2)": 0.10654521406028372,
+   "EX6 stronger (I3)": -0.38640041679078024,
+   "EX6 I3 - I2": -0.4929456308510641,
+   "EX6 I3 - I1": -0.2603782829609928,
+   "EX6 I1 - I2": -0.23256734789007108,
+   "EX7 appeal - control": -0.2982911149305556,
+   "EX7 price - control": -0.6931900979166669,
+   "EX7 reward - control": -0.6602556466666668,
+   "EX7 price - appeal": -0.3948989829861113,
+   "EX7 reward - appeal": -0.36196453173611126,
+   "EX7 price - reward": -0.03293445125000004
+  },
+  "hob=0.55": {
+   "EX1 holiday daytime": 1.4680770866333335,
+   "EX5 display + money (M1)": -0.2655244509722224,
+   "EX5 display only (M2)": -0.6702098699305558,
+   "EX5 M2 - M1": -0.4046854189583334,
+   "EX6 standard (I1)": -0.2148006577659576,
+   "EX6 placebo (I2)": 0.1398072486347518,
+   "EX6 stronger (I3)": -0.4869044061524824,
+   "EX6 I3 - I2": -0.6267116547872342,
+   "EX6 I3 - I1": -0.27210374838652474,
+   "EX6 I1 - I2": -0.3546079064007095,
+   "EX7 appeal - control": -0.3620234065972223,
+   "EX7 price - control": -0.9071931361111116,
+   "EX7 reward - control": -0.8642614626388893,
+   "EX7 price - appeal": -0.5451697295138892,
+   "EX7 reward - appeal": -0.5022380560416669,
+   "EX7 price - reward": -0.042931673472222286
+  },
+  "dryer=0.62": {
+   "EX1 holiday daytime": 1.388459263166667,
+   "EX5 display + money (M1)": -0.2010607586111112,
+   "EX5 display only (M2)": -0.6038596764583335,
+   "EX5 M2 - M1": -0.40279891784722227,
+   "EX6 standard (I1)": -0.1625942526950356,
+   "EX6 placebo (I2)": 0.1220854012943263,
+   "EX6 stronger (I3)": -0.42977009856382975,
+   "EX6 I3 - I2": -0.5518554998581563,
+   "EX6 I3 - I1": -0.2671758458687943,
+   "EX6 I1 - I2": -0.284679653989362,
+   "EX7 appeal - control": -0.3256578146527778,
+   "EX7 price - control": -0.7806082629166671,
+   "EX7 reward - control": -0.7437317561111113,
+   "EX7 price - appeal": -0.4549504482638891,
+   "EX7 reward - appeal": -0.4180739414583335,
+   "EX7 price - reward": -0.03687650680555561
+  }
+ },
+ "real": {
+  "EX1 holiday daytime": {
+   "mean": 0.21,
+   "ci95": [
+    0.03,
+    0.36
+   ],
+   "source": "paper (events_eval.t1)"
+  },
+  "EX5 ToU": {
+   "n": 149,
+   "mean": -0.09540003265698849,
+   "ci95": [
+    -0.1515348806300339,
+    -0.04699180834847142
+   ]
+  },
+  "EX5 Std": {
+   "n": 149,
+   "mean": 0.046766999787780664,
+   "ci95": [
+    0.0061080930402466396,
+    0.08448788520846658
+   ]
+  },
+  "EX5 ToU - Std (DiD, secondary)": {
+   "mean": -0.14216703244476914
+  },
+  "EX5 ToU window level (ordinary days)": {
+   "n": 149,
+   "mean": 2.036626855399841,
+   "ci95": [
+    1.8080014865556524,
+    2.2951580220618855
+   ]
+  },
+  "EX5 Std window level": {
+   "n": 149,
+   "mean": 2.176936284620968,
+   "ci95": [
+    1.9368829833039227,
+    2.4404329384457912
+   ]
+  },
+  "EX6 ToU": {
+   "n": 79,
+   "mean_kwh": -0.10678989491817513,
+   "ci95_kwh": [
+    -0.22160378227936398,
+    -0.009330769468937846
+   ]
+  },
+  "EX6 Std": {
+   "n": 80,
+   "mean_kwh": -0.03067895923914487,
+   "ci95_kwh": [
+    -0.10271375993709818,
+    0.03938456527555319
+   ]
+  },
+  "LCL ToU always-on kW (10th pct)": {
+   "mean": 0.11837181208053693,
+   "median": 0.09,
+   "p25": 0.05,
+   "p75": 0.152,
+   "n": 149
+  },
+  "EX6 ToU - Std (DiD, secondary)": {
+   "mean": -0.07611093567903027
+  }
+ },
+ "levels_window_kwh": {
+  "EX5 M1 normal": {
+   "raw": 0.8077254583333335,
+   "ownership": 0.448572801875,
+   "ownership+always_on": 0.8036882381166108
+  },
+  "EX5 M2 normal": {
+   "raw": 1.570275131944445,
+   "ownership": 0.8771683351388893,
+   "ownership+always_on": 1.2322837713805002
+  },
+  "EX5 no display event": {
+   "raw": 2.1781702083333343,
+   "ownership": 1.1442341197222226,
+   "ownership+always_on": 1.4993495559638332
+  },
+  "EX7 P1C": {
+   "raw": 1.7191318333333339,
+   "ownership": 0.9491523788194446,
+   "ownership+always_on": 1.3042678150610554
+  },
+  "EX7 P1A": {
+   "raw": 1.0576378472222228,
+   "ownership": 0.6253683472222225,
+   "ownership+always_on": 0.9804837834638332
+  },
+  "EX7 P1P": {
+   "raw": 0.2178860069444444,
+   "ownership": 0.17036106562499997,
+   "ownership+always_on": 0.5254765018666108
+  },
+  "EX7 P1R": {
+   "raw": 0.31108557638888895,
+   "ownership": 0.20729440576388894,
+   "ownership+always_on": 0.5624098420054997
+  }
+ },
+ "EX7_percent_reduction": {
+  "P1A": {
+   "raw": 0.38478374565870166,
+   "ownership+always_on": 0.24824965230171314
+  },
+  "P1P": {
+   "raw": 0.873258116265597,
+   "ownership+always_on": 0.5971099679079237
+  },
+  "P1R": {
+   "raw": 0.8190449560894318,
+   "ownership+always_on": 0.5687926701011385
+  }
+ },
+ "ratios": {
+  "EX1 holiday daytime": {
+   "real": 0.21,
+   "raw": 10.693590333333336,
+   "corrected": 6.524687079206351,
+   "corrected_hob=0.30": 6.213916285555556,
+   "corrected_hob=0.55": 6.99084326968254,
+   "corrected_dryer=0.62": 6.611710776984129
+  },
+  "EX5 display + money (M1)": {
+   "real": -0.09540003265698849,
+   "raw": 4.638774544729023,
+   "corrected": 2.0936075875398683,
+   "corrected_vs_DiD (secondary)": 1.404898370512278,
+   "corrected_hob=0.30": 1.6338298361243202,
+   "corrected_hob=0.55": 2.783274214663191,
+   "corrected_dryer=0.62": 2.107554400259239
+  },
+  "EX5 display only (M2)": {
+   "real": -0.09540003265698849,
+   "raw": 12.071793707132715,
+   "corrected": 6.249137722947628,
+   "corrected_vs_DiD (secondary)": 4.193433122962803,
+   "corrected_hob=0.30": 5.731724014089674,
+   "corrected_hob=0.55": 7.025258286234558,
+   "corrected_dryer=0.62": 6.329763833829233
+  },
+  "EX6 standard (I1)": {
+   "real": -0.10678989491817513,
+   "raw": 3.0561112537422797,
+   "corrected": 1.5126294817316392,
+   "corrected_vs_DiD (secondary)": 2.122343418368465,
+   "corrected_hob=0.30": 1.1800941833152692,
+   "corrected_hob=0.55": 2.0114324293561934,
+   "corrected_dryer=0.62": 1.5225621564626415
+  },
+  "EX6 stronger (I3)": {
+   "real": -0.10678989491817513,
+   "raw": 7.757164119034681,
+   "corrected": 3.994778839911148,
+   "corrected_vs_DiD (secondary)": 5.605002864956191,
+   "corrected_hob=0.30": 3.618323785100164,
+   "corrected_hob=0.55": 4.559461422127625,
+   "corrected_dryer=0.62": 4.024445373723136
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "Ours__ATUS-20240403242316__2024-04-12__plan",
+  "exp": "T8",
+  "condition": "Ours",
+  "source": "ATUS",
+  "houseId": "ATUS-20240403242316",
+  "date": "2024-04-12",
+  "seed": 20241124,
+  "event": "outing",
+  "commit": "19996a53b032854a7364a17b30ac5ac73bfbff55",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20240403242316_1",
+      "age": 32,
+      "sex": "male",
+      "role": "respondent",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 17,
+  "failedCalls": 0,
+  "tokens": 60217,
+  "allowanceUsd": 0.004234970000000001,
+  "listCostUsd": 0.0070582,
+  "seconds": 97
+}

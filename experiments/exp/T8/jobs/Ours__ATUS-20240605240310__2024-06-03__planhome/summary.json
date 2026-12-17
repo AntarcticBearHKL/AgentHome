@@ -1,0 +1,43 @@
+{
+  "id": "Ours__ATUS-20240605240310__2024-06-03__planhome",
+  "exp": "T8",
+  "condition": "Ours",
+  "source": "ATUS",
+  "houseId": "ATUS-20240605240310",
+  "date": "2024-06-03",
+  "seed": 20241124,
+  "event": "outing_stayhome",
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "20240605240310_1",
+      "age": 23,
+      "sex": "male",
+      "role": "respondent",
+      "employment": "full_time"
+    },
+    {
+      "id": "20240605240310_2",
+      "age": 23,
+      "sex": "female",
+      "role": "child",
+      "employment": "not_working"
+    },
+    {
+      "id": "20240605240310_3",
+      "age": 22,
+      "sex": "female",
+      "role": "other",
+      "employment": "not_working"
+    }
+  ],
+  "calls": 188,
+  "failedCalls": 0,
+  "tokens": 772441,
+  "allowanceUsd": 0.054089040000000026,
+  "listCostUsd": 0.09014844999999998,
+  "seconds": 932
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "step": "T9 support",
+    "exp": "T9",
+    "jobs": 39,
+    "exit": 0,
+    "finished": "2026-11-28T16:08:56.567Z",
+    "started": "2026-11-28T16:08:47.323Z",
+    "failures": [],
+    "retries": 0
+  },
+  {
+    "step": "T12 support",
+    "exp": "T12",
+    "jobs": 4,
+    "exit": 0,
+    "finished": "2026-11-28T16:21:36.759Z",
+    "started": "2026-11-28T16:08:56.579Z",
+    "failures": [],
+    "retries": 0
+  },
+  {
+    "step": "T1",
+    "exp": "T1",
+    "jobs": 100,
+    "exit": 0,
+    "finished": "2026-11-28T17:00:26.952Z",
+    "started": "2026-11-28T16:21:36.761Z",
+    "failures": [],
+    "retries": 1
+  },
+  {
+    "step": "T2",
+    "exp": "T2",
+    "jobs": 80,
+    "exit": 0,
+    "finished": "2026-11-28T17:44:04.840Z",
+    "started": "2026-11-28T17:00:26.953Z",
+    "failures": [],
+    "retries": 1
+  },
+  {
+    "step": "T3",
+    "exp": "T3",
+    "jobs": 48,
+    "exit": 0,
+    "finished": "2026-11-28T18:09:52.084Z",
+    "started": "2026-11-28T17:44:04.855Z",
+    "failures": [],
+    "retries": 1
+  },
+  {
+    "step": "T4",
+    "exp": "T4",
+    "jobs": 39,
+    "exit": 0,
+    "finished": "2026-11-28T18:49:34.785Z",
+    "started": "2026-11-28T18:09:52.122Z",
+    "failures": [],
+    "retries": 0
+  },
+  {
+    "step": "T5",
+    "exp": "T5",
+    "jobs": 40,
+    "exit": 0,
+    "finished": "2026-11-28T19:20:20.471Z",
+    "started": "2026-11-28T18:49:34.786Z",
+    "failures": [],
+    "retries": 1
+  },
+  {
+    "step": "T6",
+    "exp": "T6",
+    "jobs": 48,
+    "exit": 0,
+    "finished": "2026-11-28T19:38:30.463Z",
+    "started": "2026-11-28T19:20:20.477Z",
+    "failures": [],
+    "retries": 0
+  }
+]

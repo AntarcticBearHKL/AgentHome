@@ -1,0 +1,28 @@
+{
+  "id": "M1F__t7-17__2013-11-29",
+  "exp": "T7",
+  "condition": "M1",
+  "source": "LONDON",
+  "houseId": "t7-17",
+  "date": "2013-11-29",
+  "seed": 20241124,
+  "commit": "b49cd9e91fce63afc2726dfdeb4923b43ee048a8",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 38,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "full_time"
+    }
+  ],
+  "calls": 23,
+  "failedCalls": 0,
+  "tokens": 83761,
+  "allowanceUsd": 0.005885760000000001,
+  "listCostUsd": 0.00980957,
+  "seconds": 108
+}

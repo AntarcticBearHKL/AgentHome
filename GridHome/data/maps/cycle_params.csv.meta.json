@@ -1,0 +1,11 @@
+{
+  "output": "cycle_params.csv",
+  "inputs": {
+    "design note 01": "f5512773144a3a282e91813bf5b71d779244522b3931a9e8214aa89261f8eac8",
+    "design note 02": "d424fcc3eaf5fc6acfca9cc89d55206c066a8f4a6c3fe7912f5e401f3d16793b"
+  },
+  "params": {
+    "source": "01 §5.2"
+  },
+  "rows": 17
+}

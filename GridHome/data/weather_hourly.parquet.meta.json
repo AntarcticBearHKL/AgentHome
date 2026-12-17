@@ -1,0 +1,40 @@
+{
+  "output": "weather_hourly.parquet",
+  "inputs": {
+    "raw/openmeteo/london_2013.json": "61bf82c0a762a490187438af604d009ba4b6a56067cfe7a73fba20d68145d4e9",
+    "raw/openmeteo/loughborough_2013_2015.json": "037a1449287efa44cc60377d22cf5cb9e6799b21f1e0b22f05af503352b5e5fb"
+  },
+  "params": {
+    "locations": [
+      "london",
+      "loughborough"
+    ],
+    "daylight_bins": [
+      [
+        "sun_elevation_deg",
+        -90,
+        -6,
+        "dark"
+      ],
+      [
+        "sun_elevation_deg",
+        -6,
+        0,
+        "dim"
+      ],
+      [
+        "sun_elevation_deg",
+        0,
+        20,
+        "bright enough"
+      ],
+      [
+        "sun_elevation_deg",
+        20,
+        90,
+        "bright"
+      ]
+    ]
+  },
+  "rows": 24816
+}

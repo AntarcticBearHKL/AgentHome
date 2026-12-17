@@ -1,0 +1,12 @@
+{
+  "output": "atus_test_households.json",
+  "inputs": {
+    "GridHome/data/atus_household_members_2024.parquet": "96bfea3f8572f4d4640c92df1f673c2de397f20cb8e2944e81d17f12561d5d2d",
+    "GridHome/data/atus_personas_2024.parquet": "539d23e3b01dd04fc41b816bbafde2ff4d253f8aa3f422f69a07db70fa0a76b4"
+  },
+  "params": {
+    "split": "test",
+    "households": 5300
+  },
+  "rows": 5300
+}

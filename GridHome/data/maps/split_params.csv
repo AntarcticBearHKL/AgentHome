@@ -1,0 +1,5 @@
+dataset,seed,dev_fraction,unit
+ATUS,20241124,0.3,respondent household
+CASAS,20241124,0.3,home
+REFIT,20241124,0.3,home
+LCL,20241124,0.3,household

@@ -1,0 +1,23 @@
+geography,category,count
+London,Total,3423890
+London,One person household,1001983
+London,One person household: Aged 66 years and over,313049
+London,One person household: Other,688934
+London,Single family household,1986263
+London,Single family household: All aged 66 years and over,148209
+London,Single family household: Married or civil partnership couple,977165
+London,Single family household: Married or civil partnership couple: No children,256539
+London,Single family household: Married or civil partnership couple: Dependent children,541099
+London,Single family household: Married or civil partnership couple: All children non-dependent,179527
+London,Single family household: Cohabiting couple family,349419
+London,Single family household: Cohabiting couple family: No children,229339
+London,Single family household: Cohabiting couple family: With dependent children,101486
+London,Single family household: Cohabiting couple family: All children non-dependent,18594
+London,Single family household: Lone parent family,453937
+London,Single family household: Lone parent family: With dependent children,267852
+London,Single family household: Lone parent family: All children non-dependent,186085
+London,Single family household: Other single family household,57533
+London,Single family household: Other single family household: Other family composition,57533
+London,Other household types,435644
+London,Other household types: With dependent children,160669
+London,"Other household types: Other, including all full-time students and all aged 66 years and over",274975

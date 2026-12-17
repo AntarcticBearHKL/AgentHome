@@ -1,0 +1,10 @@
+{
+  "output": "activities.csv",
+  "inputs": {
+    "GridHome/analysis/mappings.py": "20482b4221ecebd90cadb521d9f3252a72758d929e41de2886801909dcd9deac"
+  },
+  "params": {
+    "source": "02 §6.3"
+  },
+  "rows": 16
+}

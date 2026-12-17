@@ -1,0 +1,11 @@
+{
+  "output": "lcl_tariff_2013.parquet",
+  "inputs": {
+    "raw/lcl/Tariffs.xlsx": "8a2eff6dcb737aee96cfa6c357d2947604d7f812896405c2ab5f98433d2cb150"
+  },
+  "params": {
+    "rows": 17520,
+    "year": 2013
+  },
+  "rows": 17520
+}

@@ -1,0 +1,80 @@
+source,label,device_class
+REFIT,Aggregate,aggregate
+REFIT,Bread-maker,other
+REFIT,Chest Freezer,freezer
+REFIT,Computer,computer
+REFIT,Computer Site,computer
+REFIT,Dehumidifier,other
+REFIT,Desktop Computer,computer
+REFIT,Dishwasher,dishwasher
+REFIT,Electric Heater,heater
+REFIT,Electric Heater(1),heater
+REFIT,Electric Heater(2),heater
+REFIT,Food Mixer,other
+REFIT,Freezer,freezer
+REFIT,Freezer(1),freezer
+REFIT,Freezer(2),freezer
+REFIT,Freezer(garage),freezer
+REFIT,Fridge,fridge
+REFIT,Fridge Freezer,fridge
+REFIT,Fridge(garage),fridge
+REFIT,Fridge-Freezer,fridge
+REFIT,Fridge-Freezer(1),fridge
+REFIT,Fridge-Freezer(2),fridge
+REFIT,Games Console,other
+REFIT,Hi-Fi,other
+REFIT,K Mix,other
+REFIT,Kettle,kettle
+REFIT,MJY Computer,computer
+REFIT,Magimix(Blender),other
+REFIT,Microwave,microwave
+REFIT,Network Site,other
+REFIT,Overhead Fan,other
+REFIT,PGM Computer,computer
+REFIT,Pond Pump,other
+REFIT,Router,other
+REFIT,TV Site(Bedroom),tv
+REFIT,TV/Satellite,tv
+REFIT,Television,tv
+REFIT,Television Site,tv
+REFIT,Toaster,toaster
+REFIT,Tumble Dryer,other
+REFIT,Vivarium,other
+REFIT,Washer Dryer,washer_dryer
+REFIT,Washer Dryer(garage),washer_dryer
+REFIT,Washing Machine,washer
+REFIT,Washing Machine(1),washer
+REFIT,Washing Machine(2),washer
+UK-DALE,bedroom_d_lamp,lighting
+UK-DALE,bedroom_ds_lamp,lighting
+UK-DALE,childs_ds_lamp,lighting
+UK-DALE,childs_table_lamp,lighting
+UK-DALE,cooker,hob
+UK-DALE,dish_washer,dishwasher
+UK-DALE,dishwasher,dishwasher
+UK-DALE,electric_hob,hob
+UK-DALE,fridge,fridge
+UK-DALE,fridge_freezer,fridge
+UK-DALE,hair_dryer,hair_dryer
+UK-DALE,hairdryer,hair_dryer
+UK-DALE,iron,iron
+UK-DALE,kettle,kettle
+UK-DALE,kitchen_dt_lamp,lighting
+UK-DALE,kitchen_lamp2,lighting
+UK-DALE,kitchen_lights,lighting
+UK-DALE,lighting_circuit,lighting
+UK-DALE,livingroom_lamp_tv,tv
+UK-DALE,livingroom_s_lamp,lighting
+UK-DALE,livingroom_s_lamp2,lighting
+UK-DALE,microwave,microwave
+UK-DALE,office_lamp1,lighting
+UK-DALE,office_lamp2,lighting
+UK-DALE,office_lamp3,lighting
+UK-DALE,oven,oven
+UK-DALE,rice_cooker,hob
+UK-DALE,soldering_iron,iron
+UK-DALE,toaster,toaster
+UK-DALE,tv,tv
+UK-DALE,utilityrm_lamp,lighting
+UK-DALE,washer_dryer,washer_dryer
+UK-DALE,washing_machine,washer

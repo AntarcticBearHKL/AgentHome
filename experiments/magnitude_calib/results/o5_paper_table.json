@@ -1,0 +1,45 @@
+{
+ "sim_EV_O3": 0.7861683351388891,
+ "rows": {
+  "EX1 holiday daytime": {
+   "raw": 10.907135923549456,
+   "O3": 6.654981780038629,
+   "O3_vs_comparable": 1.192343861073591,
+   "comparable_layer": "Q1",
+   "real_comparable": 1.1491519614145658,
+   "sim_O3": 1.3701842866333336
+  },
+  "EX5 display + money (M1)": {
+   "raw": 4.638774544729023,
+   "O3": 2.0936075875398683,
+   "O3_vs_comparable": 2.2884502718343502,
+   "comparable_layer": "Q2",
+   "real_comparable": -0.0872775059525872,
+   "sim_O3": -0.1997302322222223
+  },
+  "EX5 display only (M2)": {
+   "raw": 12.071793707132715,
+   "O3": 6.249137722947628,
+   "O3_vs_comparable": 6.830716991054784,
+   "comparable_layer": "Q2",
+   "real_comparable": -0.0872775059525872,
+   "sim_O3": -0.5961679428472224
+  },
+  "EX6 standard (I1)": {
+   "raw": 3.0561112537422797,
+   "O3": 1.5126294817316392,
+   "O3_vs_comparable": 1.9589810900703915,
+   "comparable_layer": "Q2",
+   "real_comparable": -0.08245793909039272,
+   "sim_O3": -0.16153354340425546
+  },
+  "EX6 stronger (I3)": {
+   "raw": 7.757164119034681,
+   "O3": 3.994778839911148,
+   "O3_vs_comparable": 5.173571122943152,
+   "comparable_layer": "Q2",
+   "real_comparable": -0.08245793909039272,
+   "sim_O3": -0.42660201253546104
+  }
+ }
+}

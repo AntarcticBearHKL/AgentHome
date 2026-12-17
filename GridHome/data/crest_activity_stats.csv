@@ -1,0 +1,7 @@
+activity_name,activity_key,probability
+Watching television,Act_TV,0.1505303894801248
+Performing cooking activities,Act_Cooking,0.06722999778206287
+Doing laundry,Act_Laundry,0.008239631180411256
+Washing or dressing,Act_WashDress,0.05962452133801478
+Ironing,Act_Iron,0.008414508554744604
+Cleaning the house,Act_HouseClean,0.03107956976542231

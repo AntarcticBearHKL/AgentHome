@@ -1,0 +1,28 @@
+{
+  "id": "I1__t10-21__2013-04-04",
+  "exp": "T10",
+  "condition": "I1",
+  "source": "LONDON",
+  "houseId": "t10-21",
+  "date": "2013-04-04",
+  "seed": 20241124,
+  "commit": "6e57103e70467f7fc07ab0d93810df02a043187f",
+  "valid": true,
+  "reasons": [],
+  "replay": true,
+  "people": [
+    {
+      "id": "p1",
+      "age": 73,
+      "sex": "female",
+      "role": "respondent",
+      "employment": "retired"
+    }
+  ],
+  "calls": 63,
+  "failedCalls": 0,
+  "tokens": 218776,
+  "allowanceUsd": 0.011251479999999996,
+  "listCostUsd": 0.018752379999999992,
+  "seconds": 1341
+}

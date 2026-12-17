@@ -1,0 +1,10 @@
+{
+  "output": "ons_london_household_size.csv",
+  "inputs": {
+    "work/extract/census2021-ts017-rgn.csv": "030060570f4805e7e1e80a9d767195f9cb6a66bec46687e8747495b12715db87"
+  },
+  "params": {
+    "source": "Census 2021 TS017"
+  },
+  "rows": 10
+}
